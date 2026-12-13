@@ -49,8 +49,8 @@ export function StarterBuilder({ onDone }: { onDone?: () => void }) {
       <div className="flex-1">
         <h3 className="font-semibold">Build the starter library</h3>
         <p className="text-sm text-haze">
-          GeoTrainer ships with hand-picked locations for the classic clues (Kyrgyzstan's car, Ghana's tape, Kenya's snorkel...). This grabs four Street View frames for each and
-          sends them to the AI.
+          GeoTrainer ships with hand-picked locations for the classic clues (Kyrgyzstan's car, Ghana's tape, Kenya's snorkel...). This grabs five Street View frames for each (four
+          directions plus one looking down at the car) and sends them to the AI.
           {!ready && " Needs a Google Maps key first."}
         </p>
         {progress && (

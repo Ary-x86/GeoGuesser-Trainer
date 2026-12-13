@@ -21,16 +21,46 @@ export function isAuthed(req: Request) {
   const [payload, sig] = c.split(".");
   if (!payload || !sig) return false;
   const expected = sign(payload);
-  return sig.length === expected.length && crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(sig));
+  if (sig.length !== expected.length || !crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(sig))) return false;
+  try {
+    const { t } = JSON.parse(Buffer.from(payload, "base64url").toString());
+    return typeof t === "number" && Date.now() - t < SESSION_MS;
+  } catch {
+    return false;
+  }
+}
+
+const SESSION_MS = 30 * 24 * 3600 * 1000;
+
+// Login throttling. Behind a tunnel every request comes from 127.0.0.1, so count per client IP header
+// when present and also cap failures globally.
+const WINDOW_MS = 15 * 60 * 1000;
+const fails = new Map<string, number[]>();
+function clientKey(req: Request) {
+  return String(req.headers["cf-connecting-ip"] || req.headers["x-real-ip"] || req.socket.remoteAddress || "?");
+}
+function recent(key: string) {
+  const now = Date.now();
+  const list = (fails.get(key) || []).filter((t) => now - t < WINDOW_MS);
+  fails.set(key, list);
+  return list;
 }
 
 export function login(req: Request, res: Response) {
+  const key = clientKey(req);
+  if (recent(key).length >= 8 || recent("*").length >= 40)
+    return res.status(429).json({ error: "Too many wrong passwords. Wait 15 minutes and try again." });
   const pw = String(req.body?.password || "");
   const a = crypto.createHash("sha256").update(pw).digest();
   const b = crypto.createHash("sha256").update(APP_PASSWORD).digest();
-  if (!APP_PASSWORD || !crypto.timingSafeEqual(a, b)) return res.status(401).json({ error: "Wrong password." });
+  if (!APP_PASSWORD || !crypto.timingSafeEqual(a, b)) {
+    fails.get(key)!.push(Date.now());
+    fails.get("*")!.push(Date.now());
+    return res.status(401).json({ error: "Wrong password." });
+  }
   const payload = Buffer.from(JSON.stringify({ t: Date.now() })).toString("base64url");
-  res.setHeader("Set-Cookie", `gt_session=${payload}.${sign(payload)}; HttpOnly; Path=/; SameSite=Lax; Max-Age=${60 * 60 * 24 * 30}`);
+  const secure = req.headers["x-forwarded-proto"] === "https" || req.secure ? "; Secure" : "";
+  res.setHeader("Set-Cookie", `gt_session=${payload}.${sign(payload)}; HttpOnly; Path=/; SameSite=Lax; Max-Age=${SESSION_MS / 1000}${secure}`);
   res.json({ ok: true });
 }
 
