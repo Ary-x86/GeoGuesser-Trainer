@@ -98,7 +98,8 @@ trainer.post("/trainer/sessions/:id/guess", (req, res) => {
   const timedOut = g.guessLat == null || g.guessLng == null;
   const distanceKm = timedOut ? null : haversineKm(g.guessLat!, g.guessLng!, c.lat, c.lng);
   const score = distanceKm == null ? 0 : scoreFor(distanceKm);
-  const guessCountry = timedOut ? null : countryAt(g.guessLat!, g.guessLng!)?.code ?? null;
+  const guessHit = timedOut ? null : countryAt(g.guessLat!, g.guessLng!);
+  const guessCountry = guessHit?.code ?? null;
   db.prepare(
     `INSERT INTO rounds (id, session_id, case_id, round_no, answer_lat, answer_lng, answer_country, guess_lat, guess_lng, guess_country, distance_km, score, time_ms, created_at)
      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
@@ -108,7 +109,7 @@ trainer.post("/trainer/sessions/:id/guess", (req, res) => {
     distanceKm,
     score,
     guessCountry,
-    guessCountryName: guessCountry ? getCountry(guessCountry)?.name || guessCountry : null,
+    guessCountryName: guessCountry ? getCountry(guessCountry)?.name || guessHit?.name || guessCountry : null,
     answer: { lat: c.lat, lng: c.lng, countryCode: c.country_code, countryName: c.country_name, region: c.region, flag: c.country_code ? flagOf(c.country_code) : "" },
     countryCorrect: !!guessCountry && guessCountry === c.country_code,
   });

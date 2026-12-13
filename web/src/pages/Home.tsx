@@ -45,7 +45,8 @@ export default function Home() {
   return (
     <div className="space-y-10">
       <section className="relative overflow-hidden rounded-[28px] border border-ridge/70 bg-gradient-to-b from-[#1c1640] to-night-deep">
-        <SynthSun className="absolute inset-0 opacity-90" />
+        <SynthSun className="absolute inset-0 opacity-50 md:opacity-90" sunClass="right-[4%] md:right-[8%]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-night/80 via-night/30 to-transparent" />
         <div className="relative z-10 flex min-h-[380px] flex-col justify-end p-6 md:p-10">
           <motion.h1
             initial={{ opacity: 0, y: 14 }}

@@ -54,7 +54,7 @@ export default function Clues() {
               <Search size={16} className="absolute top-1/2 left-3 -translate-y-1/2 text-haze" />
               <input className={clsx(inputCls, "pl-9")} placeholder="Search clues: 'yellow plates', 'Cyrillic', 'Kenya'…" value={q} onChange={(e) => setQ(e.target.value)} />
             </div>
-            <select className={clsx(inputCls, "w-auto")} value={strength} onChange={(e) => setStrength(e.target.value)} aria-label="Strength">
+            <select className={clsx(inputCls, "!w-44")} value={strength} onChange={(e) => setStrength(e.target.value)} aria-label="Strength">
               <option value="all">Any strength</option>
               <option value="decisive">Decisive</option>
               <option value="strong">Strong</option>
@@ -74,9 +74,9 @@ export default function Clues() {
                 </button>
               ))}
           </div>
-          <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
+          <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {shown.map((c) => (
-              <Link key={`${c.caseId}-${c.id}`} to={`/cases/${c.caseId}`} className="block break-inside-avoid overflow-hidden rounded-2xl border border-ridge/60 bg-dusk/60 transition hover:border-haze/60">
+              <Link key={`${c.caseId}-${c.id}`} to={`/cases/${c.caseId}`} className="block overflow-hidden rounded-2xl border border-ridge/60 bg-dusk/60 transition hover:border-haze/60">
                 {c.image && (
                   <div className="relative">
                     <ClueCrop src={c.image} box={c.box} />

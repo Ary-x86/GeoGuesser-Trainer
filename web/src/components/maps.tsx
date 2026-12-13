@@ -2,9 +2,10 @@ import { useEffect, useMemo } from "react";
 import { MapContainer, TileLayer, Marker, Polyline, useMap, useMapEvents, Tooltip } from "react-leaflet";
 import L from "leaflet";
 
-export const TILE_URL = "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
-export const TILE_DARK = "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png";
-export const TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>';
+// OpenStreetMap's own tiles need no key. Swap in another raster source with VITE_TILE_URL / VITE_TILE_ATTR
+// (e.g. a MapTiler or Stadia URL with your key) if you host this for many people: OSM asks heavy users to.
+export const TILE_URL = import.meta.env.VITE_TILE_URL || "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+export const TILE_ATTR = import.meta.env.VITE_TILE_ATTR || '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
 
 export interface LatLng { lat: number; lng: number }
 
@@ -84,7 +85,7 @@ export function GuessMap({
       attributionControl
       style={{ cursor: onGuess && !answer ? "crosshair" : undefined }}
     >
-      <TileLayer url={dark ? TILE_DARK : TILE_URL} attribution={TILE_ATTR} subdomains="abcd" maxZoom={19} />
+      <TileLayer url={TILE_URL} attribution={TILE_ATTR} maxZoom={19} className={dark ? "gt-tiles-dark" : undefined} />
       <InvalidateOnResize />
       {!answer && <ClickCatcher onClick={onGuess} />}
       {guess && <Marker position={[guess.lat, guess.lng]} icon={guessIcon} />}
@@ -108,7 +109,7 @@ export function GuessMap({
 export function FollowMap({ point, className, onPick }: { point: LatLng | null; className?: string; onPick?: (p: LatLng) => void }) {
   return (
     <MapContainer center={point ? [point.lat, point.lng] : [20, 0]} zoom={point ? 14 : 2} className={className} zoomControl={false} worldCopyJump>
-      <TileLayer url={TILE_URL} attribution={TILE_ATTR} subdomains="abcd" maxZoom={19} />
+      <TileLayer url={TILE_URL} attribution={TILE_ATTR} maxZoom={19} />
       <InvalidateOnResize />
       <ClickCatcher onClick={onPick} />
       {point && <Marker position={[point.lat, point.lng]} icon={answerIcon} />}

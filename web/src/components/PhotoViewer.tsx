@@ -3,11 +3,14 @@ import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { compassPoint } from "../lib/geo";
+import { positioned } from "../lib/positioned";
 
 /** Photo rounds: browse a case's frames like a slideshow (works without any Google key). */
 export function PhotoViewer({ images, className }: { images: { id: string; url: string; heading: number | null }[]; className?: string }) {
   const [i, setI] = useState(0);
-  useEffect(() => setI(0), [images]);
+  useEffect(() => {
+    setI(0);
+  }, [images]);
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.closest("input,textarea")) return;
@@ -20,7 +23,7 @@ export function PhotoViewer({ images, className }: { images: { id: string; url: 
   const im = images[i];
   if (!im) return <div className={clsx("grid place-items-center text-haze", className)}>No frames in this case.</div>;
   return (
-    <div className={clsx("relative bg-black", className)}>
+    <div className={clsx(positioned(className), "bg-black", className)}>
       <AnimatePresence mode="wait">
         <motion.img key={im.id} src={im.url} alt={`Frame ${i + 1}`} className="absolute inset-0 size-full object-contain" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} />
       </AnimatePresence>

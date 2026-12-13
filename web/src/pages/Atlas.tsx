@@ -1,13 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import clsx from "clsx";
-import { MapContainer, GeoJSON, TileLayer } from "react-leaflet";
+import { MapContainer, GeoJSON } from "react-leaflet";
 import type { Layer } from "leaflet";
 import { Search } from "lucide-react";
 import { api } from "../lib/api";
 import type { CountrySummary } from "../lib/types";
 import { PageHeader, Segmented, inputCls } from "../components/ui";
-import { TILE_ATTR } from "../components/maps";
 
 const CONTINENTS = ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"];
 
@@ -31,7 +30,6 @@ export default function Atlas() {
       <PageHeader title="Clue atlas" lede={`${countries.length} countries with Street View coverage, each with its signature clues, look-alikes and regional tells.`} />
       <div className="relative mb-8 h-[380px] overflow-hidden rounded-[var(--radius-card)] border border-ridge/70">
         <MapContainer center={[25, 10]} zoom={2} minZoom={1} className="size-full" zoomControl={false} worldCopyJump attributionControl>
-          <TileLayer url="https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png" attribution={TILE_ATTR} subdomains="abcd" />
           {geo && countries.length > 0 && (
             <GeoJSON
               data={geo}

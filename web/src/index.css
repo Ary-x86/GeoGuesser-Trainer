@@ -99,3 +99,8 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+/* Night-mode raster tiles: OSM has no dark style, so invert and re-tint it. */
+.gt-tiles-dark {
+  filter: invert(1) hue-rotate(200deg) saturate(0.35) brightness(0.85) contrast(0.9);
+}

@@ -48,7 +48,9 @@ export default function Train() {
   useEffect(() => {
     if (!hasMaps && setup.mode === "streetview") setSetup((s) => ({ ...s, mode: "photos" }));
   }, [hasMaps, setup.mode]);
-  useEffect(() => localStorage.setItem(SETUP_KEY, JSON.stringify(setup)), [setup]);
+  useEffect(() => {
+    localStorage.setItem(SETUP_KEY, JSON.stringify(setup));
+  }, [setup]);
 
   const start = async (s = setup) => {
     setStarting(true);
@@ -352,7 +354,7 @@ function RoundResult({ round, result, guess, last, onNext }: { round: RoundSpec;
   const answer = { lat: result.answer.lat, lng: result.answer.lng };
   return (
     <motion.div className="absolute inset-0 z-40 overflow-y-auto bg-night" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-      <div className="relative h-[52vh] min-h-[320px]">
+      <div className="relative isolate h-[52vh] min-h-[320px]">
         <GuessMap guess={guess} answer={answer} className="absolute inset-0" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[500] h-24 bg-gradient-to-t from-night to-transparent" />
       </div>

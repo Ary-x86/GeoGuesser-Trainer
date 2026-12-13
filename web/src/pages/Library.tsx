@@ -94,7 +94,7 @@ export default function Library() {
         </div>
         <Segmented value={source} onChange={setSource} options={[{ value: "all", label: "All" }, { value: "user", label: "Mine" }, { value: "seed", label: "Starter" }]} />
         <Segmented value={status} onChange={setStatus} options={[{ value: "all", label: "Any" }, { value: "done", label: "Analysed" }, { value: "none", label: "Pending" }]} />
-        <select className={clsx(inputCls, "w-auto")} value={continent} onChange={(e) => setContinent(e.target.value)} aria-label="Continent">
+        <select className={clsx(inputCls, "!w-auto")} value={continent} onChange={(e) => setContinent(e.target.value)} aria-label="Continent">
           <option value="all">All continents</option>
           {["Africa", "Asia", "Europe", "North America", "South America", "Oceania"].map((c) => (
             <option key={c}>{c}</option>

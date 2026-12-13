@@ -7,6 +7,7 @@ import { CATEGORY_COLORS, CategoryChip, StrengthMeter } from "./ui";
 import { useConfig } from "../lib/config";
 import { compassPoint, flagOf } from "../lib/geo";
 import { audio } from "../lib/audio/engine";
+import { positioned } from "../lib/positioned";
 
 /** Map analysis frame index → stored image, surviving later reorders. */
 export function frameImage(a: Analysis, images: ImageItem[], index: number) {
@@ -16,7 +17,7 @@ export function frameImage(a: Analysis, images: ImageItem[], index: number) {
 
 export function FrameWithBoxes({ src, clues, active, onHover, className }: { src: string; clues: Clue[]; active?: string | null; onHover?: (id: string | null) => void; className?: string }) {
   return (
-    <div className={clsx("relative overflow-hidden rounded-xl bg-night-deep", className)}>
+    <div className={clsx(positioned(className), "overflow-hidden rounded-xl bg-night-deep", className)}>
       <img src={src} alt="" className="block h-auto w-full" loading="lazy" />
       {clues
         .filter((c) => c.box)

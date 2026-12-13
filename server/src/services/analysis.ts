@@ -42,8 +42,14 @@ function normBox(b: any): { x: number; y: number; w: number; h: number } | null 
 
 /** Turn whatever the model returned into the shape the UI relies on. */
 export function normalizeAnalysis(raw: any, frameCount: number) {
+  // The prompt numbers frames from 0, but models sometimes count from 1. If no frame 0 appears and the
+  // highest index is exactly the frame count, shift every frame reference down by one.
+  const rawIdx = arr(raw?.images).map((im: any) => Number(im?.index)).filter(Number.isInteger);
+  const oneBased = rawIdx.length > 0 && !rawIdx.includes(0) && Math.max(...rawIdx) === frameCount;
+  const fix = (n: number) => (oneBased ? n - 1 : n);
   const images = arr(raw?.images).map((im: any, i: number) => {
-    const index = Number.isInteger(im?.index) && im.index >= 0 && im.index < frameCount ? im.index : i;
+    const ri = fix(Number(im?.index));
+    const index = Number.isInteger(ri) && ri >= 0 && ri < frameCount ? ri : i;
     return {
       index,
       title: str(im?.title, `Frame ${index + 1}`),
@@ -83,7 +89,7 @@ export function normalizeAnalysis(raw: any, frameCount: number) {
     deduction: arr(raw?.deduction).map((d: any, i: number) => ({
       step: i + 1,
       title: str(d?.title, `Step ${i + 1}`),
-      images: arr(d?.images).map(Number).filter((n) => Number.isInteger(n) && n >= 0 && n < frameCount),
+      images: arr(d?.images).map((n) => fix(Number(n))).filter((n) => Number.isInteger(n) && n >= 0 && n < frameCount),
       clues: arr(d?.clues).map((x) => str(x)).filter(Boolean),
       reasoning: str(d?.reasoning),
       candidates: arr(d?.candidates).map((x) => str(x)).filter(Boolean),

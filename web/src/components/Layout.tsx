@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router";
+import { ErrorBoundary } from "./ErrorBoundary";
 import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
 import { BookOpen, Camera, Crosshair, Earth, FolderOpen, Layers, Menu, ScanEye, Settings2, Tent, X } from "lucide-react";
@@ -65,7 +66,9 @@ function NavList({ onNavigate }: { onNavigate?: () => void }) {
 export function Layout() {
   const loc = useLocation();
   const [open, setOpen] = useState(false);
-  useEffect(() => window.scrollTo({ top: 0 }), [loc.pathname]);
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [loc.pathname]);
   return (
     <div className="min-h-screen md:pl-[248px]">
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-[248px] flex-col justify-between border-r border-ridge/50 bg-night-deep/60 px-3 py-5 backdrop-blur md:flex">
@@ -110,7 +113,9 @@ export function Layout() {
 
       <main className="mx-auto w-full max-w-[1240px] px-4 py-8 md:px-10 md:py-10">
         <motion.div key={loc.pathname.split("/")[1]} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.28, ease: [0.2, 0.8, 0.2, 1] }}>
-          <Outlet />
+          <ErrorBoundary resetKey={loc.pathname}>
+            <Outlet />
+          </ErrorBoundary>
         </motion.div>
       </main>
     </div>

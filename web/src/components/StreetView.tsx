@@ -1,6 +1,8 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { loadGoogleMaps, nearestPano } from "../lib/google";
 import { compassPoint } from "../lib/geo";
+import clsx from "clsx";
+import { positioned } from "../lib/positioned";
 
 export type MoveMode = "move" | "nm" | "nmpz";
 
@@ -145,7 +147,7 @@ export const StreetView = forwardRef<StreetViewHandle, Props>(function StreetVie
   }, [apiKey, lat, lng, panoId, mode, hideLabels]);
 
   return (
-    <div className={`relative overflow-hidden bg-night-deep ${className || ""}`}>
+    <div className={clsx(positioned(className), "overflow-hidden bg-night-deep", className)}>
       <div ref={el} className="absolute inset-0" />
       {mode === "nmpz" && <div className="absolute inset-0 z-10" aria-hidden />}
       {showCompass && state && (

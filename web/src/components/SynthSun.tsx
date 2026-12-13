@@ -1,10 +1,10 @@
 import clsx from "clsx";
 
 /** The synthwave sun over a scrolling perspective grid: the one decorative flourish in the app. */
-export function SynthSun({ className, animated = true }: { className?: string; animated?: boolean }) {
+export function SynthSun({ className, animated = true, sunClass = "inset-x-0 mx-auto" }: { className?: string; animated?: boolean; sunClass?: string }) {
   return (
-    <div className={clsx("pointer-events-none relative overflow-hidden", className)} aria-hidden>
-      <svg viewBox="0 0 400 220" className="absolute inset-x-0 top-0 mx-auto h-[62%] w-auto" preserveAspectRatio="xMidYMax meet">
+    <div className={clsx("pointer-events-none overflow-hidden", className ?? "relative")} aria-hidden>
+      <svg viewBox="0 0 400 220" className={clsx("absolute top-0 h-[62%] w-auto", sunClass)} preserveAspectRatio="xMidYMax meet">
         <defs>
           <linearGradient id="sun-g" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#ffd36b" />
