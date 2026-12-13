@@ -168,7 +168,7 @@ cases.post(
     const c = getCase(req.params.id);
     if (!c) return res.status(404).json({ error: "Case not found" });
     const n = Math.min(8, Math.max(1, Number(req.body?.count) || 4));
-    const meta = c.pano_id ? { panoId: c.pano_id, lat: c.lat, lng: c.lng } : await panoMetadata(c.lat, c.lng, Number(req.body?.radius) || 2000);
+    const meta = c.pano_id ? { panoId: c.pano_id, lat: c.lat, lng: c.lng } : await panoMetadata(c.lat, c.lng, Math.min(50000, Number(req.body?.radius) || 5000));
     if (!meta) return res.status(404).json({ error: "No outdoor Street View panorama within range of this point." });
     const start = Number(c.heading ?? 0);
     const room = MAX_IMAGES_PER_CASE - imageCount(c.id);
@@ -178,7 +178,13 @@ cases.post(
       const buf = await fetchStaticFrame({ panoId: meta.panoId, heading, pitch: 0, fov: 90 });
       out.push(await saveImage(c.id, buf, { source: "streetview", panoId: meta.panoId, heading, pitch: 0, fov: 90 }));
     }
-    db.prepare("UPDATE cases SET pano_id = ?, updated_at = ? WHERE id = ?").run(meta.panoId, now(), c.id);
+    // One frame looking down at the car: roof bars, tape, snorkels and follow cars are clues too.
+    if (req.body?.down !== false && out.length < room) {
+      const buf = await fetchStaticFrame({ panoId: meta.panoId, heading: start, pitch: -70, fov: 110 });
+      out.push(await saveImage(c.id, buf, { source: "streetview", panoId: meta.panoId, heading: start, pitch: -70, fov: 110, note: "Looking down at the Google car" }));
+    }
+    // Snap the case to the panorama we actually photographed so training rounds score against it.
+    db.prepare("UPDATE cases SET pano_id = ?, lat = ?, lng = ?, updated_at = ? WHERE id = ?").run(meta.panoId, meta.lat, meta.lng, now(), c.id);
     res.status(201).json({ images: out.map(imageDto), panoId: meta.panoId });
   }),
 );

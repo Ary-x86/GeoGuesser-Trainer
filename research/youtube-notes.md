@@ -353,3 +353,47 @@ Raw transcripts live in `research/transcripts/` (git-ignored). Source video IDs 
 - USVI car red or white w/ antenna & roof racks. PR: no front plates, thin long antenna on side.
 - Costa Rica trekker in San José (older).
 - DR car: bars with black strip; only Santo Domingo & Santiago de los Caballeros. Curaçao car: black, bars without black strip.
+
+## [khIE2ICb_Nc] (Groq Whisper) — "How to Recognize African Countries" (beginner checklist)
+- Limited/unofficial coverage: Egypt (sparse, pyramids/tripod), Mali (tripod, tiny), Madagascar (trekker), Uganda (Kampala + parks), Tanzania (Kilimanjaro, Gombe).
+- SN: fully blue plates; French infrastructure (bollards, poles, signs); white km markers with red top; town-name signs black font with thick red/pink border.
+- GH: Gen 3 car with bars + black tape; newer coverage grey/white pickup w/ small antenna; white plates, yellow commercial; taxis with orange/yellow fenders/quarter panels.
+- NG: police escort/follow car.
+- East & southern Africa drive LEFT; West/North drive right.
+- KE: yellow square rear plates, white front; Safaricom everywhere; grey Toyota SUV follow car in some coverage.
+- ZA: yellow edge lines + white centre; poles with multi-level crossarms ("birds").
+- SZ: hilly golden grass; wooden poles with side-mounted insulators.
+- LS: blue plates; treeless table-top mountains.
+- RW: moto-taxi riders in helmets & vests (red/green); drives right; hilly.
+- Africa checklist: sun → driving side → follow car (NG, KE, TN) → plates (black=TN, yellow square rear=KE) → road lines (yellow edges=southern Africa) → French infrastructure (SN/TN) → language/signs → landscape.
+
+## [zGnTEFPtmA4] (Groq Whisper) — "Poles of the World, part 2" (outside Europe)
+- US/CA: generic wooden poles, often 3 points on top; small hook on top common in N. America; yellow guy-wire sleeve; NB/BC transformers face the road. California: three yellow bands on ~half of poles; Hawaii yellow band/sticker.
+- MX: octagonal concrete poles (sometimes CO/EC); bigger bulbs, thin metal sheet tops, 90° bent tops.
+- GT: round concrete + many wooden poles.
+- DO: squared concrete poles painted at the bottom — grey in Santiago, white/yellow/other in Santo Domingo.
+- CO: round concrete; black-yellow painted stripes (also PE) esp. in green climates.
+- EC: sectioned poles with small sections (BR has large sections).
+- PE: three crossbar juts all pointing the same direction = Peru-only; painted stickers/sections.
+- CL: squared-off concrete, hollow in bottom section (no ribs); similar in NZ, PH.
+- AR: round concrete with alternating-direction hangers (never all same way); many US-looking wooden poles.
+- UY: trident top (two bulbs low, one high); sometimes squared.
+- BR: sectioned concrete (usually 3 sections) with holes/dots to the top; thinner on one side; also round painted white at bottom.
+- ID: round concrete, thin metal bar at top; long supporting frame → Lesser Sunda Islands (NTT/NTB).
+- MY: black sticker on round concrete (peninsula only); rounded tops; Borneo poles thinner.
+- PH: round concrete, top hardware off to the side; thin metal poles; octagonal occasionally.
+- TW: orange/black diagonal stripes to the ground. JP: yellow-orange vertical stripes, often no sticker. KR: thicker yellow/black stripes not reaching ground; spike on top.
+- KH: sectioned poles (short sections, French style). TH: square concrete, dots all the way up & down. LA: Thai-style. VN: sectioned on all sides.
+- BT: metal + bamboo poles. BD: concrete with tiny dots to ground; hollowed concrete (Dhaka).
+- LK: Thai-like but dots only at top; wide holes near bottom variant; squared concrete.
+- KG: Russian-style, often A-frame, light-painted bottoms.
+- TR: lots of metal poles incl. flat 2D "A" lattice poles; also wood & concrete.
+- AE: few poles; US-style wooden near towns; giant lattice pylons.
+- JO: thin metal poles. IL/PS: metal (mesh) poles.
+- TN: flimsy metal poles with French "lat pull-down" bar top; some Chilean-style concrete.
+- GH: standard wooden 3-point tops; doubled poles joined with metal.
+- NG: Brazil-like sectioned concrete.
+- SN: French sectioned + lat-pull-down bar top.
+- UG/KE: mostly wooden. BW: darker wood. ZA: wooden, many tops; T-bar, double poles, A-frame (also AU, AR); Western Cape metal "A" top. SZ: rarely T-bar, dark wood, side nibs. LS: more T-bars. MG: French top + sections.
+- AU: wooden generic (≥10% concrete); SA = Stobie poles (steel rails + concrete) everywhere in Adelaide (some Tasmania); NT = rusty holey metal poles (also Kununurra/Wyndham WA); WA = poles painted green at bottom; Tasmania = olive-green possum guards; Queensland (Brisbane–Gold/Sunshine Coast) = black patch w/ white numbers; Victoria = three big bulbs top.
+- NZ: Chilean-style hollow concrete w/ metal possum guard; concrete more North Island, wood more South Island; occasional holey concrete.

@@ -1,1 +1,1579 @@
-[]
+[
+ {
+  "id": "kg-issyk-kul",
+  "country": "KG",
+  "title": "Issyk-Kul south shore",
+  "lat": 42.165,
+  "lng": 77.62,
+  "difficulty": 1,
+  "tags": [
+   "car-meta",
+   "mountains",
+   "cyrillic"
+  ],
+  "headline": "Look down: the car with roof bars plus snowy peaks is Kyrgyzstan.",
+  "notes": [
+   "Kyrgyzstan was covered in late 2015 and the Google car's roof bars and left mirror are often in frame.",
+   "Dry valleys under huge snowy ranges; Issyk-Kul lake fills the east.",
+   "Plates have a red strip on the left (the only other place with this is Albania).",
+   "Kyrgyz Cyrillic adds ң, ө and ү to Russian letters."
+  ],
+  "lookFor": [
+   "Roof bars at the bottom of the frame",
+   "Red strip on plates",
+   "ө / ү in signs"
+  ]
+ },
+ {
+  "id": "gh-kumasi-road",
+  "country": "GH",
+  "title": "Accra–Kumasi road",
+  "lat": 6.55,
+  "lng": -0.77,
+  "difficulty": 1,
+  "tags": [
+   "car-meta",
+   "west-africa"
+  ],
+  "headline": "Black tape on the roof rack, right-hand traffic and English signs: Ghana.",
+  "notes": [
+   "Gen 3 Ghana coverage shows roof bars with a piece of black tape.",
+   "Ghana drives on the right and uses English, unlike its French-speaking neighbours.",
+   "Taxis have yellow or orange fenders on a different-coloured body.",
+   "Around Kumasi the land is green and hilly; near Accra it is drier."
+  ],
+  "lookFor": [
+   "Black tape on the rack",
+   "Two-tone taxis",
+   "Yellow commercial plates"
+  ]
+ },
+ {
+  "id": "ke-naivasha",
+  "country": "KE",
+  "title": "Nairobi–Naivasha highway",
+  "lat": -0.72,
+  "lng": 36.43,
+  "difficulty": 1,
+  "tags": [
+   "car-meta",
+   "east-africa",
+   "left-driving"
+  ],
+  "headline": "Snorkel on the truck, left-hand traffic and yellow rear plates: Kenya.",
+  "notes": [
+   "Pre-2023 Kenyan coverage shows a snorkel at the front edge of the Google truck.",
+   "Kenya drives on the left; Rwanda next door drives on the right.",
+   "Rear plates are yellow, front plates white.",
+   "Green Safaricom and M-Pesa signs are everywhere."
+  ],
+  "lookFor": [
+   "Snorkel",
+   "Yellow rear plates",
+   "Safaricom green"
+  ]
+ },
+ {
+  "id": "ng-abuja",
+  "country": "NG",
+  "title": "Abuja outskirts",
+  "lat": 9.03,
+  "lng": 7.42,
+  "difficulty": 1,
+  "tags": [
+   "car-meta",
+   "west-africa"
+  ],
+  "headline": "A police escort car follows the Google car: Nigeria.",
+  "notes": [
+   "Nigerian coverage often shows a police or escort vehicle following the car.",
+   "Sectioned concrete poles look Brazilian, which can confuse you.",
+   "Right-hand traffic and English signs."
+  ],
+  "lookFor": [
+   "Escort car behind",
+   "Brazil-like poles"
+  ]
+ },
+ {
+  "id": "tn-kairouan",
+  "country": "TN",
+  "title": "Central Tunisia",
+  "lat": 35.68,
+  "lng": 10.1,
+  "difficulty": 2,
+  "tags": [
+   "car-meta",
+   "north-africa"
+  ],
+  "headline": "A follow car, black plates and French-style road furniture: Tunisia.",
+  "notes": [
+   "Tunisia's coverage has a follow car (Toyota around Tunis, a Mazda further south).",
+   "Plates are black, sometimes with a red section.",
+   "Long French-style outer road dashes and flimsy metal poles with a lat-pull-down top."
+  ],
+  "lookFor": [
+   "Follow car",
+   "Black plates",
+   "Olive groves"
+  ]
+ },
+ {
+  "id": "mn-ulaanbaatar-steppe",
+  "country": "MN",
+  "title": "Steppe east of Ulaanbaatar",
+  "lat": 47.86,
+  "lng": 107.25,
+  "difficulty": 1,
+  "tags": [
+   "car-meta",
+   "steppe"
+  ],
+  "headline": "Open steppe with no fences and white gers: Mongolia.",
+  "notes": [
+   "Mongolia's steppe is treeless and unfenced for huge distances.",
+   "White felt gers with fenced yards sit near towns.",
+   "Several cars covered it: colourful side mirrors, roof bags or a snorkel.",
+   "Mongolian Cyrillic uses ө and ү often."
+  ],
+  "lookFor": [
+   "Gers",
+   "Unfenced steppe",
+   "ө in text"
+  ]
+ },
+ {
+  "id": "rs-cacak",
+  "country": "RS",
+  "title": "Čačak, Serbia",
+  "lat": 43.89,
+  "lng": 20.35,
+  "difficulty": 2,
+  "tags": [
+   "car-meta",
+   "balkans",
+   "cyrillic"
+  ],
+  "headline": "No antenna on the Gen 3 car and flat guardrails: Serbia.",
+  "notes": [
+   "Serbia's Gen 3 car almost never has an antenna; North Macedonia's never does either.",
+   "Serbian guardrails are flat (B-type); North Macedonian ones are rounded.",
+   "Serbian Cyrillic uses ђ, ћ, џ, љ, њ.",
+   "Čačak is the only big Serbian city covered in autumn."
+  ],
+  "lookFor": [
+   "Missing antenna",
+   "Flat guardrails",
+   "Offset bollard reflector"
+  ]
+ },
+ {
+  "id": "mk-veles",
+  "country": "MK",
+  "title": "Veles, North Macedonia",
+  "lat": 41.72,
+  "lng": 21.78,
+  "difficulty": 2,
+  "tags": [
+   "car-meta",
+   "balkans",
+   "cyrillic"
+  ],
+  "headline": "No antenna, rounded guardrails and Macedonian Cyrillic: North Macedonia.",
+  "notes": [
+   "Gen 3 car without antenna, like Serbia.",
+   "Guardrails are rounded W-beams (Serbia: flat).",
+   "Macedonian Cyrillic has ѓ, ќ, ѕ, ј and signs carry a Latin transliteration.",
+   "Sign backs are often black."
+  ],
+  "lookFor": [
+   "Rounded guardrails",
+   "ќ / ѓ letters"
+  ]
+ },
+ {
+  "id": "al-vlore",
+  "country": "AL",
+  "title": "Vlorë coast road",
+  "lat": 40.45,
+  "lng": 19.49,
+  "difficulty": 2,
+  "tags": [
+   "car-meta",
+   "balkans"
+  ],
+  "headline": "Tears in the sky and Albanian ë: Albania.",
+  "notes": [
+   "About half of Albanian Gen 3 images have 'sky rifts', stitching tears in the sky (shared with Montenegro).",
+   "Albanian uses ë and ç constantly; 'Rruga' means street.",
+   "Italian-style black-tipped bollards, flat roofs with water tanks and concrete bunkers."
+  ],
+  "lookFor": [
+   "Sky rift",
+   "ë in text",
+   "Bunkers"
+  ]
+ },
+ {
+  "id": "ua-kyiv-region",
+  "country": "UA",
+  "title": "Kyiv region",
+  "lat": 50.4,
+  "lng": 30.3,
+  "difficulty": 2,
+  "tags": [
+   "car-meta",
+   "cyrillic"
+  ],
+  "headline": "Red Google car and Ukrainian і/ї: Ukraine.",
+  "notes": [
+   "The Ukrainian Gen 3 car is red and often visible.",
+   "Ukrainian letters і, ї, є and ґ never appear in Russian.",
+   "Wide flat fields and rough roads."
+  ],
+  "lookFor": [
+   "Red car",
+   "ї / є"
+  ]
+ },
+ {
+  "id": "dk-jutland",
+  "country": "DK",
+  "title": "Central Jutland",
+  "lat": 56.17,
+  "lng": 9.55,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "road-lines"
+  ],
+  "headline": "Square dashes on the road edge: Denmark.",
+  "notes": [
+   "Denmark's short square edge dashes are unique in Europe.",
+   "Plates are white with a red border.",
+   "Flat farmland with wind turbines; signs in metal frames, sometimes low to the ground."
+  ],
+  "lookFor": [
+   "Square edge dashes",
+   "Red-bordered plates"
+  ]
+ },
+ {
+  "id": "es-castilla",
+  "country": "ES",
+  "title": "Castilla-La Mancha",
+  "lat": 39.86,
+  "lng": -3.25,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards"
+  ],
+  "headline": "The 'shark' bollard with its two fins: Spain.",
+  "notes": [
+   "Spain's bollard has two fins on top and a yellow reflector.",
+   "White EU plates with 'E'; yellow reflectors on guardrails.",
+   "Dry plateau with olive groves and vineyards."
+  ],
+  "lookFor": [
+   "Shark bollard",
+   "Yellow guardrail reflectors"
+  ]
+ },
+ {
+  "id": "fr-loire",
+  "country": "FR",
+  "title": "Loire valley",
+  "lat": 47.3,
+  "lng": 1.4,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards",
+   "plates"
+  ],
+  "headline": "Slanted dark band on the bollard and two blue plate strips: France.",
+  "notes": [
+   "French bollards are slim with a dark slanted band holding the reflector.",
+   "Plates have blue strips on both ends; the right one shows the department.",
+   "Small blue stickers on poles are very consistent in France."
+  ],
+  "lookFor": [
+   "French bollard",
+   "Right-hand department strip"
+  ]
+ },
+ {
+  "id": "de-brandenburg",
+  "country": "DE",
+  "title": "Brandenburg pines",
+  "lat": 52.35,
+  "lng": 13.75,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards"
+  ],
+  "headline": "German bollard and orange-trunked pines: Brandenburg, Germany.",
+  "notes": [
+   "German bollards have a triangular black top and two pins on the reflector.",
+   "Yellow town signs and 'Straße'.",
+   "Scots pines with orange trunks point to Brandenburg around Berlin."
+  ],
+  "lookFor": [
+   "Two-pin reflector",
+   "Yellow town sign"
+  ]
+ },
+ {
+  "id": "it-tuscany",
+  "country": "IT",
+  "title": "Tuscan hills",
+  "lat": 43.35,
+  "lng": 11.25,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards"
+  ],
+  "headline": "Black-tipped bollards, shutters and short plates: Italy.",
+  "notes": [
+   "Italian bollards have a black tip with the red reflector inside it.",
+   "Minor roads often have white edge lines and no centre line.",
+   "Shutters on almost every house; cypress and olives in Tuscany."
+  ],
+  "lookFor": [
+   "Black-tip bollard",
+   "Shutters"
+  ]
+ },
+ {
+  "id": "pl-mazovia",
+  "country": "PL",
+  "title": "Mazovian plain",
+  "lat": 52.1,
+  "lng": 20.6,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "poles"
+  ],
+  "headline": "Holy poles whose holes stop above the ground: Poland.",
+  "notes": [
+   "Polish concrete poles have holes in the middle only, never near the base.",
+   "Bollards are only red and white.",
+   "Polish ł, ż, ś and 'ul.' for street."
+  ],
+  "lookFor": [
+   "Hole pattern on poles",
+   "Red-white bollards"
+  ]
+ },
+ {
+  "id": "hu-great-plain",
+  "country": "HU",
+  "title": "Great Hungarian Plain",
+  "lat": 46.9,
+  "lng": 19.7,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "poles"
+  ],
+  "headline": "Holy poles with holes to the ground and Hungarian ő/ű: Hungary.",
+  "notes": [
+   "Hungarian holy poles have holes all the way down; A-frame versions are Hungary-only.",
+   "Tall bollard with a dark blood-red reflector.",
+   "Hungarian is full of ő, ű, 'utca' and 'út'."
+  ],
+  "lookFor": [
+   "Holes reaching the ground",
+   "ő / ű"
+  ]
+ },
+ {
+  "id": "ro-sibiu",
+  "country": "RO",
+  "title": "Transylvania near Sibiu",
+  "lat": 45.8,
+  "lng": 24.1,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "poles"
+  ],
+  "headline": "Holy poles painted white at the bottom: Romania.",
+  "notes": [
+   "Romanian holy poles are thick and painted white at the base.",
+   "Romanian ș, ț, ă, î.",
+   "Horse carts and metal roofs in rural areas."
+  ],
+  "lookFor": [
+   "White-painted pole bases",
+   "ș / ț"
+  ]
+ },
+ {
+  "id": "is-south-coast",
+  "country": "IS",
+  "title": "Iceland's south coast",
+  "lat": 63.94,
+  "lng": -20.99,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards"
+  ],
+  "headline": "Yellow bollards on black volcanic ground: Iceland.",
+  "notes": [
+   "Iceland's bollards are thin and pure yellow.",
+   "Treeless lava fields covered in moss.",
+   "Icelandic þ and ð."
+  ],
+  "lookFor": [
+   "Yellow bollards",
+   "Lava fields"
+  ]
+ },
+ {
+  "id": "ee-countryside",
+  "country": "EE",
+  "title": "Estonian countryside",
+  "lat": 58.9,
+  "lng": 25.4,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "baltics",
+   "bollards"
+  ],
+  "headline": "Round bollards and õ: Estonia.",
+  "notes": [
+   "Baltic bollards: Estonia round, Latvia flat, Lithuania triangular.",
+   "õ is Estonian-only; 'tee' means road.",
+   "Coarse salt-and-pepper asphalt and short edge dashes."
+  ],
+  "lookFor": [
+   "Round bollard",
+   "õ"
+  ]
+ },
+ {
+  "id": "lv-vidzeme",
+  "country": "LV",
+  "title": "Vidzeme, Latvia",
+  "lat": 57.2,
+  "lng": 25.2,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "baltics",
+   "poles"
+  ],
+  "headline": "Flat bollards and alternating hooks on poles: Latvia.",
+  "notes": [
+   "Latvia's bollards are flat plastic.",
+   "Wooden poles have hooks alternating left and right.",
+   "Latvian uses macrons (ā, ē, ī, ū) and 'iela'."
+  ],
+  "lookFor": [
+   "Flat bollard",
+   "Alternating hooks"
+  ]
+ },
+ {
+  "id": "lt-kaunas",
+  "country": "LT",
+  "title": "Near Kaunas",
+  "lat": 54.95,
+  "lng": 23.95,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "baltics"
+  ],
+  "headline": "'g.' on street signs and red-bordered chevrons: Lithuania.",
+  "notes": [
+   "Lithuanian street names end in 'g.'.",
+   "Single chevron signs have a red border, unique worldwide.",
+   "Triangular-top bollards with orange reflectors."
+  ],
+  "lookFor": [
+   "'g.' street names",
+   "Red-bordered chevrons"
+  ]
+ },
+ {
+  "id": "gr-peloponnese",
+  "country": "GR",
+  "title": "Peloponnese",
+  "lat": 37.55,
+  "lng": 22.75,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "script"
+  ],
+  "headline": "Greek script and very tall wooden poles: Greece.",
+  "notes": [
+   "The Greek alphabet settles it; signs often add a Latin transliteration.",
+   "Greek wooden poles are noticeably taller than elsewhere in Europe.",
+   "Little roadside shrines and olive groves."
+  ],
+  "lookFor": [
+   "Greek letters",
+   "Tall wooden poles"
+  ]
+ },
+ {
+  "id": "pt-coimbra",
+  "country": "PT",
+  "title": "Near Coimbra",
+  "lat": 40.2,
+  "lng": -8.42,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "plates"
+  ],
+  "headline": "Yellow strip on plates and eucalyptus: Portugal.",
+  "notes": [
+   "Older Portuguese plates have a yellow strip on the right.",
+   "Tiny bollards without a red reflector.",
+   "Portuguese ã, õ; eucalyptus and hydrangeas."
+  ],
+  "lookFor": [
+   "Yellow plate strip",
+   "ã / õ"
+  ]
+ },
+ {
+  "id": "no-gudbrandsdal",
+  "country": "NO",
+  "title": "Gudbrandsdalen",
+  "lat": 61.4,
+  "lng": 9.8,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "road-lines"
+  ],
+  "headline": "Yellow centre line in Europe: Norway.",
+  "notes": [
+   "Norway has a yellow dashed centre line with long white edge dashes.",
+   "Green plates on business vans.",
+   "Red and white wooden houses in steep valleys."
+  ],
+  "lookFor": [
+   "Yellow centre line",
+   "Green van plates"
+  ]
+ },
+ {
+  "id": "se-bergslagen",
+  "country": "SE",
+  "title": "Central Sweden",
+  "lat": 59.4,
+  "lng": 15.2,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "road-lines"
+  ],
+  "headline": "Very short edge dashes and reddish asphalt: Sweden.",
+  "notes": [
+   "Swedish edge dashes are very short.",
+   "Asphalt often has a red tint.",
+   "Falu-red wooden houses, birch and spruce."
+  ],
+  "lookFor": [
+   "Short edge dashes",
+   "Red asphalt"
+  ]
+ },
+ {
+  "id": "fi-tampere",
+  "country": "FI",
+  "title": "Around Tampere",
+  "lat": 61.55,
+  "lng": 23.65,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "script"
+  ],
+  "headline": "Double letters in place names and the snow-pole band near the top: Finland.",
+  "notes": [
+   "Finnish has long words with double vowels and consonants; 'tie' is road.",
+   "Snow poles have the white band high up (Sweden/Norway: lower).",
+   "Finland is the only European country with low-quality 'crap cam'."
+  ],
+  "lookFor": [
+   "Double letters",
+   "Snow poles"
+  ]
+ },
+ {
+  "id": "cz-bohemia",
+  "country": "CZ",
+  "title": "Central Bohemia",
+  "lat": 49.85,
+  "lng": 15.1,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "bollards"
+  ],
+  "headline": "Two orange reflector sections and ř: Czechia.",
+  "notes": [
+   "Czechia and Slovakia share a bollard with two orange sections.",
+   "ř and ů are Czech-only; Slovak uses ä, ľ, ô instead.",
+   "Rolling farmland, orange-and-black chevrons on poles."
+  ],
+  "lookFor": [
+   "ř / ů",
+   "Orange-sectioned bollard"
+  ]
+ },
+ {
+  "id": "at-tyrol",
+  "country": "AT",
+  "title": "Inn valley, Tyrol",
+  "lat": 47.3,
+  "lng": 11.55,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "bollards",
+   "alps"
+  ],
+  "headline": "Black-capped bollard with a very dark red reflector in the Alps: Austria.",
+  "notes": [
+   "Austria, Slovenia and Montenegro share a black-cap bollard; Austria's reflector is the darkest.",
+   "Plates have thin red edges top and bottom.",
+   "German with ß; onion-domed churches."
+  ],
+  "lookFor": [
+   "Dark red reflector",
+   "Red-edged plates"
+  ]
+ },
+ {
+  "id": "si-ljubljana",
+  "country": "SI",
+  "title": "Near Ljubljana",
+  "lat": 46.1,
+  "lng": 14.6,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "bollards",
+   "alps"
+  ],
+  "headline": "Black-cap bollard with a bright red reflector and no German: Slovenia.",
+  "notes": [
+   "Same bollard as Austria but with a brighter red reflector.",
+   "Concrete blocks at the base of poles.",
+   "Dense forest; č, š, ž but no ć or đ."
+  ],
+  "lookFor": [
+   "Bright red reflector",
+   "Concrete pole bases"
+  ]
+ },
+ {
+  "id": "hr-slavonia",
+  "country": "HR",
+  "title": "Slavonia",
+  "lat": 45.5,
+  "lng": 18.4,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "plates"
+  ],
+  "headline": "Checkerboard shield on plates: Croatia.",
+  "notes": [
+   "Croatian plates show the red-and-white checkerboard shield.",
+   "Bollard with a short white top above the red reflector (Hungary's is taller).",
+   "Flat guardrails, unfinished brick houses inland."
+  ],
+  "lookFor": [
+   "Checkerboard",
+   "Short bollard top"
+  ]
+ },
+ {
+  "id": "bg-thrace",
+  "country": "BG",
+  "title": "Upper Thracian Plain",
+  "lat": 42.15,
+  "lng": 24.95,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "cyrillic"
+  ],
+  "headline": "Cyrillic with Latin on blue signs and EU plates: Bulgaria.",
+  "notes": [
+   "Bulgaria is the only EU country using Cyrillic.",
+   "Blue direction signs repeat names in Latin letters.",
+   "Pale asphalt with black tar patches and loosely tiled roofs."
+  ],
+  "lookFor": [
+   "Blue signs",
+   "ъ in words"
+  ]
+ },
+ {
+  "id": "gb-cotswolds",
+  "country": "GB",
+  "title": "Cotswolds",
+  "lat": 51.85,
+  "lng": -1.85,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "left-driving",
+   "plates"
+  ],
+  "headline": "Left traffic, white front and yellow rear plates: United Kingdom.",
+  "notes": [
+   "UK plates are white at the front and yellow at the back.",
+   "Cat's eyes in the centre line; long centre dashes.",
+   "Wooden poles with flat tops (Ireland's are cut at an angle)."
+  ],
+  "lookFor": [
+   "Yellow rear plates",
+   "Cat's eyes"
+  ]
+ },
+ {
+  "id": "ie-galway",
+  "country": "IE",
+  "title": "County Galway",
+  "lat": 53.35,
+  "lng": -8.9,
+  "difficulty": 1,
+  "tags": [
+   "europe",
+   "left-driving",
+   "road-lines"
+  ],
+  "headline": "Left traffic with yellow dashed edge lines: Ireland.",
+  "notes": [
+   "Irish roads have yellow (often dashed) edge lines.",
+   "Bilingual Irish/English signs; yellow diamond warning signs.",
+   "White plates at both ends, unlike the UK."
+  ],
+  "lookFor": [
+   "Yellow edge lines",
+   "Bilingual signs"
+  ]
+ },
+ {
+  "id": "ru-golden-ring",
+  "country": "RU",
+  "title": "Golden Ring",
+  "lat": 56.3,
+  "lng": 38.6,
+  "difficulty": 2,
+  "tags": [
+   "europe",
+   "cyrillic"
+  ],
+  "headline": "Russian Cyrillic and long white plates without an EU strip: Russia.",
+  "notes": [
+   "Russian uses ы and э (Ukrainian and Bulgarian don't).",
+   "Plates are long and white with a small flag on the right.",
+   "White-painted poles with a black base; tall trees around Moscow."
+  ],
+  "lookFor": [
+   "ы / э",
+   "No EU strip"
+  ]
+ },
+ {
+  "id": "br-sao-carlos",
+  "country": "BR",
+  "title": "São Paulo interior",
+  "lat": -22.02,
+  "lng": -47.89,
+  "difficulty": 1,
+  "tags": [
+   "americas",
+   "poles",
+   "soil"
+  ],
+  "headline": "Red soil, sugar cane and sectioned poles: São Paulo state, Brazil.",
+  "notes": [
+   "Brazilian concrete poles are sectioned with holes to the top.",
+   "Red soil with sugar cane points to São Paulo state.",
+   "Portuguese text with ã and ç."
+  ],
+  "lookFor": [
+   "Sectioned poles",
+   "Red soil"
+  ]
+ },
+ {
+  "id": "ar-la-pampa",
+  "country": "AR",
+  "title": "La Pampa grid",
+  "lat": -36.62,
+  "lng": -64.3,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "plates",
+   "road-lines"
+  ],
+  "headline": "Yellow centre lines, black-dot plates and a north-south grid: La Pampa, Argentina.",
+  "notes": [
+   "Older Argentine plates are short and black, reading as a black dot through the blur.",
+   "Yellow centre lines with white edges (Chile: all white).",
+   "Roads in La Pampa run exactly north-south or east-west."
+  ],
+  "lookFor": [
+   "Black-dot plates",
+   "Grid roads"
+  ]
+ },
+ {
+  "id": "cl-central-valley",
+  "country": "CL",
+  "title": "Chile's central valley",
+  "lat": -34.6,
+  "lng": -71.0,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "road-lines"
+  ],
+  "headline": "All-white road lines in South America: Chile.",
+  "notes": [
+   "Chile is the South American country with white centre lines.",
+   "Squared concrete poles hollow at the bottom.",
+   "Andes to the east; vineyards in the central valley."
+  ],
+  "lookFor": [
+   "White centre line",
+   "Hollow poles"
+  ]
+ },
+ {
+  "id": "pe-chincha",
+  "country": "PE",
+  "title": "Peruvian coastal desert",
+  "lat": -13.42,
+  "lng": -76.13,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "bollards",
+   "poles"
+  ],
+  "headline": "Yellow bollards and same-direction pole hangers: Peru.",
+  "notes": [
+   "Peruvian bollards are white with yellow.",
+   "Poles with three hangers all pointing one way are Peru-only.",
+   "Coastal desert with sand-coloured towns."
+  ],
+  "lookFor": [
+   "Yellow bollards",
+   "Pole hangers"
+  ]
+ },
+ {
+  "id": "co-pereira",
+  "country": "CO",
+  "title": "Coffee region",
+  "lat": 4.81,
+  "lng": -75.69,
+  "difficulty": 1,
+  "tags": [
+   "americas",
+   "plates"
+  ],
+  "headline": "Yellow plates on every car: Colombia.",
+  "notes": [
+   "All Colombian plates are yellow.",
+   "Sign backs painted white with a cross frame ('Colombian cross').",
+   "Green mountains; black-and-yellow striped poles."
+  ],
+  "lookFor": [
+   "Yellow plates",
+   "Colombian cross"
+  ]
+ },
+ {
+  "id": "mx-guanajuato",
+  "country": "MX",
+  "title": "Bajío, Mexico",
+  "lat": 20.95,
+  "lng": -101.4,
+  "difficulty": 1,
+  "tags": [
+   "americas",
+   "poles"
+  ],
+  "headline": "Octagonal concrete poles and ALTO signs: Mexico.",
+  "notes": [
+   "Mexican concrete poles are octagonal.",
+   "Stop signs say ALTO (South America uses PARE).",
+   "Red brick towns in west-central Mexico; topes (speed bumps) everywhere."
+  ],
+  "lookFor": [
+   "Octagonal poles",
+   "ALTO"
+  ]
+ },
+ {
+  "id": "us-iowa",
+  "country": "US",
+  "title": "Rural Iowa",
+  "lat": 41.7,
+  "lng": -93.4,
+  "difficulty": 1,
+  "tags": [
+   "americas",
+   "road-lines"
+  ],
+  "headline": "Yellow centre lines and SPEED LIMIT signs in mph: United States.",
+  "notes": [
+   "US roads have yellow centre lines and white edges.",
+   "Speed signs read SPEED LIMIT in mph (Canada: MAXIMUM, km/h).",
+   "The Iowa bollard looks like a letter 'i': a round reflector over a white strip."
+  ],
+  "lookFor": [
+   "SPEED LIMIT",
+   "Iowa bollard"
+  ]
+ },
+ {
+  "id": "ca-saskatchewan",
+  "country": "CA",
+  "title": "Saskatchewan prairie",
+  "lat": 50.45,
+  "lng": -104.4,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "signs"
+  ],
+  "headline": "MAXIMUM speed signs on the prairie: Canada.",
+  "notes": [
+   "Canadian speed signs say MAXIMUM in km/h.",
+   "Township road numbers count roughly miles north of the US border.",
+   "Flat grid of gravel roads and grain elevators."
+  ],
+  "lookFor": [
+   "MAXIMUM",
+   "Township road signs"
+  ]
+ },
+ {
+  "id": "uy-interior",
+  "country": "UY",
+  "title": "Uruguayan interior",
+  "lat": -34.4,
+  "lng": -56.0,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "poles"
+  ],
+  "headline": "Trident pole tops on flat pasture: Uruguay.",
+  "notes": [
+   "Uruguayan poles often have a trident: two insulators low, one high.",
+   "Double yellow centre lines with a dashed white between.",
+   "White Mercosur plates; flat green pasture."
+  ],
+  "lookFor": [
+   "Trident poles"
+  ]
+ },
+ {
+  "id": "gt-antigua",
+  "country": "GT",
+  "title": "Antigua Guatemala",
+  "lat": 14.56,
+  "lng": -90.73,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "car-meta"
+  ],
+  "headline": "Roof rack in frame and volcanoes: Guatemala.",
+  "notes": [
+   "Guatemala's Gen 3 car shows its roof rack in almost every frame.",
+   "Colourful chicken buses and volcanic highlands.",
+   "ALTO stop signs."
+  ],
+  "lookFor": [
+   "Roof rack",
+   "Volcanoes"
+  ]
+ },
+ {
+  "id": "ec-quito",
+  "country": "EC",
+  "title": "Quito outskirts",
+  "lat": -0.2,
+  "lng": -78.45,
+  "difficulty": 2,
+  "tags": [
+   "americas",
+   "plates"
+  ],
+  "headline": "White plates with a coloured top band on the equator: Ecuador.",
+  "notes": [
+   "Ecuadorian plates are white with an orange or yellow band on top.",
+   "Bollards with two red sections.",
+   "The sun sits almost overhead at midday."
+  ],
+  "lookFor": [
+   "Plate band",
+   "Overhead sun"
+  ]
+ },
+ {
+  "id": "jp-nagano",
+  "country": "JP",
+  "title": "Nagano countryside",
+  "lat": 36.2,
+  "lng": 138.15,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "left-driving",
+   "poles"
+  ],
+  "headline": "Left traffic, kana and striped pole guards: Japan.",
+  "notes": [
+   "Japanese poles have yellow-and-black vertical stripes near the base.",
+   "Kana (ひらがな, カタカナ) mixed with kanji.",
+   "Convex mirrors at junctions; small white or yellow kei plates."
+  ],
+  "lookFor": [
+   "Pole stripes",
+   "Kana"
+  ]
+ },
+ {
+  "id": "th-central",
+  "country": "TH",
+  "title": "Central Thailand",
+  "lat": 14.3,
+  "lng": 100.6,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "left-driving",
+   "poles"
+  ],
+  "headline": "Square poles dotted all the way up and Thai script: Thailand.",
+  "notes": [
+   "Thai concrete poles are square with holes running the full height.",
+   "Thai script has loops on most letters.",
+   "Left traffic; Laos and Cambodia next door drive on the right."
+  ],
+  "lookFor": [
+   "Dotted square poles",
+   "Thai script"
+  ]
+ },
+ {
+  "id": "kh-siem-reap",
+  "country": "KH",
+  "title": "Siem Reap province",
+  "lat": 13.4,
+  "lng": 103.9,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "script"
+  ],
+  "headline": "Khmer script, right-hand traffic and sugar palms: Cambodia.",
+  "notes": [
+   "Khmer script is spikier than Thai.",
+   "Cambodia drives on the right, unlike Thailand.",
+   "Lone sugar palms in rice fields, stilt houses, red dirt."
+  ],
+  "lookFor": [
+   "Khmer script",
+   "Sugar palms"
+  ]
+ },
+ {
+  "id": "la-vang-vieng",
+  "country": "LA",
+  "title": "Vang Vieng",
+  "lat": 18.93,
+  "lng": 102.45,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "plates",
+   "car-meta"
+  ],
+  "headline": "Yellow plates, right traffic and karst towers: Laos.",
+  "notes": [
+   "Laos uses yellow plates on private cars (Cambodia white).",
+   "Lao script is rounder than Thai.",
+   "Big karst towers around Vang Vieng; the car with bars shows outside Vientiane."
+  ],
+  "lookFor": [
+   "Yellow plates",
+   "Karst"
+  ]
+ },
+ {
+  "id": "my-melaka",
+  "country": "MY",
+  "title": "Melaka countryside",
+  "lat": 2.25,
+  "lng": 102.3,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "left-driving",
+   "poles"
+  ],
+  "headline": "Black sticker on concrete poles and black plates: peninsular Malaysia.",
+  "notes": [
+   "Peninsular Malaysian poles carry a black sticker with white numbers.",
+   "Plates are black with white letters.",
+   "Oil-palm plantations; Malay words like 'Jalan' and 'Awas'."
+  ],
+  "lookFor": [
+   "Black pole sticker",
+   "Oil palms"
+  ]
+ },
+ {
+  "id": "id-bali",
+  "country": "ID",
+  "title": "Bali",
+  "lat": -8.5,
+  "lng": 115.26,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "left-driving"
+  ],
+  "headline": "Hindu temple gates, scooters and left traffic: Bali, Indonesia.",
+  "notes": [
+   "Bali's ornate stone gates and temples are unique in mostly Muslim Indonesia.",
+   "Indonesian plates are black (older) or white; three sections.",
+   "Southern hemisphere: the sun is to the north."
+  ],
+  "lookFor": [
+   "Temple gates",
+   "Scooters"
+  ]
+ },
+ {
+  "id": "ph-luzon",
+  "country": "PH",
+  "title": "Central Luzon",
+  "lat": 15.15,
+  "lng": 120.6,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "vehicles"
+  ],
+  "headline": "Jeepneys and tricycles with English signs: Philippines.",
+  "notes": [
+   "Jeepneys and motorbike tricycles are everywhere.",
+   "Right traffic, English plus Filipino ('Barangay').",
+   "Concrete slab roads; basketball hoops by the road."
+  ],
+  "lookFor": [
+   "Jeepneys",
+   "Tricycles"
+  ]
+ },
+ {
+  "id": "tw-taichung",
+  "country": "TW",
+  "title": "Taichung",
+  "lat": 24.15,
+  "lng": 120.67,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "poles"
+  ],
+  "headline": "Diagonal orange-and-black pole stripes to the ground: Taiwan.",
+  "notes": [
+   "Taiwanese poles have diagonal orange-black stripes reaching the ground.",
+   "Traditional Chinese characters; right traffic.",
+   "Scooters everywhere."
+  ],
+  "lookFor": [
+   "Pole stripes",
+   "Traditional Chinese"
+  ]
+ },
+ {
+  "id": "lk-kandy",
+  "country": "LK",
+  "title": "Kandy hills",
+  "lat": 7.29,
+  "lng": 80.63,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "left-driving",
+   "script"
+  ],
+  "headline": "Round Sinhala script and dotted poles: Sri Lanka.",
+  "notes": [
+   "Sinhala is round and bubbly with no top line.",
+   "Square poles with dots only near the top.",
+   "Tuk-tuks and yellow plates."
+  ],
+  "lookFor": [
+   "Sinhala",
+   "Dots near the top only"
+  ]
+ },
+ {
+  "id": "bd-dhaka",
+  "country": "BD",
+  "title": "Dhaka outskirts",
+  "lat": 23.88,
+  "lng": 90.4,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "left-driving",
+   "script"
+  ],
+  "headline": "Bengali script, green CNGs and flat wet land: Bangladesh.",
+  "notes": [
+   "Bengali letters hang from a top bar with triangular shapes.",
+   "Green CNG auto-rickshaws.",
+   "Raised roads above rice paddies."
+  ],
+  "lookFor": [
+   "Bengali",
+   "CNGs"
+  ]
+ },
+ {
+  "id": "in-delhi",
+  "country": "IN",
+  "title": "Delhi NCR",
+  "lat": 28.55,
+  "lng": 77.2,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "left-driving"
+  ],
+  "headline": "Devanagari, auto-rickshaws and left traffic: India.",
+  "notes": [
+   "Hindi in Devanagari plus English on signs.",
+   "Yellow-green auto-rickshaws.",
+   "Black-and-yellow kerbs; crowded streets."
+  ],
+  "lookFor": [
+   "Devanagari",
+   "Auto-rickshaws"
+  ]
+ },
+ {
+  "id": "kz-almaty",
+  "country": "KZ",
+  "title": "Almaty region",
+  "lat": 43.3,
+  "lng": 77.1,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "cyrillic",
+   "car-meta"
+  ],
+  "headline": "White truck and Kazakh letters: Kazakhstan.",
+  "notes": [
+   "Kazakhstan was covered by a white truck.",
+   "Kazakh adds ә, ғ, қ, ң, ө, ұ, ү, һ to Cyrillic.",
+   "Mountains near Almaty, endless steppe elsewhere."
+  ],
+  "lookFor": [
+   "White truck",
+   "қ / ә"
+  ]
+ },
+ {
+  "id": "tr-izmir",
+  "country": "TR",
+  "title": "Aegean Turkey",
+  "lat": 38.45,
+  "lng": 27.25,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "script"
+  ],
+  "headline": "Turkish ğ and ı, metal poles and minarets: Turkey.",
+  "notes": [
+   "Turkish uses ğ, ı, ş, ç; streets are 'Sokak' and 'Caddesi'.",
+   "Lots of metal poles, including flat lattice 'A' poles.",
+   "DUR stop signs."
+  ],
+  "lookFor": [
+   "ğ / ı",
+   "Metal poles"
+  ]
+ },
+ {
+  "id": "il-negev",
+  "country": "IL",
+  "title": "Northern Negev",
+  "lat": 31.25,
+  "lng": 34.79,
+  "difficulty": 1,
+  "tags": [
+   "asia",
+   "plates",
+   "script"
+  ],
+  "headline": "Hebrew and yellow plates: Israel.",
+  "notes": [
+   "Israeli plates are yellow front and back with a blue strip.",
+   "Hebrew next to Arabic and English.",
+   "Yellow edge lines and painted kerbs."
+  ],
+  "lookFor": [
+   "Yellow plates",
+   "Hebrew"
+  ]
+ },
+ {
+  "id": "jo-amman",
+  "country": "JO",
+  "title": "Amman",
+  "lat": 31.95,
+  "lng": 35.91,
+  "difficulty": 2,
+  "tags": [
+   "asia",
+   "car-meta"
+  ],
+  "headline": "Black Google car and limestone cube houses: Jordan.",
+  "notes": [
+   "Jordan's car coverage was shot by a black car.",
+   "Cream limestone houses with flat roofs.",
+   "Thin metal poles; yellow edge lines with a white centre."
+  ],
+  "lookFor": [
+   "Black car",
+   "Limestone"
+  ]
+ },
+ {
+  "id": "za-western-cape",
+  "country": "ZA",
+  "title": "Western Cape winelands",
+  "lat": -33.75,
+  "lng": 18.95,
+  "difficulty": 1,
+  "tags": [
+   "africa",
+   "left-driving",
+   "road-lines"
+  ],
+  "headline": "Yellow edge lines with a white centre and left traffic: South Africa.",
+  "notes": [
+   "Southern Africa paints its road edges yellow and the centre white.",
+   "Walls with electric fencing everywhere.",
+   "Western Cape has metal 'A' pole tops, mountains and vineyards."
+  ],
+  "lookFor": [
+   "Yellow edges",
+   "Electric fences"
+  ]
+ },
+ {
+  "id": "ls-maseru",
+  "country": "LS",
+  "title": "Lesotho lowlands",
+  "lat": -29.4,
+  "lng": 27.65,
+  "difficulty": 2,
+  "tags": [
+   "africa",
+   "left-driving",
+   "terrain"
+  ],
+  "headline": "Treeless table mountains and blue plates: Lesotho.",
+  "notes": [
+   "Lesotho's mountains are flat-topped and almost bare.",
+   "Plates are blue.",
+   "People in wool blankets; round stone houses."
+  ],
+  "lookFor": [
+   "Table mountains",
+   "Blue plates"
+  ]
+ },
+ {
+  "id": "bw-gaborone",
+  "country": "BW",
+  "title": "Southern Botswana",
+  "lat": -24.55,
+  "lng": 25.85,
+  "difficulty": 2,
+  "tags": [
+   "africa",
+   "left-driving"
+  ],
+  "headline": "Flat dry bush and tall dark wooden poles: Botswana.",
+  "notes": [
+   "Botswana is very flat and dry.",
+   "Tall dark wooden poles, often A-frames.",
+   "Yellow edge lines like South Africa."
+  ],
+  "lookFor": [
+   "Flat bush",
+   "Dark poles"
+  ]
+ },
+ {
+  "id": "sn-thies",
+  "country": "SN",
+  "title": "Thiès region",
+  "lat": 14.75,
+  "lng": -16.9,
+  "difficulty": 2,
+  "tags": [
+   "africa",
+   "plates"
+  ],
+  "headline": "Fully blue plates and French road furniture: Senegal.",
+  "notes": [
+   "Senegalese plates are entirely blue.",
+   "French-style bollards, signs and long edge dashes.",
+   "White kilometre markers with red tops."
+  ],
+  "lookFor": [
+   "Blue plates",
+   "French bollards"
+  ]
+ },
+ {
+  "id": "ug-kampala",
+  "country": "UG",
+  "title": "Kampala outskirts",
+  "lat": 0.35,
+  "lng": 32.65,
+  "difficulty": 2,
+  "tags": [
+   "africa",
+   "left-driving",
+   "soil"
+  ],
+  "headline": "Very red dirt roads, boda-bodas and left traffic: Uganda.",
+  "notes": [
+   "Uganda's roads are red and mostly unpaved.",
+   "Coverage by a white truck without a roof rack.",
+   "Motorbike taxis (boda-bodas) everywhere."
+  ],
+  "lookFor": [
+   "Red dirt",
+   "Boda-bodas"
+  ]
+ },
+ {
+  "id": "rw-kigali",
+  "country": "RW",
+  "title": "Kigali hills",
+  "lat": -1.95,
+  "lng": 30.1,
+  "difficulty": 2,
+  "tags": [
+   "africa"
+  ],
+  "headline": "Moto-taxi riders in vests and right-hand traffic: Rwanda.",
+  "notes": [
+   "Rwanda drives on the right, unlike its East African neighbours.",
+   "Moto-taxi riders wear coloured vests and helmets.",
+   "Endless terraced green hills."
+  ],
+  "lookFor": [
+   "Moto vests",
+   "Right traffic"
+  ]
+ },
+ {
+  "id": "au-adelaide",
+  "country": "AU",
+  "title": "Adelaide suburbs",
+  "lat": -34.92,
+  "lng": 138.62,
+  "difficulty": 1,
+  "tags": [
+   "oceania",
+   "left-driving",
+   "poles"
+  ],
+  "headline": "Stobie poles: South Australia.",
+  "notes": [
+   "Adelaide's poles are Stobie poles: two steel rails with concrete between.",
+   "Australian bollard: red rectangle on the left, white on the right.",
+   "White road lines and eucalyptus."
+  ],
+  "lookFor": [
+   "Stobie poles",
+   "Australian bollard"
+  ]
+ },
+ {
+  "id": "au-tasmania",
+  "country": "AU",
+  "title": "Tasmania",
+  "lat": -42.1,
+  "lng": 147.1,
+  "difficulty": 2,
+  "tags": [
+   "oceania",
+   "left-driving",
+   "poles"
+  ],
+  "headline": "Olive-green possum guards: Tasmania.",
+  "notes": [
+   "Olive-green bands around poles are possum guards, Tasmania-only within Australia.",
+   "Green, hilly and cooler than mainland Australia."
+  ],
+  "lookFor": [
+   "Possum guards"
+  ]
+ },
+ {
+  "id": "nz-waikato",
+  "country": "NZ",
+  "title": "Waikato",
+  "lat": -37.8,
+  "lng": 175.4,
+  "difficulty": 1,
+  "tags": [
+   "oceania",
+   "left-driving",
+   "bollards"
+  ],
+  "headline": "Bollard with red wrapping around the edge: New Zealand.",
+  "notes": [
+   "New Zealand's bollard has red wrapping round the edge with a white reflector inside.",
+   "Hollow concrete poles in the North Island with metal possum guards.",
+   "Rolling green pasture and fence posts along the road."
+  ],
+  "lookFor": [
+   "NZ bollard",
+   "Fence posts"
+  ]
+ }
+]
