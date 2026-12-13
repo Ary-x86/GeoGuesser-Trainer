@@ -223,7 +223,7 @@ seed("ru-golden-ring", "RU", "Golden Ring", 56.30, 38.60, 2, ["europe", "cyrilli
      "Russian Cyrillic and long white plates without an EU strip: Russia.",
      ["Russian uses ы and э (Ukrainian and Bulgarian don't).",
       "Plates are long and white with a small flag on the right.",
-      "White-painted poles with a black base; tall trees around Moscow."],
+      "Sign posts painted white with a black base; tall trees around Moscow."],
      ["ы / э", "No EU strip"])
 
 # ---- Americas -------------------------------------------------------------------

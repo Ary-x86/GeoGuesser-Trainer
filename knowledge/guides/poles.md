@@ -30,7 +30,7 @@ Poles are everywhere, rarely change, and often differ between neighbours. They a
 - **Taiwan**: orange/black diagonal stripes to the ground. **Japan**: yellow/black vertical stripes. **South Korea**: thicker yellow stripes that stop above the ground, spike on top.
 - **Peru**: three hangers all pointing the same way. **Argentina**: alternating hangers.
 - **Uruguay**: trident top (two insulators low, one high).
-- **Russia**: white-painted with a black "sock" at the base.
+- **Russia**: concrete poles are generic, but sign posts are painted white with a black "sock" at the base.
 
 ## Wood and metal
 

@@ -22,6 +22,7 @@ Everything else drives on the right. Rwanda is the odd one in East Africa: it dr
 3. **Signs** face oncoming traffic; you see the back of signs meant for the other lane.
 4. **Bollard reflectors**: the coloured (often red) reflector is usually on the side facing your direction of travel. In Australia red is on the left; in right-driving Europe, on the right.
 5. **Road markings**: arrows, "LOOK RIGHT" text, and which side the slip lanes join.
+6. **The Google car itself**: in Gen 4 outside Europe and Africa you see the car's bonnet; in Europe and South Africa you see its back. Whichever end you see, the side of the road it sits on tells you the direction of travel.
 
 ## Combine with the sun
 

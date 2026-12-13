@@ -216,6 +216,7 @@ summary: Flat Baltic forest country. Round bollards, Finnish-looking words with 
 - [road_lines|medium] Short outer dashes like Sweden.
 - [infrastructure|medium] Coarse "salt and pepper" road surface.
 - [vegetation|weak] White wildflowers along roads are unusually common.
+- [car|weak] A slight green tint over the coverage.
 ### Confusions
 - LV: Latvian bollards are flat; poles with alternating hooks.
 - LT: Lithuanian bollards have a triangular top.
@@ -274,6 +275,7 @@ summary: Huge and varied. French bollards, plates with two blue strips and Frenc
 - [signs|medium] Town entry signs white with a red border; white arrow direction signs; "Rue", "Route".
 - [poles|medium] Concrete poles with a "lat pull-down" bar on top.
 - [vegetation|weak] Lavender fields in Provence; vineyards.
+- [car|medium] Long antenna with a small flag on it is France-only.
 ### Confusions
 - BE: Belgian plates have red text and no right-hand strip.
 - LU: Yellow plates.
@@ -352,6 +354,7 @@ summary: Treeless volcanic landscape with yellow bollards: one of the easiest co
 - [script|strong] Icelandic þ and ð.
 - [terrain|strong] Black volcanic soil, moss-covered lava fields, no trees.
 - [car|medium] White Google car with a long antenna.
+- [car|medium] White car with a long ribbed antenna; a white 'ghost' of the car shows in the blur.
 ### Confusions
 - FO: Faroe Islands are greener and steeper, no yellow bollards.
 - NO: Norway has trees and yellow centre lines.
@@ -390,6 +393,7 @@ summary: Plates with two blue strips, shutters, terracotta and black-tipped boll
 - [road_lines|medium] "Italian road lines": white edge lines and no centre line on minor roads.
 - [architecture|medium] Window shutters on most houses; two- or three-storey houses.
 - [script|medium] "Via", "Strada", "Comune di".
+- [plates|medium] Front plates are short, about two-thirds the length of the rear plate.
 ### Confusions
 - SM: Same bollard, but bollards everywhere and hilly; small white plates.
 - AL: Same bollard; Albanian text, sky rifts.
@@ -547,6 +551,8 @@ summary: Few covered roads; the Gen 3 car never has an antenna.
 - [script|strong] Macedonian Cyrillic letters Ѓ, Ќ, Ѕ, Ј with Latin transliteration.
 - [signs|medium] Black backs of signs.
 - [infrastructure|weak] Trees planted between guardrails on the motorway west of Skopje.
+### Regions
+- **Kičevo southward (E65)**: A big green truck follows the antenna-less car.
 ### Confusions
 - RS: Also no antenna, but flat guardrails and letters Ђ, Ћ.
 - BG: Car has an antenna; blue signs.
@@ -622,6 +628,8 @@ summary: Holy poles with white-painted bottoms, Romanian ș/ț, and village life
 - [architecture|medium] Metal or corrugated roofs in the south and east; Hungarian-like houses in Transylvania.
 - [poles|weak] Yellow stickers or paint on poles.
 - [vehicles|weak] Horse carts on rural roads.
+### Regions
+- **Constanța county**: Black-and-white striped concrete poles.
 ### Confusions
 - HU: Unpainted holy poles, Hungarian text.
 
@@ -638,11 +646,17 @@ summary: Vast. Russian Cyrillic, long white plates with no EU strip, and bollard
 ### Clues
 - [plates|strong] Long white plates without an EU strip; small flag on the right.
 - [bollards|medium] Many bollards around junctions; "kite on a stick" bollard only in Siberia.
-- [poles|medium] White-painted poles with a black "sock" at the base.
+- [signs|medium] Sign posts painted white with a black "sock" at the base.
 - [climate|weak] Very hazy coverage around Yakutsk (2021 wildfires).
+- [car|weak] Black car with a long antenna.
 ### Regions
 - **Moscow region**: Taller trees than elsewhere in Russia.
 - **Siberia / Far East**: Kite-shaped bollards on poles.
+- **Ulyanovsk Oblast**: Red-and-white striped poles.
+- **Samara Oblast**: Thick black-and-white striped poles.
+- **Kaliningrad**: Autumn coverage with a long antenna.
+- **Around Surgut**: Sandy roadsides.
+- **Sakhalin**: Giant cabbage-like roadside plants (also in Hokkaido).
 ### Confusions
 - UA: і, ї, є; red Google car.
 - BG: EU plates; ъ heavy.
@@ -735,6 +749,8 @@ summary: Dry interior, green north. The "shark" bollard and E plates are everywh
 - [signs|medium] Pedestrian-crossing sign with 8 stripes.
 - [script|medium] ñ; Catalan, Galician or Basque regionally.
 - [vegetation|weak] Plastic greenhouses in Almería.
+### Regions
+- **Extremadura**: Bollards with a green top.
 ### Confusions
 - PT: Portuguese ã/õ; yellow strip on plates.
 - AD: Mountains and Catalan with Spanish infrastructure.

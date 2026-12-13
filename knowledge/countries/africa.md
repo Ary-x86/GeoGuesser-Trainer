@@ -14,6 +14,8 @@ summary: Flat, dry savanna with left traffic, yellow edge lines and tall dark wo
 - [road_lines|medium] Yellow edge lines with white centre (southern Africa pattern).
 - [bollards|medium] Black-and-yellow posts.
 - [car|weak] 2012 Gen 3 coverage.
+### Regions
+- **North**: Sandy roadsides; palms around Nata.
 ### Confusions
 - ZA: More varied terrain, walls and gates, green signs.
 - NA: White truck; even drier with German place names.
@@ -48,6 +50,7 @@ summary: West African, English-speaking, right-hand traffic. The black tape on t
 - [poles|medium] Wooden poles with three-point tops; doubled poles joined with metal.
 - [terrain|medium] Green and hilly around Kumasi; drier savanna near Accra.
 - [car|weak] Newer coverage: grey or white pickup with a small antenna.
+- [car|medium] The tape sits on the front-right of the rack; the only other place with tape is Réunion.
 ### Confusions
 - NG: Police escort car; Brazil-like sectioned poles.
 - SN: Blue plates, French text.
@@ -71,6 +74,7 @@ summary: East Africa: left traffic, red dirt, the snorkel on the truck and yello
 ### Regions
 - **Mombasa coast**: Palms, thatch roofs, hot and humid.
 - **Rift Valley**: Dry escarpments and acacia.
+- **A3 road**: Three smudges on the camera lens.
 ### Confusions
 - UG: White truck without roof rack, very red unpaved roads.
 - TZ: Only Kilimanjaro and Gombe.
@@ -155,6 +159,8 @@ summary: West Africa's giant: the police escort car follows the Google car in ma
 - [poles|medium] Sectioned concrete poles that look Brazilian.
 - [plates|medium] Plates with a greenish tint.
 - [people|medium] Islamic dress more common in the north (Kano); Kano is greener than you expect.
+- [car|medium] The follow car is a Toyota Hilux police pickup with red-blue lights, seen behind the Google car.
+- [car|weak] Some 2023 coverage uses the low-quality 'crap cam'.
 ### Confusions
 - GH: Black tape on the car, no escort.
 - BR: Same poles but Portuguese and South America.
@@ -192,6 +198,7 @@ summary: French-speaking West Africa with fully blue plates and French road furn
 - [signs|medium] Town names in big black letters with a thick red or pink border.
 - [poles|medium] French sectioned poles with a lat-pull-down bar on top.
 - [terrain|weak] Sandy and dry in the north, greener in the south (Casamance).
+- [car|medium] A red 'sky rift' (the 'red snake') appears on one western road.
 ### Confusions
 - TN: Black plates and follow car.
 - GH: English, white plates.
@@ -232,6 +239,8 @@ summary: Small, hilly and golden-grassed with side-mounted insulators on wooden 
 - [vegetation|strong] Golden grass on rolling hills.
 - [poles|medium] Dark wooden poles, rarely with T-bars; insulators on side nibs.
 - [architecture|weak] Gated wealthy estates.
+### Regions
+- **MR8**: A long ridge runs along the east side of the road.
 ### Confusions
 - ZA: Many T-bar poles and walls everywhere.
 - LS: Treeless table mountains.

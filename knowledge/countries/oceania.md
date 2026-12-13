@@ -35,6 +35,9 @@ summary: Left traffic, white road lines, eucalyptus and the Australian bollard.
 - **Northern Territory**: Rusty metal holey poles.
 - **Tasmania**: Olive-green possum guards; hilly and green.
 - **Queensland**: Tropical north, cane fields.
+- **Western Australia**: Yellow sign posts; poles painted green at the bottom.
+- **New South Wales**: Yellow plates are common; red 'no stopping' signs (white elsewhere).
+- **Rural South Australia**: Small gaps in the edge line.
 ### Confusions
 - NZ: Red bollard wraps around the edge; greener and hillier.
 - ZA: Yellow edge lines.
@@ -68,6 +71,9 @@ summary: Green, hilly and left-hand traffic. The bollard with red wrapping aroun
 - [road_lines|medium] White lines; sometimes yellow no-passing lines.
 - [script|medium] Māori place names ("Wai-", "Whanga-").
 - [infrastructure|weak] Fence posts spammed along North Island roads.
+### Regions
+- **Wellington**: Road signs with a green rectangle.
+- **Blenheim / Marlborough**: Vineyards everywhere.
 ### Confusions
 - AU: Australian bollard, eucalyptus, red soil.
 - GB: Yellow rear plates.

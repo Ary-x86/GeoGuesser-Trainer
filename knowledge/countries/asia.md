@@ -51,6 +51,7 @@ summary: Flat, red-dirt and palm country with Khmer script and stilt houses. The
 - [vegetation|medium] Sugar palms standing alone in rice fields.
 - [architecture|medium] Wooden stilt houses.
 - [terrain|weak] Red-orange dirt roads.
+- [road_lines|medium] Yellow centre lines (India: white), useful when both show crap cam.
 ### Confusions
 - TH: Left traffic; Thai dotted square poles.
 - LA: Lao script is rounder and mountains are common.
@@ -99,6 +100,7 @@ summary: Huge and varied: left traffic, many scripts, auto-rickshaws and crowded
 - [script|strong] Devanagari in the north, Tamil, Telugu, Kannada and Malayalam scripts in the south.
 - [plates|medium] White private plates, yellow commercial plates.
 - [infrastructure|medium] Black-and-yellow striped kerbs and road dividers.
+- [road_lines|medium] White centre lines (Cambodia: yellow).
 ### Confusions
 - BD: Bengali script, green CNGs.
 - LK: Sinhala script, Sri Lankan dotted poles.
@@ -123,6 +125,9 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - **Bali**: Hindu temples, stone gates and offerings.
 - **Lesser Sunda Islands**: Long metal frames at the top of poles; drier landscape.
 - **Sumatra**: Minangkabau horn-shaped roofs in West Sumatra.
+- **Central Sulawesi**: Concrete bollards painted yellow, white and black.
+- **Central Kalimantan**: Green pavement on bridges.
+- **North Kalimantan**: Gen 4 coverage with a foggy blur on the camera.
 ### Confusions
 - MY: Malaysia also uses "Jalan" but has black plates with white letters and a black pole sticker on the peninsula.
 - PH: Right traffic, English signs.
@@ -184,6 +189,7 @@ summary: Desert and limestone towns with blocky houses.
 - [car|strong] Black Google car visible in non-trekker coverage.
 - [road_lines|medium] Yellow edge lines with white centre.
 - [terrain|weak] Dry rocky hills.
+- [car|medium] The black car has no antenna.
 ### Confusions
 - IL: Hebrew; yellow plates.
 - AE: Wealthier, flat sand desert.
@@ -309,6 +315,9 @@ summary: Empty grassland with gers and dirt tracks.
 - [architecture|strong] White felt gers (yurts) with fenced yards.
 - [script|medium] Mongolian Cyrillic with ө and ү.
 - [car|medium] Several cars: colourful side mirrors with roof bars, camping gear, or a snorkel.
+- [car|strong] Main car carries a tent/roof bag and a spare tyre on the back.
+### Regions
+- **Dalanzadgad**: The only Mongolian city with sunset coverage.
 ### Confusions
 - KZ: Kazakh steppe has roads and power lines; letters ә, қ.
 - KG: Mountains.
@@ -404,6 +413,7 @@ summary: Tropical island, left traffic, round Sinhala script and three distincti
 - [plates|medium] Yellow plates.
 - [car|weak] Red, white and blue car blur.
 - [infrastructure|weak] White bus stops and Buddhist statues.
+- [car|medium] New coverage uses a low camera with a big blur and no car visible.
 ### Confusions
 - IN: Devanagari; much more crowded.
 - TH: Thai dots run the full pole length.
@@ -441,6 +451,8 @@ summary: Left traffic, Thai script and the dotted square pole.
 - [infrastructure|medium] Kerbs painted red-white or yellow-black.
 - [plates|medium] White plates with black text and a province name.
 - [road_lines|medium] Yellow centre lines; concrete slab roads common.
+### Regions
+- **Amnat Charoen (northeast)**: Concrete fences with holes along the road.
 ### Confusions
 - LA: Right traffic, rounder script.
 - KH: Right traffic, Khmer script.

@@ -21,6 +21,7 @@ summary: Huge and empty: pampas, Chaco, Patagonia and the Andes. Black plates wi
 - **Patagonia**: Wind-flattened steppe, gravel roads, very few trees.
 - **Northwest (Salta, Jujuy)**: Andes, red rock and cardón cactus.
 - **Pampas**: Flat farmland grid with eucalyptus windbreaks.
+- **Bariloche**: The only Gen 4 winter coverage in Argentina.
 ### Confusions
 - UY: Trident poles, white Mercosur plates, double-yellow with dashed white between.
 - CL: White centre lines and hollow squared poles.
@@ -85,6 +86,8 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - **Sergipe / Alagoas**: Sugar cane on white sandy soil, hillier.
 - **South (RS, SC, PR)**: Eucalyptus plantations, Germanic houses, cooler.
 - **Northeast interior**: Dry caatinga scrub.
+- **Acre**: Wooden houses on stilts; red-tile pavements.
+- **Northeast (sertão)**: Very dry and hot, distinctive fences.
 ### Confusions
 - PT: Portugal is in Europe with EU plates.
 - NG: Nigerian poles look similar but the setting is West African.
@@ -110,6 +113,9 @@ summary: Looks American, but speed signs say MAXIMUM and distances are in km.
 - **Quebec**: French only, ARRÊT signs.
 - **Prairies**: Flat grid of gravel roads, grain elevators.
 - **British Columbia**: Mountains and tall conifers.
+- **British Columbia**: Green-painted sign backs.
+- **Manitoba**: Green-white-green sticker on stop signs.
+- **Ontario**: Speed limit signs with a black bar at the bottom.
 ### Confusions
 - US: SPEED LIMIT signs, mph, yellow centre lines too.
 - PM: Saint Pierre and Miquelon has long European plates.
@@ -240,6 +246,7 @@ summary: Volcanoes, colourful houses and chicken buses; the roof rack is visible
 - [poles|medium] Round concrete and many wooden poles; pure green poles → east.
 - [vehicles|medium] Painted "chicken buses".
 - [terrain|medium] Volcanic highlands; Petén is flat with long straight roads.
+- [car|medium] Silver car with thick black side mirrors (Kyrgyzstan's mirrors are slimmer).
 ### Confusions
 - MX: Octagonal poles.
 
@@ -297,6 +304,8 @@ summary: Desert coast, Andes and jungle. Yellow-white bollards and Peru-only pol
 - [signs|medium] PARE stop signs.
 - [terrain|medium] Coastal desert with sand-coloured towns.
 - [vegetation|weak] Olive groves near Tacna on the Chilean border.
+### Regions
+- **North**: Distinctive dry shrubs along the road.
 ### Confusions
 - BO: Altiplano without the Peruvian railings.
 - CL: White lines.
@@ -331,6 +340,11 @@ summary: Huge and varied. Yellow centre lines, mph and SPEED LIMIT signs.
 - [poles|medium] Wooden poles, often with a small hook on top; yellow guy-wire sleeves.
 - [poles|medium] Three yellow bands on poles → California; yellow band → Hawaii.
 - [bollards|weak] Iowa bollard: circular reflector over a white strip, like a letter "i".
+### Regions
+- **Texas**: Very grainy pavement.
+- **Alaska**: Exposed oil pipeline; yellow plates (also NY, NJ).
+- **Wisconsin / Upper Peninsula**: White sticker with an orange top on nearly every pole.
+- **West Virginia**: A circle on road signs.
 ### Confusions
 - CA: MAXIMUM signs, km/h.
 - MX: ALTO signs, octagonal poles.

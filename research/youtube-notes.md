@@ -397,3 +397,43 @@ Raw transcripts live in `research/transcripts/` (git-ignored). Source video IDs 
 - UG/KE: mostly wooden. BW: darker wood. ZA: wooden, many tops; T-bar, double poles, A-frame (also AU, AR); Western Cape metal "A" top. SZ: rarely T-bar, dark wood, side nibs. LS: more T-bars. MG: French top + sections.
 - AU: wooden generic (≥10% concrete); SA = Stobie poles (steel rails + concrete) everywhere in Adelaide (some Tasmania); NT = rusty holey metal poles (also Kununurra/Wyndham WA); WA = poles painted green at bottom; Tasmania = olive-green possum guards; Queensland (Brisbane–Gold/Sunshine Coast) = black patch w/ white numbers; Victoria = three big bulbs top.
 - NZ: Chilean-style hollow concrete w/ metal possum guard; concrete more North Island, wood more South Island; occasional holey concrete.
+
+## [509wv0cohgA] (Groq Whisper) — Rainbolt, "40 tips most pros don't know" (regional)
+- TH: concrete fences with holes → Amnat Charoen (northeast).
+- TR: T-shaped water tanks and round white tanks are regional (regions shown on map only).
+- ID: yellow-white-black concrete bollard → Central Sulawesi; green pavement on bridges → Central Kalimantan; foggy blur on Gen 4 camera → North Kalimantan.
+- MN: sunset coverage → Dalanzadgad (south).
+- RU: red-white striped poles → Ulyanovsk Oblast; thick black-white striped poles → Samara Oblast; long antenna + autumn → Kaliningrad; sandy roadsides → around Surgut; giant roadside "cabbage" plants → Sakhalin (also Hokkaido).
+- FR: long antenna with a flag on it → France (different from the flag seen in CZ/SK/RO/HU/BG).
+- EE: slight green tint over the coverage.
+- RO: black-white striped concrete poles → Constanța county.
+- ES: green top on the bollard → Extremadura.
+- MK: big green truck following the car + no antenna → road south from Kičevo (E65).
+- KE: three smudges on the camera → A3 road.
+- SN: "red snake" sky rift → one western road.
+- BW: very flat, white car, rural; sandy roadsides → north; palms → Nata.
+- SZ: tall roadside grass; on the MR8 a ridge runs to the east.
+- NZ: Wellington road signs use a green rectangle; vineyards → Blenheim.
+- AU: black paint with numbers on poles → Queensland; yellow sign posts → Western Australia; yellow plates and red "no stopping" signs → NSW; gaps in the edge line → rural South Australia.
+- BR: wooden houses on stilts → Acre; very dry → the northeast.
+- PE: distinctive shrubs → northern Peru.
+- AR: Gen 4 winter coverage → Bariloche.
+- EC: orange-tinted plates.
+- US: very grainy pavement → Texas; exposed pipeline + yellow plates → Alaska; white sticker with orange top on poles → Wisconsin / Upper Peninsula; circle on road signs → West Virginia.
+- CA: green sign backs → British Columbia; Manitoba stop signs have a green-white-green sticker; Ontario speed signs have a black bar at the bottom; bendy streetlights → Toronto.
+
+## [xs3dtwJ8HUI] (Groq Whisper) — zi8gzag, "15 tips for new players"
+- IS: yellow bollards in ~70% of rounds; dark grey soil; white car with long ribbed antenna, white "ghost" in the blur.
+- GH: black tape on the front-right roof rack in nearly every round; the only other place with tape is Réunion.
+- NG: Toyota Hilux police follow car (white or black, red-blue lights) in ~95% of rounds, visible behind the car; also crap cam (2023).
+- GT: silver car with roof rack and thick black mirrors (KG similar with slimmer mirrors and a round front blur).
+- TW/KR/JP pole stickers: TW diagonal to the ground; KR diagonal, short, not reaching the ground; JP vertical, not reaching the ground.
+- Low cam: Japan, Switzerland, and new Sri Lankan coverage (big blur, no car visible).
+- Crap cam (low quality, huge round blur): mainly Nigeria, Cambodia, India. India white centre lines, Cambodia yellow.
+- Driving side from the car: Gen 4 outside Europe/Africa shows the car's front (hood) → the side it sits on tells the direction; Europe and South Africa show the back of the car.
+- Europe Gen 3 usually has an antenna; old US coverage never does.
+- RU: traffic sign posts painted white with a black "sock"; many bollards at junctions; black car with long antenna.
+- Southern Africa: yellow edge lines; double white centre line.
+- JO: black car without antenna.
+- MN: car with a tent/roof bag (main), white car with roof rack + snorkel near the capital, spare tyre on back.
+- IT: front plates about two-thirds the length of rear plates; one of the only short plates in Europe.
