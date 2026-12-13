@@ -1,0 +1,19 @@
+{
+  "name": "geotrainer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Directed GeoGuessr training: capture locations, let a vision LLM explain every clue, then drill yourself.",
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c magenta,cyan \"npm:dev -w server\" \"npm:dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

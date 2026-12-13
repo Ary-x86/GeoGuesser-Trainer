@@ -1,0 +1,200 @@
+import fs from "node:fs";
+import path from "node:path";
+import { KNOWLEDGE_DIR } from "../config.js";
+import { normalizeCategory, type CategoryId } from "../llm/categories.js";
+
+export interface KClue {
+  category: CategoryId;
+  text: string;
+  strength: "strong" | "medium" | "weak";
+}
+export interface KCountry {
+  code: string;
+  name: string;
+  continent: string;
+  driving: "left" | "right" | "mixed" | "";
+  scripts: string[];
+  languages: string[];
+  hemisphere: string;
+  coverage: string;
+  summary: string;
+  signature: KClue[];
+  clues: KClue[];
+  regions: { name: string; text: string }[];
+  confusions: { code: string; text: string }[];
+}
+export interface Guide {
+  slug: string;
+  title: string;
+  summary: string;
+  order: number;
+  icon: string;
+  body: string;
+}
+export interface Seed {
+  id: string;
+  title: string;
+  lat: number;
+  lng: number;
+  country: string;
+  tags: string[];
+  difficulty: 1 | 2 | 3;
+  headline: string;
+  notes: string[];
+  lookFor?: string[];
+}
+
+const flag = (code: string) =>
+  code.length === 2 ? String.fromCodePoint(...[...code.toUpperCase()].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65)) : "";
+
+function parseClue(line: string): KClue {
+  // "- [category|strength] text" or "- text"
+  const m = line.match(/^-\s*\[([^\]|]+)(?:\|([a-z]+))?\]\s*(.*)$/i);
+  if (!m) return { category: "other", text: line.replace(/^-\s*/, ""), strength: "medium" };
+  const st = (m[2] || "medium").toLowerCase();
+  return {
+    category: normalizeCategory(m[1]),
+    strength: st === "strong" || st === "weak" ? st : "medium",
+    text: m[3].trim(),
+  };
+}
+
+export function parseCountryMarkdown(md: string): KCountry[] {
+  const out: KCountry[] = [];
+  const blocks = md.split(/^## /m).slice(1);
+  for (const block of blocks) {
+    const lines = block.split("\n");
+    const head = lines[0].trim();
+    const hm = head.match(/^([A-Z]{2})\s+(.+)$/);
+    if (!hm) continue;
+    const c: KCountry = {
+      code: hm[1],
+      name: hm[2].trim(),
+      continent: "",
+      driving: "",
+      scripts: [],
+      languages: [],
+      hemisphere: "",
+      coverage: "",
+      summary: "",
+      signature: [],
+      clues: [],
+      regions: [],
+      confusions: [],
+    };
+    let section = "";
+    for (const raw of lines.slice(1)) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith("### ")) {
+        section = line.slice(4).trim().toLowerCase();
+        continue;
+      }
+      if (!section) {
+        const kv = line.match(/^([a-z]+):\s*(.*)$/i);
+        if (!kv) continue;
+        const [, k, v] = kv;
+        const key = k.toLowerCase();
+        if (key === "continent") c.continent = v;
+        else if (key === "driving") c.driving = v as KCountry["driving"];
+        else if (key === "scripts") c.scripts = v.split(",").map((s) => s.trim()).filter(Boolean);
+        else if (key === "languages") c.languages = v.split(",").map((s) => s.trim()).filter(Boolean);
+        else if (key === "hemisphere") c.hemisphere = v;
+        else if (key === "coverage") c.coverage = v;
+        else if (key === "summary") c.summary = v;
+        continue;
+      }
+      if (!line.startsWith("-")) continue;
+      if (section.startsWith("signature")) c.signature.push(parseClue(line));
+      else if (section.startsWith("clue")) c.clues.push(parseClue(line));
+      else if (section.startsWith("region")) {
+        const m = line.match(/^-\s*\*\*(.+?)\*\*:?\s*(.*)$/);
+        if (m) c.regions.push({ name: m[1], text: m[2] });
+      } else if (section.startsWith("confusion")) {
+        const m = line.match(/^-\s*([A-Z]{2}):\s*(.*)$/);
+        if (m) c.confusions.push({ code: m[1], text: m[2] });
+      }
+    }
+    out.push(c);
+  }
+  return out;
+}
+
+function parseFrontMatter(md: string): { meta: Record<string, string>; body: string } {
+  const m = md.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) return { meta: {}, body: md };
+  const meta: Record<string, string> = {};
+  for (const line of m[1].split("\n")) {
+    const kv = line.match(/^([a-zA-Z]+):\s*(.*)$/);
+    if (kv) meta[kv[1]] = kv[2].replace(/^"|"$/g, "");
+  }
+  return { meta, body: m[2] };
+}
+
+let countries = new Map<string, KCountry>();
+let guides: Guide[] = [];
+let seeds: Seed[] = [];
+
+export function loadKnowledge() {
+  const next = new Map<string, KCountry>();
+  const cdir = path.join(KNOWLEDGE_DIR, "countries");
+  if (fs.existsSync(cdir)) {
+    for (const f of fs.readdirSync(cdir).filter((f) => f.endsWith(".md")).sort()) {
+      for (const c of parseCountryMarkdown(fs.readFileSync(path.join(cdir, f), "utf8"))) next.set(c.code, c);
+    }
+  }
+  countries = next;
+  const gdir = path.join(KNOWLEDGE_DIR, "guides");
+  guides = fs.existsSync(gdir)
+    ? fs
+        .readdirSync(gdir)
+        .filter((f) => f.endsWith(".md"))
+        .map((f) => {
+          const { meta, body } = parseFrontMatter(fs.readFileSync(path.join(gdir, f), "utf8"));
+          return {
+            slug: f.replace(/\.md$/, ""),
+            title: meta.title || f,
+            summary: meta.summary || "",
+            order: Number(meta.order || 99),
+            icon: meta.icon || "book",
+            body,
+          };
+        })
+        .sort((a, b) => a.order - b.order)
+    : [];
+  const sfile = path.join(KNOWLEDGE_DIR, "seeds.json");
+  seeds = fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : [];
+  return { countries: countries.size, guides: guides.length, seeds: seeds.length };
+}
+
+export const getCountries = () => [...countries.values()].sort((a, b) => a.name.localeCompare(b.name));
+export const getCountry = (code: string) => countries.get(code.toUpperCase());
+export const getGuides = () => guides;
+export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
+export const getSeeds = () => seeds;
+export const flagOf = flag;
+
+/** Compact text block used to prime the LLM with what we know about a country and its look-alikes. */
+export function primingFor(code: string | null): string {
+  if (!code) return "";
+  const c = countries.get(code);
+  if (!c) return "";
+  const fmt = (k: KCountry, full: boolean) => {
+    const lines = [
+      `### ${k.name} (${k.code}) — drives ${k.driving || "?"}; scripts: ${k.scripts.join(", ") || "?"}`,
+      k.summary && `Summary: ${k.summary}`,
+      k.coverage && `Coverage: ${k.coverage}`,
+      ...k.signature.map((s) => `- [signature/${s.category}] ${s.text}`),
+      ...(full ? k.clues : k.clues.filter((x) => x.strength === "strong")).map((s) => `- [${s.category}${s.strength !== "medium" ? "/" + s.strength : ""}] ${s.text}`),
+      ...(full ? k.regions.map((r) => `- [region] ${r.name}: ${r.text}`) : []),
+      ...(full ? k.confusions.map((x) => `- [vs ${x.code}] ${x.text}`) : []),
+    ];
+    return lines.filter(Boolean).join("\n");
+  };
+  const parts = [fmt(c, true)];
+  for (const conf of c.confusions.slice(0, 4)) {
+    const other = countries.get(conf.code);
+    if (other) parts.push(fmt(other, false));
+  }
+  return parts.join("\n\n");
+}
