@@ -1,0 +1,164 @@
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router";
+import { Crosshair, Car, Languages, Sun, Camera } from "lucide-react";
+import { api } from "../lib/api";
+import { useConfig } from "../lib/config";
+import type { CountryDetail, KClue } from "../lib/types";
+import { Button, CategoryChip, Empty, LinkButton, Panel, Spinner } from "../components/ui";
+
+export default function CountryPage() {
+  const { code } = useParams();
+  const nav = useNavigate();
+  const { category } = useConfig();
+  const [c, setC] = useState<CountryDetail | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  const [aiClues, setAiClues] = useState<any[]>([]);
+  useEffect(() => {
+    setC(null);
+    api.country(code!).then(setC).catch((e) => setErr(e.message));
+    api.clues({ country: code! }).then((r) => setAiClues(r.clues)).catch(() => {});
+  }, [code]);
+  if (err) return <Empty title="No guide for this country yet">{err}</Empty>;
+  if (!c) return <Spinner className="size-6 text-sun" />;
+
+  const byCat = c.clues.reduce<Record<string, KClue[]>>((m, x) => ((m[x.category] ||= []).push(x), m), {});
+  return (
+    <div>
+      <Link to="/atlas" className="text-sm text-haze hover:text-paper">
+        Clue atlas
+      </Link>
+      <div className="mt-1 flex flex-wrap items-end justify-between gap-4">
+        <h1 className="font-display text-4xl font-semibold md:text-5xl">
+          <span className="mr-3">{c.flag}</span>
+          {c.name}
+        </h1>
+        <div className="flex gap-2">
+          <Button variant="sun" onClick={() => nav("/train", { state: undefined })}>
+            <Crosshair size={16} /> Train
+          </Button>
+          <LinkButton to={`/capture`}>
+            <Camera size={16} /> Capture here
+          </LinkButton>
+        </div>
+      </div>
+      <div className="mt-5 grid gap-3 sm:grid-cols-3">
+        <Fact icon={Car} label="Drives on the" value={c.driving || "?"} />
+        <Fact icon={Languages} label="Scripts" value={c.scripts.join(", ") || "?"} sub={c.languages.join(", ")} />
+        <Fact icon={Sun} label="Hemisphere" value={c.hemisphere || "?"} sub={c.continent} />
+      </div>
+      <Panel className="mt-6 p-6">
+        <p className="text-lg leading-relaxed text-paper/90">{c.summary}</p>
+        {c.coverage && <p className="mt-3 text-sm text-haze">Coverage: {c.coverage}</p>}
+      </Panel>
+
+      {c.signature.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-3 font-display text-xl font-semibold">Signature clues</h2>
+          <div className="grid gap-3 md:grid-cols-2">
+            {c.signature.map((s, i) => (
+              <div key={i} className="rounded-2xl border border-sun/40 bg-sun/[0.06] p-4">
+                <CategoryChip id={s.category} label={category(s.category)?.label} small />
+                <p className="mt-2 text-paper">{s.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-8">
+        <h2 className="mb-3 font-display text-xl font-semibold">All clues</h2>
+        <div className="space-y-5">
+          {Object.entries(byCat).map(([cat, list]) => (
+            <div key={cat}>
+              <CategoryChip id={cat as any} label={category(cat)?.label} />
+              <ul className="mt-2 space-y-1.5">
+                {list.map((x, i) => (
+                  <li key={i} className="flex gap-3 rounded-xl bg-dusk/50 px-4 py-2.5">
+                    <span className={x.strength === "strong" ? "text-ember" : x.strength === "weak" ? "text-haze/60" : "text-haze"} title={`${x.strength} clue`}>
+                      {x.strength === "strong" ? "●" : x.strength === "weak" ? "○" : "◐"}
+                    </span>
+                    <span className="text-paper/90">{x.text}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {c.regions.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-3 font-display text-xl font-semibold">Regional tells</h2>
+          <div className="grid gap-3 md:grid-cols-2">
+            {c.regions.map((r, i) => (
+              <Panel key={i} className="p-4">
+                <div className="font-semibold text-tide">{r.name}</div>
+                <p className="mt-1 text-sm text-paper/90">{r.text}</p>
+              </Panel>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {c.confusions.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-3 font-display text-xl font-semibold">Don't confuse it with</h2>
+          <div className="grid gap-3 md:grid-cols-2">
+            {c.confusions.map((x) => (
+              <Link key={x.code} to={`/atlas/${x.code}`} className="rounded-2xl border border-ridge/60 bg-dusk/50 p-4 hover:border-haze/60">
+                <div className="font-semibold">
+                  {x.flag} {x.name}
+                </div>
+                <p className="mt-1 text-sm text-haze">{x.text}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-8">
+        <h2 className="mb-3 font-display text-xl font-semibold">From your case files</h2>
+        {c.cases.length ? (
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+            {c.cases.map((k) => (
+              <Link key={k.id} to={`/cases/${k.id}`} className="overflow-hidden rounded-xl border border-ridge/60 bg-dusk/50 hover:border-haze/60">
+                {k.thumb ? <img src={k.thumb} alt="" className="aspect-video w-full object-cover" /> : <div className="grid aspect-video place-items-center text-3xl">{c.flag}</div>}
+                <div className="truncate p-2.5 text-sm">{k.region || k.title}</div>
+              </Link>
+            ))}
+          </div>
+        ) : (
+          <p className="text-haze">None yet.</p>
+        )}
+        {aiClues.length > 0 && (
+          <div className="mt-6">
+            <h3 className="mb-2 font-semibold">Clues the AI found here ({aiClues.length})</h3>
+            <ul className="grid gap-2 md:grid-cols-2">
+              {aiClues.slice(0, 12).map((x, i) => (
+                <li key={i} className="rounded-xl bg-dusk/50 p-3 text-sm">
+                  <CategoryChip id={x.category} label={category(x.category)?.label} small /> <span className="font-medium">{x.label}</span>
+                  <p className="mt-1 text-haze">{x.implication}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}
+
+function Fact({ icon: Icon, label, value, sub }: { icon: any; label: string; value: string; sub?: string }) {
+  return (
+    <div className="flex items-center gap-3 rounded-2xl border border-ridge/60 bg-dusk/50 p-4">
+      <span className="grid size-10 place-items-center rounded-xl bg-night-deep text-ember">
+        <Icon size={19} />
+      </span>
+      <div className="min-w-0">
+        <div className="text-xs text-haze">{label}</div>
+        <div className="truncate font-semibold capitalize">{value}</div>
+        {sub && <div className="truncate text-xs text-haze">{sub}</div>}
+      </div>
+    </div>
+  );
+}

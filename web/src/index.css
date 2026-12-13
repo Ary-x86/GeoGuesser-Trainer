@@ -1,111 +1,101 @@
+@import "tailwindcss";
+@import "@fontsource-variable/unbounded";
+@import "@fontsource-variable/instrument-sans";
+@import "@fontsource-variable/jetbrains-mono";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-night: #15122e;
+  --color-night-deep: #0f0c24;
+  --color-dusk: #1f1a44;
+  --color-dusk-2: #272154;
+  --color-ridge: #3a3278;
+  --color-haze: #a59ed6;
+  --color-paper: #f1edff;
+  --color-sun: #ff5da2;
+  --color-ember: #ffb547;
+  --color-tide: #4de1d2;
+  --color-moss: #8ee07a;
+  --color-alarm: #ff6b5e;
+
+  --font-display: "Unbounded Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --radius-card: 18px;
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  color-scheme: dark;
+  background: var(--color-night);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgb(255 93 162 / 0.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgb(77 225 210 / 0.07), transparent 60%),
+    var(--color-night);
+  background-attachment: fixed;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+::selection { background: rgb(255 93 162 / 0.45); }
+
+:focus-visible {
+  outline: 2px solid var(--color-tide);
+  outline-offset: 2px;
+  border-radius: 6px;
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
-}
+/* Scrollbars that belong to the night */
+* { scrollbar-width: thin; scrollbar-color: var(--color-ridge) transparent; }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
+.font-display { font-feature-settings: "ss01"; letter-spacing: -0.01em; }
+.tabular { font-variant-numeric: tabular-nums; }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+/* Leaflet in the night theme */
+.leaflet-container { background: #0f0c24; font-family: var(--font-sans); }
+.leaflet-control-attribution { background: rgb(15 12 36 / 0.7) !important; color: var(--color-haze) !important; font-size: 10px; }
+.leaflet-control-attribution a { color: var(--color-tide) !important; }
+.leaflet-bar a { background: var(--color-dusk) !important; color: var(--color-paper) !important; border-color: var(--color-ridge) !important; }
+.leaflet-tooltip.gt-tip { background: var(--color-dusk); color: var(--color-paper); border: 1px solid var(--color-ridge); border-radius: 8px; box-shadow: none; }
+.leaflet-tooltip.gt-tip::before { display: none; }
+
+/* Street View: hide Google's own address/road chrome where the API allows */
+.gm-style .gm-iv-address, .gm-style .gm-iv-container { display: none !important; }
+
+/* Markdown pages */
+.prose-night { max-width: 72ch; }
+.prose-night h1 { font-family: var(--font-display); font-size: 2rem; line-height: 1.15; margin: 0 0 1rem; }
+.prose-night h2 { font-family: var(--font-display); font-size: 1.25rem; margin: 2.2rem 0 0.7rem; color: var(--color-paper); }
+.prose-night h3 { font-size: 1.05rem; font-weight: 650; margin: 1.6rem 0 0.4rem; color: var(--color-ember); }
+.prose-night p, .prose-night li { color: #d8d2f5; }
+.prose-night p { margin: 0.75rem 0; }
+.prose-night ul, .prose-night ol { padding-left: 1.3rem; margin: 0.6rem 0; }
+.prose-night ul { list-style: disc; }
+.prose-night ol { list-style: decimal; }
+.prose-night li { margin: 0.25rem 0; }
+.prose-night li::marker { color: var(--color-sun); }
+.prose-night strong { color: var(--color-paper); }
+.prose-night a { color: var(--color-tide); text-decoration: underline; text-underline-offset: 3px; }
+.prose-night code { font-family: var(--font-mono); font-size: 0.86em; background: var(--color-dusk-2); padding: 0.1em 0.35em; border-radius: 5px; }
+.prose-night blockquote { border-left: 3px solid var(--color-sun); padding: 0.2rem 0 0.2rem 1rem; margin: 1rem 0; color: var(--color-haze); }
+.prose-night table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
+.prose-night th, .prose-night td { border-bottom: 1px solid var(--color-ridge); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+.prose-night th { color: var(--color-haze); font-weight: 600; }
+.prose-night hr { border: 0; border-top: 1px solid var(--color-ridge); margin: 2rem 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
