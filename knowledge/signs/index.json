@@ -1,0 +1,422 @@
+{
+ "chevrons": {
+  "FR": [
+   {
+    "artist": "Paris 16",
+    "file": "chevrons/FR.webp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FR_road_beacon_J4.svg",
+    "title": "FR road beacon J4"
+   }
+  ],
+  "GB": [
+   {
+    "artist": "UK Government",
+    "file": "chevrons/GB.webp",
+    "license": "OGL v1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:UK_traffic_sign_515_(right).svg",
+    "title": "UK traffic sign 515 (right)"
+   }
+  ],
+  "RU": [
+   {
+    "artist": "Papa November",
+    "file": "chevrons/RU.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RU_road_sign_1.34.1_A.svg",
+    "title": "RU road sign 1.34.1 A"
+   }
+  ]
+ },
+ "stop-signs": {
+  "AE": [
+   {
+    "artist": "Fry1989",
+    "file": "stop-signs/AE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AE_road_sign_301.svg",
+    "title": "AE road sign 301"
+   }
+  ],
+  "BD": [
+   {
+    "artist": "Bangladesh Road Transport Authority",
+    "file": "stop-signs/BD.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bangladesh_road_sign_A1.svg",
+    "title": "Bangladesh road sign A1"
+   }
+  ],
+  "BR": [
+   {
+    "artist": "Amateria1121",
+    "file": "stop-signs/BR.webp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg",
+    "title": "Brasil R-1"
+   }
+  ],
+  "BT": [
+   {
+    "artist": "Fry1989 eh?",
+    "file": "stop-signs/BT.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhutan_stop_sign.svg",
+    "title": "Bhutan stop sign"
+   }
+  ],
+  "CA-QC": [
+   {
+    "artist": "Transports Quebec — Government of Quebec",
+    "file": "stop-signs/CA-QC.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CA-QC_road_sign_P-010-fr.svg",
+    "title": "CA-QC road sign P-010-fr"
+   }
+  ],
+  "DE": [
+   {
+    "artist": "nach den historischen Vorgaben digital gezeichnet und interpretiert von Mediatus.",
+    "file": "stop-signs/DE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeichen_206_-_Halt!_Vorfahrt_gew%C3%A4hren!_StVO_2017.svg",
+    "title": "Zeichen 206 - Halt! Vorfahrt gewähren! StVO 2017"
+   }
+  ],
+  "EC": [
+   {
+    "artist": "WWBM",
+    "file": "stop-signs/EC.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecuador_road_sign_R1-1.svg",
+    "title": "Ecuador road sign R1-1"
+   }
+  ],
+  "ES": [
+   {
+    "artist": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+    "file": "stop-signs/ES.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_traffic_signal_r2,_2023_set.svg",
+    "title": "Spain traffic signal r2, 2023 set"
+   }
+  ],
+  "FI": [
+   {
+    "artist": "Republic of Finland",
+    "file": "stop-signs/FI.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Finland_road_sign_B6.svg",
+    "title": "Finland road sign B6"
+   }
+  ],
+  "FR": [
+   {
+    "artist": "Roulex 45",
+    "file": "stop-signs/FR.webp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:France_road_sign_AB4.svg",
+    "title": "France road sign AB4"
+   }
+  ],
+  "GB": [
+   {
+    "artist": "UK Department of Transport",
+    "file": "stop-signs/GB.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:UK_traffic_sign_601.1.svg",
+    "title": "UK traffic sign 601.1"
+   }
+  ],
+  "GR": [
+   {
+    "artist": "Gigillo83",
+    "file": "stop-signs/GR.webp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Traffic_Sign_GR_-_KOK_2009_-_R-2.svg",
+    "title": "Traffic Sign GR - KOK 2009 - R-2"
+   }
+  ],
+  "GT": [
+   {
+    "artist": "Secretariat for Central American Economic Integration",
+    "file": "stop-signs/GT.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SIECA_road_sign_R-1-1.svg",
+    "title": "SIECA road sign R-1-1"
+   }
+  ],
+  "HK": [
+   {
+    "artist": "Government of Hong Kong",
+    "file": "stop-signs/HK.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_traffic_sign_101.svg",
+    "title": "HK traffic sign 101"
+   }
+  ],
+  "ID": [
+   {
+    "artist": "Ministry of Transportation (Indonesia)",
+    "file": "stop-signs/ID.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Indonesia_road_sign_(Prohibitory)_1a.svg",
+    "title": "Indonesia road sign (Prohibitory) 1a"
+   }
+  ],
+  "IE": [
+   {
+    "artist": "Government of Ireland – Department of Transport",
+    "file": "stop-signs/IE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:IE_road_sign_RUS-027.svg",
+    "title": "IE road sign RUS-027"
+   }
+  ],
+  "IL": [
+   {
+    "artist": "Government of Israel",
+    "file": "stop-signs/IL.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Israel_road_sign_302.svg",
+    "title": "Israel road sign 302"
+   }
+  ],
+  "IT": [
+   {
+    "artist": "F l a n k e r",
+    "file": "stop-signs/IT.webp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Italian_traffic_signs_-_fermarsi_e_dare_precedenza_-_stop.svg",
+    "title": "Italian traffic signs - fermarsi e dare precedenza - stop"
+   }
+  ],
+  "JP": [
+   {
+    "artist": "Monaneko",
+    "file": "stop-signs/JP.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Japan_road_sign_330-A.svg",
+    "title": "Japan road sign 330-A"
+   }
+  ],
+  "KH": [
+   {
+    "artist": "Government of Cambodia",
+    "file": "stop-signs/KH.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambodia_road_sign_R3-01.svg",
+    "title": "Cambodia road sign R3-01"
+   }
+  ],
+  "KR": [
+   {
+    "artist": "Government of the Republic of Korea",
+    "file": "stop-signs/KR.webp",
+    "license": "South Korea-Gov",
+    "source": "https://commons.wikimedia.org/wiki/File:KR_road_sign_227.svg",
+    "title": "KR road sign 227"
+   }
+  ],
+  "LA": [
+   {
+    "artist": "Fry1989 eh?",
+    "file": "stop-signs/LA.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Laos_stop_sign.svg",
+    "title": "Laos stop sign"
+   }
+  ],
+  "MN": [
+   {
+    "artist": "Useddenim",
+    "file": "stop-signs/MN.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MN_road_sign_3.5.svg",
+    "title": "MN road sign 3.5"
+   }
+  ],
+  "MO": [
+   {
+    "artist": "Government of the Special Administrative Region of Macau",
+    "file": "stop-signs/MO.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Macau_road_sign_15a.svg",
+    "title": "Macau road sign 15a"
+   }
+  ],
+  "MX": [
+   {
+    "artist": "Original: Gobierno de México - Dirección General de Servicios Técnicos Vector:  Earthshaker13",
+    "file": "stop-signs/MX.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MX_road_sign_SR-6.svg",
+    "title": "MX road sign SR-6"
+   }
+  ],
+  "MY": [
+   {
+    "artist": "Public Works Department Malaysia",
+    "file": "stop-signs/MY.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Malaysia_road_sign_RP1.svg",
+    "title": "Malaysia road sign RP1"
+   }
+  ],
+  "NG": [
+   {
+    "artist": "Fry1989 eh?",
+    "file": "stop-signs/NG.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nigeria_road_sign_-_Stop.svg",
+    "title": "Nigeria road sign - Stop"
+   }
+  ],
+  "NO": [
+   {
+    "artist": "Peter J. Acklam converted the original EPS file to PDF with Ghostscript and the PDF file to SVG with Inkscape.",
+    "file": "stop-signs/NO.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NO_road_sign_204.svg",
+    "title": "NO road sign 204"
+   }
+  ],
+  "PH": [
+   {
+    "artist": "Department of Public Works and Highways with the derivative works by \n\nHariboneagle927\nFry1989\nHueMan1",
+    "file": "stop-signs/PH.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Philippines_road_sign_R1-1.svg",
+    "title": "Philippines road sign R1-1"
+   }
+  ],
+  "PK": [
+   {
+    "artist": "Design:Government of Pakistan, National Transport Research Center\n\nVectorization: Big guy 637",
+    "file": "stop-signs/PK.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pakistan_road_sign_R-01.svg",
+    "title": "Pakistan road sign R-01"
+   }
+  ],
+  "PL": [
+   {
+    "artist": "Krzysztof Blachnicki",
+    "file": "stop-signs/PL.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PL_road_sign_B-20.svg",
+    "title": "PL road sign B-20"
+   }
+  ],
+  "RU": [
+   {
+    "artist": "Nikolaev_ec06ffa5, font by Alexander Sapozhnikov",
+    "file": "stop-signs/RU.webp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RU_road_sign_2.5.svg",
+    "title": "RU road sign 2.5"
+   }
+  ],
+  "SE": [
+   {
+    "artist": "Wikimedia Commons contributors",
+    "file": "stop-signs/SE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sweden_road_sign_B2.svg",
+    "title": "Sweden road sign B2"
+   }
+  ],
+  "SG": [
+   {
+    "artist": "Government of Singapore - Land Transport Authority",
+    "file": "stop-signs/SG.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Mandatory_-_Stop.svg",
+    "title": "Singapore road sign - Mandatory - Stop"
+   }
+  ],
+  "TH": [
+   {
+    "artist": "Government of Thailand",
+    "file": "stop-signs/TH.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Thailand_road_sign_%E0%B8%9A-1.svg",
+    "title": "Thailand road sign บ-1"
+   }
+  ],
+  "TN": [
+   {
+    "artist": "Roadsignschemes",
+    "file": "stop-signs/TN.webp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stop_sign_(Tunisia).svg",
+    "title": "Stop sign (Tunisia)"
+   }
+  ],
+  "TR": [
+   {
+    "artist": "Gigillo83; original of Fry1989 eh?",
+    "file": "stop-signs/TR.webp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkey_road_sign_TT-2.svg",
+    "title": "Turkey road sign TT-2"
+   }
+  ],
+  "TW": [
+   {
+    "artist": "Government of the Republic of China (Taiwan)",
+    "file": "stop-signs/TW.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_road_sign_f1.svg",
+    "title": "Taiwan road sign f1"
+   }
+  ],
+  "US": [
+   {
+    "artist": "Federal Highway Administration – United States Department of Transportation",
+    "file": "stop-signs/US.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MUTCD_R1-1.svg",
+    "title": "MUTCD R1-1"
+   }
+  ]
+ },
+ "warning-signs": {
+  "CN": [
+   {
+    "artist": "Standardization Administration of the People's Republic of China",
+    "file": "warning-signs/CN.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CN_road_sign_%E8%AD%A6_4-1.svg",
+    "title": "CN road sign 警 4-1"
+   }
+  ],
+  "DE": [
+   {
+    "artist": "first version: Andreas 06; nach den authentischen Vorgaben 2017 komplett neu gezeichnet durch Mediatus",
+    "file": "warning-signs/DE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeichen_103-20_-_Kurve_(rechts),_StVO_1992.svg",
+    "title": "Zeichen 103-20 - Kurve (rechts), StVO 1992"
+   }
+  ],
+  "SE": [
+   {
+    "artist": "Government of Sweden",
+    "file": "warning-signs/SE.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sweden_road_sign_A1-2.svg",
+    "title": "Sweden road sign A1-2"
+   }
+  ],
+  "US": [
+   {
+    "artist": "MUTCD_W1-2L.svg:\nderivative work: Fry1989",
+    "file": "warning-signs/US.webp",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MUTCD_W1-2R.svg",
+    "title": "MUTCD W1-2R"
+   }
+  ]
+ }
+}
