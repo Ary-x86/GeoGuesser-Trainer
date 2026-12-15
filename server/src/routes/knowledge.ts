@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { db, type CaseRow } from "../db.js";
 import { CATEGORIES } from "../llm/categories.js";
-import { getCountries, getCountry, getGuides, getGuide, getSeeds, flagOf, kindFor } from "../knowledge/index.js";
+import { getCountries, getCountry, getGuides, getGuide, getSeeds, flagOf, kindFor, type KClue } from "../knowledge/index.js";
 import fs from "node:fs";
 import path from "node:path";
 import { allCountries } from "../geo/countries.js";
@@ -46,8 +46,19 @@ knowledge.get("/countries/:code", (req, res) => {
       return t ? `/media/${t.file}` : null;
     })(),
   }));
+  const caseOfSeed = db.prepare("SELECT id, title FROM cases WHERE seed_id = ?");
+  const withExamples = (list: KClue[]) =>
+    list.map(({ examples, ...k }) => ({
+      ...k,
+      examples: (examples || []).flatMap((sid) => {
+        const r = caseOfSeed.get(sid) as { id: string; title: string } | undefined;
+        return r ? [{ caseId: r.id, title: r.title }] : [];
+      }),
+    }));
   res.json({
     ...c,
+    signature: withExamples(c.signature),
+    clues: withExamples(c.clues),
     flag: flagOf(c.code),
     confusions: c.confusions.map((x) => ({ ...x, name: getCountry(x.code)?.name || x.code, flag: flagOf(x.code) })),
     cases,

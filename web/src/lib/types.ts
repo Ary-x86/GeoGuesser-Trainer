@@ -79,7 +79,16 @@ export interface ImageItem {
   note: string;
 }
 
-export interface Teaching { headline: string; notes: string[]; lookFor: string[]; difficulty: number }
+export interface TeachingTip { country: string; countryName: string; text: string; category: CategoryId; kind: ClueKind }
+export interface Teaching {
+  headline: string;
+  notes: string[];
+  lookFor: string[];
+  difficulty: number;
+  shots?: { heading: number; pitch: number; fov: number; note?: string }[];
+  /** Knowledge-base clues this starter location was chosen to show. */
+  tips?: TeachingTip[];
+}
 
 export interface CaseItem {
   id: string;
@@ -113,7 +122,14 @@ export interface CaseItem {
   updatedAt: string;
 }
 
-export interface KClue { category: CategoryId; text: string; strength: "strong" | "medium" | "weak"; kind?: ClueKind }
+export interface KClue {
+  category: CategoryId;
+  text: string;
+  strength: "strong" | "medium" | "weak";
+  kind?: ClueKind;
+  /** Starter locations picked to show this clue on Street View. */
+  examples?: { caseId: string; title: string }[];
+}
 
 export interface CountrySummary {
   code: string;

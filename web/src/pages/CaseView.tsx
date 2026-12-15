@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
 import clsx from "clsx";
-import { Camera, Crosshair, ExternalLink, Pencil, RefreshCw, Sparkles, Trash2 } from "lucide-react";
+import { Camera, Crosshair, ExternalLink, Eye, Pencil, RefreshCw, Sparkles, Trash2 } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import { useToast } from "../lib/toast";
@@ -14,6 +14,7 @@ import { ReasoningTrail } from "../components/reasoning";
 import { useMaps } from "./Maps";
 import { money } from "./Usage";
 import { Analyzing } from "../components/Analyzing";
+import { MetaBadge } from "../components/kind";
 import { GuessMap } from "../components/maps";
 
 const TABS = [
@@ -132,6 +133,26 @@ export default function CaseView() {
         <Panel className="mb-6 border-alarm/40 p-4">
           <p className="font-medium text-alarm">The last analysis failed</p>
           <p className="mt-1 text-sm break-words text-haze">{c.analysisError}</p>
+        </Panel>
+      )}
+
+      {(c.teaching?.tips?.length ?? 0) > 0 && (
+        <Panel className="mb-6 border-tide/40 p-5">
+          <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
+            <Eye size={18} className="text-tide" aria-hidden /> The tip this spot shows
+          </h2>
+          <ul className="mt-3 space-y-2">
+            {c.teaching!.tips!.map((t, i) => (
+              <li key={i} className="leading-relaxed">
+                <Link to={`/atlas/${t.country}`} className="mr-2 font-medium text-tide hover:underline">
+                  {flagOf(t.country)} {t.countryName}
+                </Link>
+                <span className="text-paper/90">{t.text}</span>
+                {t.kind === "meta" && <MetaBadge className="ml-2" />}
+              </li>
+            ))}
+          </ul>
+          {images.length === 0 && <p className="mt-3 text-sm text-haze">Add frames to see it: the capture page grabs the exact angles that show it.</p>}
         </Panel>
       )}
 

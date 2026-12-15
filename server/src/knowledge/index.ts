@@ -11,6 +11,8 @@ export interface KClue {
   text: string;
   strength: "strong" | "medium" | "weak";
   kind: ClueKind;
+  /** Ids of starter locations (seeds) chosen to show this clue. */
+  examples?: string[];
 }
 export interface KCountry {
   code: string;
@@ -46,6 +48,18 @@ export interface Seed {
   headline: string;
   notes: string[];
   lookFor?: string[];
+  /** Exact panorama and camera angles for tip examples, so the frames show the feature. */
+  panoId?: string;
+  heading?: number;
+  shots?: SeedShot[];
+  /** Knowledge-base clues this location illustrates: a country code and a unique piece of the clue text. */
+  tips?: { country: string; match: string }[];
+}
+export interface SeedShot {
+  heading: number;
+  pitch: number;
+  fov: number;
+  note?: string;
 }
 
 const flag = (code: string) =>
@@ -174,7 +188,28 @@ export function loadKnowledge() {
     : [];
   const sfile = path.join(KNOWLEDGE_DIR, "seeds.json");
   seeds = fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : [];
+  linkExamples();
   return { countries: countries.size, guides: guides.length, seeds: seeds.length };
+}
+
+/** Find the clue a tip example points at; the match is a case-insensitive piece of the clue text. */
+export function clueForTip(t: { country: string; match: string }): KClue | undefined {
+  const c = countries.get(t.country.toUpperCase());
+  const m = t.match.toLowerCase();
+  return c && [...c.signature, ...c.clues].find((k) => k.text.toLowerCase().includes(m));
+}
+
+function linkExamples() {
+  for (const s of seeds) {
+    for (const t of s.tips || []) {
+      const k = clueForTip(t);
+      if (!k) {
+        console.warn(`[knowledge] seed ${s.id}: no ${t.country} clue contains "${t.match}"`);
+        continue;
+      }
+      k.examples = [...new Set([...(k.examples || []), s.id])];
+    }
+  }
 }
 
 export const getCountries = () => [...countries.values()].sort((a, b) => a.name.localeCompare(b.name));

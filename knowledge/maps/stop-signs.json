@@ -126,6 +126,7 @@
    "color": "#ffe94d",
    "look": "Red octagon with ALTO (Mexico and Central America).",
    "countries": [
+    "CR",
     "GT",
     "MX"
    ]
@@ -134,7 +135,7 @@
    "id": "pare",
    "label": "PARE",
    "color": "#56c35a",
-   "look": "Red octagon with PARE (South America, Dominican Republic).",
+   "look": "Red octagon with PARE (South America, Panama, Dominican Republic, Puerto Rico).",
    "countries": [
     "AR",
     "BO",
@@ -143,7 +144,9 @@
     "CO",
     "DO",
     "EC",
+    "PA",
     "PE",
+    "PR",
     "PY",
     "UY"
    ]
@@ -296,7 +299,7 @@
   {
    "id": "pare",
    "label": "PARE",
-   "look": "Red octagon with PARE (South America, Dominican Republic).",
+   "look": "Red octagon with PARE (South America, Panama, Dominican Republic, Puerto Rico).",
    "factors": {
     "pare": 1,
     "*": 0

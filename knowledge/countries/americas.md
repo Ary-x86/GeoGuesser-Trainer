@@ -83,6 +83,7 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - [car|weak] Short stubby antenna.
 - [plates|weak] Only long plates; Mexico's are short and Ecuador mixes both.
 - [other|medium] Avoid guessing deep in the Amazon (also in Colombia, Peru and Bolivia) unless it really looks like rainforest: coverage there is thin.
+- [terrain|strong] Deep red soil on verges, road cuts and dirt roads, most of all in São Paulo state and the south-east.
 ### Regions
 - **São Paulo state**: Sugar cane on red soil.
 - **Sergipe / Alagoas**: Sugar cane on white sandy soil, hillier.
@@ -181,6 +182,7 @@ summary: Lush and mountainous with the Google truck in nearly every frame.
 - [car|strong] Google truck or its blur visible in almost every frame.
 - [plates|medium] White plates with blue text reading "COSTA RICA".
 - [vegetation|medium] Lush rainforest.
+- [signs|medium] ALTO stop signs, as in Mexico and Guatemala (Panama next door writes PARE).
 ### Confusions
 - PA: Volcanic rock walls in the west; different car.
 - GT: Roof rack visible; volcanoes.

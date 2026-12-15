@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import clsx from "clsx";
 import { Plus, Search, Sparkles } from "lucide-react";
 import { api } from "../lib/api";
@@ -18,7 +18,8 @@ export default function Library() {
   const [cases, setCases] = useState<CaseItem[]>([]);
   const [loaded, setLoaded] = useState(false);
   const [q, setQ] = useState("");
-  const [source, setSource] = useState<"all" | "user" | "seed">("all");
+  const [params] = useSearchParams();
+  const [source, setSource] = useState<"all" | "user" | "seed" | "tips">(params.get("show") === "tips" ? "tips" : "all");
   const [status, setStatus] = useState<"all" | "done" | "none">("all");
   const [continent, setContinent] = useState("all");
 
@@ -47,7 +48,7 @@ export default function Library() {
     () =>
       cases.filter(
         (c) =>
-          (source === "all" || c.source === source) &&
+          (source === "all" || (source === "tips" ? c.tags.includes("tip-example") : c.source === source)) &&
           (status === "all" || (status === "done" ? c.analysisStatus === "done" : c.analysisStatus !== "done")) &&
           (continent === "all" || (c.countryCode && continents[c.countryCode] === continent)) &&
           (!q || `${c.title} ${c.countryName} ${c.region} ${c.tags.join(" ")} ${c.headline}`.toLowerCase().includes(q.toLowerCase())),
@@ -92,7 +93,7 @@ export default function Library() {
           <Search size={16} className="absolute top-1/2 left-3 -translate-y-1/2 text-haze" />
           <input className={clsx(inputCls, "pl-9")} placeholder="Search country, region, tag…" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
-        <Segmented value={source} onChange={setSource} options={[{ value: "all", label: "All" }, { value: "user", label: "Mine" }, { value: "seed", label: "Starter" }]} />
+        <Segmented value={source} onChange={setSource} options={[{ value: "all", label: "All" }, { value: "user", label: "Mine" }, { value: "seed", label: "Starter" }, { value: "tips", label: "Tip examples" }]} />
         <Segmented value={status} onChange={setStatus} options={[{ value: "all", label: "Any" }, { value: "done", label: "Analysed" }, { value: "none", label: "Pending" }]} />
         <select className={clsx(inputCls, "!w-auto")} value={continent} onChange={(e) => setContinent(e.target.value)} aria-label="Continent">
           <option value="all">All continents</option>

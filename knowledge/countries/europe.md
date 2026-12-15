@@ -430,7 +430,6 @@ summary: Flat plains, holy poles and a language unlike any neighbour.
 - [infrastructure|strong] Green square kilometre markers with the number in a white box.
 - [terrain|medium] Very flat almost everywhere except the far north: whitish road, single dashed white centre line, grassy fields.
 - [poles|weak] Holed concrete poles slimmer than Romania's, usually without the yellow sticker.
-- [poles|weak] Holey concrete poles are slightly thinner than Romania's; near the border just guess between the two.
 ### Confusions
 - RO: Romanian holy poles are painted white at the bottom; Romanian text.
 - PL: Polish holy poles have no holes near the ground.
@@ -472,7 +471,6 @@ summary: Left-hand traffic in Europe with yellow edge lines, bilingual signs and
 - [plates|medium] White plates front and back (UK uses a yellow rear plate).
 - [poles|medium] Wooden pole tops cut at an angle; metal rods face the road.
 - [car|weak] Gen 2 camera is common.
-- [road_lines|strong] Dashed yellow edge lines: in Europe essentially only Ireland (also New Zealand).
 - [plates|strong] White plates with an EU strip, front and back, while driving on the left.
 - [bollards|strong] Green-and-white bollards are almost the only type.
 - [script|medium] Irish (Gaelic) alongside English on signs.
@@ -693,6 +691,7 @@ summary: Pancake flat with brick, canals and yellow plates.
 - [terrain|strong] Extremely flat with endless farmland to the horizon.
 - [architecture|medium] Red-brick houses with red roofs.
 - [car|weak|meta] A black Google car is common here; don't confuse it with South America's.
+- [poles|strong] No utility poles at all: power and phone lines are buried, so even remote polder roads have no wires along them.
 ### Confusions
 - LU: Yellow plates too, but hilly.
 - BE: Red-text plates.

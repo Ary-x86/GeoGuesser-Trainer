@@ -26,6 +26,12 @@ const PATH = [
     cta: "Read the checklist",
   },
   {
+    title: "See the easy tips on real roads",
+    body: "Each tip example is a real Street View spot picked to show one clue: buried power lines in the Netherlands, holey poles in Hungary, ARRÊT signs in Québec. Look at the frames before reading the explanation.",
+    to: "/cases?show=tips",
+    cta: "Open tip examples",
+  },
+  {
     title: "Narrow a round down with the maps",
     body: "On Reference maps, answer what you saw (driving side, stop-sign text, pole type…) and watch countries drop out. This is the thinking strong players do in their heads.",
     to: "/maps",
@@ -129,7 +135,7 @@ export default function Start() {
         <p className="mb-5 text-haze">About twenty minutes, in this order.</p>
         <ol className="relative space-y-6 border-l border-ridge/70 pl-7">
           {PATH.map((p, i) => {
-            const done = (i === 0 && (stats?.totals?.rounds ?? 0) > 0) || (i === 4 && (stats?.cases?.analyzed ?? 0) > 0 && stats?.cases?.mine > 0);
+            const done = (i === 0 && (stats?.totals?.rounds ?? 0) > 0) || (i === PATH.length - 1 && (stats?.cases?.analyzed ?? 0) > 0 && stats?.cases?.mine > 0);
             return (
               <li key={p.title} className="relative">
                 <span

@@ -173,6 +173,16 @@ cases.post(
     const start = Number(c.heading ?? 0);
     const room = MAX_IMAGES_PER_CASE - imageCount(c.id);
     const out: ImageRow[] = [];
+    // Tip examples list the exact camera angles that show their feature.
+    const shots = ((c.teaching_json && JSON.parse(c.teaching_json).shots) || []) as { heading: number; pitch: number; fov: number; note?: string }[];
+    if (shots.length) {
+      for (const s of shots.slice(0, room)) {
+        const buf = await fetchStaticFrame({ panoId: meta.panoId, heading: s.heading, pitch: s.pitch, fov: s.fov, purpose: "autocapture", caseId: c.id });
+        out.push(await saveImage(c.id, buf, { source: "streetview", panoId: meta.panoId, heading: s.heading, pitch: s.pitch, fov: s.fov, note: s.note }));
+      }
+      db.prepare("UPDATE cases SET pano_id = ?, lat = ?, lng = ?, updated_at = ? WHERE id = ?").run(meta.panoId, meta.lat, meta.lng, now(), c.id);
+      return res.status(201).json({ images: out.map(imageDto), panoId: meta.panoId });
+    }
     for (let i = 0; i < Math.min(n, room); i++) {
       const heading = (start + (360 / n) * i) % 360;
       const buf = await fetchStaticFrame({ panoId: meta.panoId, heading, pitch: 0, fov: 90, purpose: "autocapture", caseId: c.id });

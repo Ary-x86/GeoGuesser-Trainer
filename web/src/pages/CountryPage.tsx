@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
-import { Crosshair, Car, Languages, Sun, Camera } from "lucide-react";
+import { Crosshair, Car, Languages, Sun, Camera, Eye } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import type { CountryDetail, KClue } from "../lib/types";
@@ -74,6 +74,7 @@ export default function CountryPage() {
                 <CategoryChip id={s.category} label={category(s.category)?.label} small />
                 {s.kind === "meta" && <MetaBadge className="ml-1.5" />}
                 <p className="mt-2 text-paper">{s.text}</p>
+                <ExampleLinks clue={s} />
               </div>
             ))}
           </div>
@@ -95,6 +96,7 @@ export default function CountryPage() {
                     <span className="text-paper/90">
                       {x.text}
                       {x.kind === "meta" && <MetaBadge className="ml-2" />}
+                      <ExampleLinks clue={x} />
                     </span>
                   </li>
                 ))}
@@ -181,5 +183,24 @@ function Fact({ icon: Icon, label, value, sub }: { icon: any; label: string; val
         {sub && <div className="truncate text-xs text-haze">{sub}</div>}
       </div>
     </div>
+  );
+}
+
+/** "See it" links to starter locations chosen to show this clue. */
+function ExampleLinks({ clue }: { clue: KClue }) {
+  if (!clue.examples?.length) return null;
+  return (
+    <span className="mt-1.5 flex flex-wrap gap-1.5">
+      {clue.examples.map((e) => (
+        <Link
+          key={e.caseId}
+          to={`/cases/${e.caseId}`}
+          className="inline-flex items-center gap-1 rounded-full border border-tide/40 bg-tide/10 px-2.5 py-0.5 text-xs text-tide hover:bg-tide/20"
+          title={`See this on Street View: ${e.title}`}
+        >
+          <Eye size={12} aria-hidden /> See an example
+        </Link>
+      ))}
+    </span>
   );
 }

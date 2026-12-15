@@ -1575,5 +1575,325 @@
    "NZ bollard",
    "Fence posts"
   ]
+ },
+ {
+  "id": "tip-nl-buried-power",
+  "country": "NL",
+  "title": "Polder road, Noordoostpolder",
+  "lat": 52.700694,
+  "lng": 5.799946,
+  "panoId": "izescoS7EkUZM8o16y3DEA",
+  "heading": 270,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "poles",
+   "flat"
+  ],
+  "headline": "Look up: there are no wires. Dutch power lines run underground.",
+  "notes": [
+   "The Netherlands buried almost all of its local power and phone lines, so even a remote polder road has no poles along it.",
+   "Compare a Hungarian or Polish village street, where poles and sagging wires line every verge.",
+   "Dead-flat reclaimed land to the horizon and a narrow road with a separate cycle path fit the polders."
+  ],
+  "lookFor": [
+   "No poles or overhead wires",
+   "Flat fields to the horizon",
+   "Cycle path beside the road"
+  ],
+  "shots": [
+   {
+    "heading": 270,
+    "pitch": 0,
+    "fov": 90,
+    "note": "No poles and no wires anywhere along the road"
+   },
+   {
+    "heading": 0,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Farmhouse corner: still no overhead lines"
+   }
+  ],
+  "tips": [
+   {
+    "country": "NL",
+    "match": "No utility poles at all"
+   }
+  ]
+ },
+ {
+  "id": "tip-hu-holey-pole",
+  "country": "HU",
+  "title": "Village edge on the Great Plain",
+  "lat": 46.810728,
+  "lng": 19.987401,
+  "panoId": "tlTmE74d6dOX6rPaPp-pTg",
+  "heading": 15,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "poles"
+  ],
+  "headline": "Concrete poles with holes all the way to the ground: Hungary or Romania.",
+  "notes": [
+   "These are the 'holy poles': concrete beams pierced by a row of holes that runs right down to the ground.",
+   "Poland has holey poles too, but its holes stop short of the ground.",
+   "Sandy dirt tracks, orange-roofed bungalows and flat land fit the Hungarian Great Plain."
+  ],
+  "lookFor": [
+   "Holes running down the whole pole",
+   "Flat land, sandy tracks",
+   "Orange roofs"
+  ],
+  "shots": [
+   {
+    "heading": 15,
+    "pitch": 0,
+    "fov": 45,
+    "note": "Holes run all the way down to the grass"
+   },
+   {
+    "heading": 270,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Village houses beyond the fence"
+   }
+  ],
+  "tips": [
+   {
+    "country": "HU",
+    "match": "Holy poles"
+   }
+  ]
+ },
+ {
+  "id": "tip-za-yellow-edges",
+  "country": "ZA",
+  "title": "N1 through the Karoo",
+  "lat": -32.430869,
+  "lng": 22.432651,
+  "panoId": "jA-zC-mLYXUAw0zspWpMfw",
+  "heading": 56,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "road-lines",
+   "left-driving"
+  ],
+  "headline": "Yellow edge lines, white lines in the middle: South Africa.",
+  "notes": [
+   "South African main roads paint the edges yellow and the lane and centre lines white.",
+   "Australia, the other big dry left-driving country, uses white lines everywhere.",
+   "Dry Karoo scrub to the horizon with low hills in the distance."
+  ],
+  "lookFor": [
+   "Solid yellow edge lines",
+   "White centre and lane lines",
+   "Dry low scrub"
+  ],
+  "shots": [
+   {
+    "heading": 56,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Yellow edges, white lines between the lanes"
+   },
+   {
+    "heading": 236,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Same pattern behind the car"
+   }
+  ],
+  "tips": [
+   {
+    "country": "ZA",
+    "match": "Yellow edge lines with a white centre line"
+   }
+  ]
+ },
+ {
+  "id": "tip-ie-yellow-edges",
+  "country": "IE",
+  "title": "N17 near Milltown, County Galway",
+  "lat": 53.583559,
+  "lng": -8.85869,
+  "panoId": "gD4T6YZokPjb9B6uYd6JJQ",
+  "heading": 313,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "road-lines",
+   "left-driving"
+  ],
+  "headline": "Dashed yellow lines at the road edge: Ireland.",
+  "notes": [
+   "Irish national roads mark the hard shoulder with a yellow line, often dashed.",
+   "The UK next door uses white edge lines, so the yellow edge separates the two even with nothing else in view.",
+   "Traffic keeps left; the white dashes in the middle are the centre line."
+  ],
+  "lookFor": [
+   "Yellow dashed edge line",
+   "Left-hand traffic",
+   "Hedges and bungalows"
+  ],
+  "shots": [
+   {
+    "heading": 313,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Yellow dashed edge lines on both sides"
+   },
+   {
+    "heading": 133,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Looking back along the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "IE",
+    "match": "Yellow (often dashed) lines along the road edge"
+   }
+  ]
+ },
+ {
+  "id": "tip-qc-arret",
+  "country": "CA",
+  "title": "Rue Guy, Drummondville",
+  "lat": 45.894737,
+  "lng": -72.474028,
+  "panoId": "fiGpeRIiDSjkHR0Th2e9Pw",
+  "heading": 147,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs",
+   "stop-signs"
+  ],
+  "headline": "The stop sign says ARRÊT: you are in Québec.",
+  "notes": [
+   "Québec writes ARRÊT on its stop signs; the rest of Canada and the US say STOP.",
+   "The blue street sign reads St-Charles: French place names point the same way.",
+   "Wooden poles with many wires and North American houses rule out France."
+  ],
+  "lookFor": [
+   "ARRÊT on the stop sign",
+   "French street names",
+   "North American poles and houses"
+  ],
+  "shots": [
+   {
+    "heading": 147,
+    "pitch": 0,
+    "fov": 20,
+    "note": "ARRÊT, not STOP"
+   },
+   {
+    "heading": 129,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The junction from the driver's view"
+   }
+  ],
+  "tips": [
+   {
+    "country": "CA",
+    "match": "ARRÊT"
+   }
+  ]
+ },
+ {
+  "id": "tip-mx-alto",
+  "country": "MX",
+  "title": "Side street in Mérida, Yucatán",
+  "lat": 20.930936,
+  "lng": -89.621325,
+  "panoId": "AyxtzorpgS5p5jrp-8cL1A",
+  "heading": 106,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs",
+   "stop-signs"
+  ],
+  "headline": "ALTO on the stop sign: Mexico or Central America, not South America.",
+  "notes": [
+   "Mexico and Central America write ALTO on stop signs; South America writes PARE.",
+   "Flat-roofed concrete houses, a colectivo bus and tropical trees fit the Yucatán."
+  ],
+  "lookFor": [
+   "ALTO on the stop sign",
+   "Flat concrete walls",
+   "Tropical trees"
+  ],
+  "shots": [
+   {
+    "heading": 106,
+    "pitch": 0,
+    "fov": 20,
+    "note": "ALTO with a one-way arrow below"
+   },
+   {
+    "heading": 95,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The street the sign stands on"
+   }
+  ],
+  "tips": [
+   {
+    "country": "MX",
+    "match": "ALTO stop signs"
+   }
+  ]
+ },
+ {
+  "id": "tip-br-red-soil",
+  "country": "BR",
+  "title": "Town edge in São Paulo state",
+  "lat": -21.902588,
+  "lng": -47.601291,
+  "panoId": "qfmLOi0g7EkmQ-jlfiwj_Q",
+  "heading": 0,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "soil",
+   "vegetation"
+  ],
+  "headline": "Red soil and eucalyptus: think Brazil, especially São Paulo state.",
+  "notes": [
+   "Brazil's soil is a deep red, most of all in São Paulo state, and it shows on every bare verge and dirt track.",
+   "A plantation of tall, thin eucalyptus grows right behind the houses.",
+   "Plain single-storey houses with tiled roofs and concrete poles fit an interior Brazilian town."
+  ],
+  "lookFor": [
+   "Red soil on bare ground",
+   "Eucalyptus plantation",
+   "Concrete poles"
+  ],
+  "shots": [
+   {
+    "heading": 0,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Red soil under a eucalyptus stand"
+   },
+   {
+    "heading": 270,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Red dust along the street"
+   }
+  ],
+  "tips": [
+   {
+    "country": "BR",
+    "match": "Deep red soil"
+   }
+  ]
  }
 ]
