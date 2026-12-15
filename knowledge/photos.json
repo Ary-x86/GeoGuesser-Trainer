@@ -52,6 +52,20 @@
   "note": "A small transformer tower beside the line: Austria and Germany have many of these."
  },
  {
+  "id": "poles-au-2",
+  "set": "poles",
+  "country": "AU",
+  "panoId": "8sFRKjSsGyr3g1yfS6z3Sw",
+  "lat": -27.623913,
+  "lng": 152.72974,
+  "heading": 322,
+  "pitch": 10,
+  "fov": 80,
+  "date": "2024-03",
+  "note": "Pole with a street lamp and many wires on a suburban street in Queensland.",
+  "region": "Queensland"
+ },
+ {
   "id": "poles-ba-1",
   "set": "poles",
   "country": "BA",
@@ -1288,6 +1302,20 @@
   "note": "Bengali on a blue office sign in Dhaka."
  },
  {
+  "id": "script-georgian-ge-1",
+  "set": "script",
+  "country": "GE",
+  "script": "georgian",
+  "panoId": "zVf0OaS1vsicJvrr4v8ZvQ",
+  "lat": 41.722895,
+  "lng": 44.793467,
+  "heading": 128,
+  "pitch": 4,
+  "fov": 45,
+  "date": "2025-05",
+  "note": "Georgian on shop signs in Tbilisi: round letters with no capitals."
+ },
+ {
   "id": "script-greek-gr-1",
   "set": "script",
   "country": "GR",
@@ -1555,6 +1583,19 @@
   "note": "Ukrainian Cyrillic (note the і) on an office sign in Kyiv."
  },
  {
+  "id": "stop-ae-1",
+  "set": "stop",
+  "country": "AE",
+  "panoId": "wZPjXnhQ6ISEWaey9nYTJQ",
+  "lat": 25.210853,
+  "lng": 55.275909,
+  "heading": 354,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2026-01",
+  "note": "A stop sign with قف above STOP, at a Dubai junction."
+ },
+ {
   "id": "stop-br-1",
   "set": "stop",
   "country": "BR",
@@ -1583,6 +1624,19 @@
   "note": "ARRÊT instead of STOP: French-only stop signs mean Québec."
  },
  {
+  "id": "stop-co-1",
+  "set": "stop",
+  "country": "CO",
+  "panoId": "uVoRdCZVBYgaD60kDnebYg",
+  "lat": 4.631806,
+  "lng": -74.071561,
+  "heading": 207,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2025-02",
+  "note": "PARE on a red octagon at a Bogotá corner."
+ },
+ {
   "id": "stop-cr-1",
   "set": "stop",
   "country": "CR",
@@ -1594,6 +1648,32 @@
   "fov": 60,
   "date": "2024-05",
   "note": "ALTO on a red octagon in Costa Rica."
+ },
+ {
+  "id": "stop-de-1",
+  "set": "stop",
+  "country": "DE",
+  "panoId": "IUSW-Q4Ehkc08mVnlQB9bw",
+  "lat": 52.53331,
+  "lng": 13.403919,
+  "heading": 133,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2022-04",
+  "note": "Plain STOP in Berlin: most of Europe uses the English word."
+ },
+ {
+  "id": "stop-ec-1",
+  "set": "stop",
+  "country": "EC",
+  "panoId": "VOSYrQiY5Xq7I6fmKE5xog",
+  "lat": -0.182941,
+  "lng": -78.496434,
+  "heading": 213,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2022-04",
+  "note": "PARE on a red octagon in Quito, Ecuador."
  },
  {
   "id": "stop-gt-1",
@@ -1622,6 +1702,32 @@
   "note": "STOP at a junction in Jakarta, beside a railway-crossing sign."
  },
  {
+  "id": "stop-jp-2",
+  "set": "stop",
+  "country": "JP",
+  "panoId": "3EBWvcZnhT_6ikfs4dbQzQ",
+  "lat": 43.066082,
+  "lng": 141.341282,
+  "heading": 59,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2024-07",
+  "note": "Japan's stop sign is a red downward triangle reading 止まれ."
+ },
+ {
+  "id": "stop-kh-1",
+  "set": "stop",
+  "country": "KH",
+  "panoId": "wCrqGLk3Ut6QDSPntoLyGw",
+  "lat": 11.554095,
+  "lng": 104.925053,
+  "heading": 316,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2022-09",
+  "note": "Khmer ឈប់ above STOP on a Cambodian stop sign."
+ },
+ {
   "id": "stop-mx-1",
   "set": "stop",
   "country": "MX",
@@ -1634,5 +1740,70 @@
   "fov": 30,
   "date": null,
   "note": "ALTO with a one-way arrow below it, in Mérida."
+ },
+ {
+  "id": "stop-nz-1",
+  "set": "stop",
+  "country": "NZ",
+  "panoId": "wfyOQPM6lF3KaHHA7z_1Zw",
+  "lat": -36.871007,
+  "lng": 174.760834,
+  "heading": 347,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2024-10",
+  "note": "STOP in Auckland, New Zealand."
+ },
+ {
+  "id": "stop-pe-1",
+  "set": "stop",
+  "country": "PE",
+  "panoId": "vKdbCS4O8JVBCA6C3-kKtg",
+  "lat": -12.090998,
+  "lng": -77.038005,
+  "heading": 180,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2025-08",
+  "note": "PARE at a crossing in Lima."
+ },
+ {
+  "id": "stop-pr-1",
+  "set": "stop",
+  "country": "PR",
+  "panoId": "2fuH_40mIv71s8miRLqB8w",
+  "lat": 18.427852,
+  "lng": -66.065926,
+  "heading": 15,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2025-01",
+  "note": "PARE in San Juan: Puerto Rico uses Spanish signs on US-style roads."
+ },
+ {
+  "id": "stop-qa-1",
+  "set": "stop",
+  "country": "QA",
+  "panoId": "MaHTtgsk8sSLdJdjm3yUFw",
+  "lat": 25.28107,
+  "lng": 51.531507,
+  "heading": 118,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2023-02",
+  "note": "A stop sign with قف and STOP in Doha, Qatar."
+ },
+ {
+  "id": "stop-uy-1",
+  "set": "stop",
+  "country": "UY",
+  "panoId": "57PETQfr83yrt5Gt2nE2mQ",
+  "lat": -34.883618,
+  "lng": -56.161452,
+  "heading": 146,
+  "pitch": 1,
+  "fov": 34,
+  "date": "2025-03",
+  "note": "PARE at a Montevideo corner, Uruguay."
  }
 ]

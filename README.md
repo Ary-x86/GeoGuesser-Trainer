@@ -25,7 +25,7 @@ Street View spot you capture and explain it the way a strong player would.
 
 - **Train.** GeoGuessr-style rounds on live Street View (move, no-move, NMPZ) or on frames you captured. Score out of 5,000, then a debrief for that exact spot. Weak-spot mode serves the countries you miss.
 - **Clue drills.** Quick multiple choice from the knowledge base or from clues cropped out of your own frames.
-- **Photo trainer.** Real Street View pictures of utility poles from over 80 countries, stop signs for every region (ALTO, PARE, ARRÊT, DUR, قف, 止まれ…), scripts from Thai to Georgian, and roads where the power lines are buried. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
+- **Photo trainer.** Real Street View pictures of utility poles from over 90 countries, stop signs from ALTO and PARE to ARRÊT, قف and 止まれ, 15 writing systems from Thai to Georgian, and roads where the power lines are buried. The country atlas and the pole, power-line, stop-sign and script maps show them too. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
 
 **Build**
 

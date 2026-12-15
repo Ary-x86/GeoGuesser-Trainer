@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from "react-router";
 import { Crosshair, Car, Languages, Sun, Camera, Eye } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
-import type { CountryDetail, KClue } from "../lib/types";
+import type { CountryDetail, KClue, PhotoItem } from "../lib/types";
 import { MetaBadge, byKind } from "../components/kind";
 import { Button, CategoryChip, Empty, LinkButton, Panel, Spinner } from "../components/ui";
 
@@ -14,10 +14,15 @@ export default function CountryPage() {
   const [c, setC] = useState<CountryDetail | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [aiClues, setAiClues] = useState<any[]>([]);
+  const [photos, setPhotos] = useState<PhotoItem[]>([]);
   useEffect(() => {
     setC(null);
     api.country(code!).then(setC).catch((e) => setErr(e.message));
     api.clues({ country: code! }).then((r) => setAiClues(r.clues)).catch(() => {});
+    api
+      .photos()
+      .then((l) => setPhotos(l.photos.filter((p) => p.url && p.country === code)))
+      .catch(() => setPhotos([]));
   }, [code]);
   if (err) return <Empty title="No guide for this country yet">{err}</Empty>;
   if (!c) return <Spinner className="size-6 text-sun" />;
@@ -76,6 +81,25 @@ export default function CountryPage() {
                 <p className="mt-2 text-paper">{s.text}</p>
                 <ExampleLinks clue={s} />
               </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {photos.length > 0 && (
+        <section className="mt-8">
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="font-display text-xl font-semibold">On the road</h2>
+            <Link to={`/photos?tab=study&set=${photos[0].set}`} className="text-sm text-tide hover:underline">
+              More in the photo trainer
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {photos.slice(0, 6).map((p) => (
+              <figure key={p.id} className="overflow-hidden rounded-2xl border border-ridge/60 bg-dusk/50">
+                <img src={p.url!} alt={p.note || ""} loading="lazy" className="aspect-[8/5] w-full object-cover" />
+                <figcaption className="p-3 text-sm text-paper/90">{p.note}</figcaption>
+              </figure>
             ))}
           </div>
         </section>
