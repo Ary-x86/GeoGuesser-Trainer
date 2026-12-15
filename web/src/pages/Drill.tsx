@@ -5,6 +5,7 @@ import clsx from "clsx";
 import { Flame, Image as ImageIcon, BookText, ArrowRight } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
+import { MetaBadge } from "../components/kind";
 import { audio } from "../lib/audio/engine";
 import { Button, CategoryChip, PageHeader, Panel, Segmented, Spinner } from "../components/ui";
 import { FrameWithBoxes } from "../components/analysis";
@@ -63,7 +64,7 @@ export default function Drill() {
     <div>
       <PageHeader
         title="Clue drills"
-        lede="Fast multiple choice. One clue, four countries. Countries you miss come back more often. Text drills use the built-in clue atlas, so they work with no keys at all."
+        lede="Fast multiple choice. One clue, four countries. Countries you miss come back more often. Text drills use the built-in country atlas, so they work with no keys at all."
         actions={
           <div className="flex items-center gap-4 rounded-xl border border-ridge/60 bg-dusk/60 px-4 py-2 text-sm">
             <span className="flex items-center gap-1.5">
@@ -109,6 +110,7 @@ export default function Drill() {
           <motion.div key={q.id + q.prompt} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -12 }} transition={{ duration: 0.25 }} className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
             <Panel className="p-6">
               <CategoryChip id={q.kind === "image" ? q.clue.category : q.category} label={category(q.kind === "image" ? q.clue.category : q.category)?.label} />
+              {(q.kind === "image" ? q.clue.kind : q.clueKind) === "meta" && <MetaBadge className="ml-2" />}
               {q.kind === "image" ? (
                 <>
                   <FrameWithBoxes src={q.image} clues={[q.clue]} active={q.clue.id} className="mt-4" />

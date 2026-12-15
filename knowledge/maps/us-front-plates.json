@@ -1,0 +1,117 @@
+{
+ "id": "us-front-plates",
+ "order": 12,
+ "slide": 12,
+ "title": "US states without front plates",
+ "short": "US front plates",
+ "kind": "world",
+ "category": "plates",
+ "scope": "us",
+ "logic": "exclusive",
+ "question": "Do cars have a front license plate (USA)?",
+ "summary": "No front plate in most of the South-East and the band of states around Ohio (Ohio dropped them in 2020). Front plates are the norm in the West, North-East and Texas.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 903,
+  "notes": [
+   "In the south of the US most cars have no front plate — every state below an easy line on the map, except Texas, Nevada and California.",
+   "In the north it is more complicated: everything touching Ohio has no front plates, and Ohio changed its law too. Delaware has none either.",
+   "Everywhere else you will see front plates most of the time."
+  ]
+ },
+ "credit": "Map: u/benannas, via zi8gzag’s collection",
+ "groups": [
+  {
+   "id": "rear-only",
+   "label": "Rear plate only",
+   "color": "#3a9ad9",
+   "look": "Cars without a front plate.",
+   "countries": [
+    "US-AZ",
+    "US-NM",
+    "US-OK",
+    "US-KS",
+    "US-AR",
+    "US-LA",
+    "US-MS",
+    "US-AL",
+    "US-GA",
+    "US-FL",
+    "US-SC",
+    "US-NC",
+    "US-TN",
+    "US-KY",
+    "US-IN",
+    "US-MI",
+    "US-WV",
+    "US-PA",
+    "US-DE",
+    "US-OH"
+   ]
+  },
+  {
+   "id": "front-rear",
+   "label": "Front and rear plates",
+   "color": "#2e8b47",
+   "look": "Cars with a front plate.",
+   "countries": [
+    "US-AK",
+    "US-CA",
+    "US-CO",
+    "US-CT",
+    "US-DC",
+    "US-HI",
+    "US-ID",
+    "US-IL",
+    "US-IA",
+    "US-ME",
+    "US-MD",
+    "US-MA",
+    "US-MN",
+    "US-MO",
+    "US-MT",
+    "US-NE",
+    "US-NV",
+    "US-NH",
+    "US-NJ",
+    "US-NY",
+    "US-ND",
+    "US-OR",
+    "US-RI",
+    "US-SD",
+    "US-TX",
+    "US-UT",
+    "US-VT",
+    "US-VA",
+    "US-WA",
+    "US-WI",
+    "US-WY"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "no-front",
+   "label": "Cars have no front plate",
+   "look": "Several cars seen from the front with no front plate",
+   "factors": {
+    "rear-only": 1,
+    "front-rear": 0.1,
+    "*": 1
+   }
+  },
+  {
+   "id": "front",
+   "label": "Cars have a front plate",
+   "look": "Cars seen from the front carry a plate",
+   "factors": {
+    "rear-only": 0.1,
+    "front-rear": 1,
+    "*": 1
+   }
+  }
+ ],
+ "exceptions": [
+  "Ohio dropped front plates in 2020; older cars may still have them."
+ ]
+}

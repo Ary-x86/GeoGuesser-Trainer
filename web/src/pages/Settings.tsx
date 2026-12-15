@@ -1,15 +1,19 @@
 import { useEffect, useState } from "react";
 import clsx from "clsx";
-import { CheckCircle2, ExternalLink, KeyRound, Map, Volume2, XCircle } from "lucide-react";
+import { Link } from "react-router";
+import { CheckCircle2, ExternalLink, GraduationCap, KeyRound, Map, Receipt, Volume2, XCircle } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import { useToast } from "../lib/toast";
 import { useAudio } from "../lib/audio/AudioProvider";
-import type { SettingsDto } from "../lib/types";
+import type { SettingsDto, UsageDto } from "../lib/types";
+import { META_EXPLAINER } from "../components/kind";
+import { money } from "./Usage";
 import { Button, Field, PageHeader, Panel, Spinner, Toggle, inputCls } from "../components/ui";
 
 export default function Settings() {
-  const { refresh } = useConfig();
+  const { refresh, hideMeta, setHideMeta } = useConfig();
+  const [usage, setUsage] = useState<UsageDto | null>(null);
   const toast = useToast();
   const a = useAudio();
   const [s, setS] = useState<SettingsDto | null>(null);
@@ -21,6 +25,7 @@ export default function Settings() {
 
   useEffect(() => {
     api.settings().then(setS).catch((e) => toast("error", e.message));
+    api.usage().then(setUsage).catch(() => {});
   }, [toast]);
   if (!s) return <Spinner className="size-6 text-sun" />;
   const preset = s.providers.find((p) => p.id === s.llm.provider);
@@ -72,6 +77,70 @@ export default function Settings() {
   return (
     <div className="max-w-3xl">
       <PageHeader title="Settings" lede="Keys stay on this machine, in data/settings.json. Nothing is sent anywhere except the provider you pick." />
+
+      <Panel className="mb-6 p-6">
+        <h2 className="mb-4 flex items-center gap-2 font-display text-lg font-semibold">
+          <GraduationCap size={18} className="text-sun" /> Learning
+        </h2>
+        <div className="space-y-5">
+          <div>
+            <Toggle
+              checked={hideMeta}
+              onChange={(v) => {
+                void setHideMeta(v).then(() => toast("ok", v ? "Coverage meta is hidden everywhere." : "Coverage meta is shown again."));
+              }}
+              label="Hide coverage meta"
+            />
+            <p className="mt-2 max-w-2xl text-sm text-haze">
+              {META_EXPLAINER} Turn this on to learn only what you could spot in the real world: clue lists, drills, case files and the elimination maps all leave meta out.
+            </p>
+          </div>
+          <div>
+            <Toggle
+              checked={s.prefs.zoomPass}
+              onChange={async (v) => {
+                setS({ ...s, prefs: { ...s.prefs, zoomPass: v } });
+                await api.saveSettings({ prefs: { zoomPass: v } });
+              }}
+              label="Zoom in on details during analysis"
+            />
+            <p className="mt-2 max-w-2xl text-sm text-haze">
+              After the first look, the AI asks for close-ups of small things it couldn't read for sure (a stop sign's text, a plate, a pole) and checks them before writing the case file. Costs one extra,
+              smaller request per case.
+            </p>
+          </div>
+        </div>
+      </Panel>
+
+      <Panel className="mb-6 p-6">
+        <div className="mb-1 flex items-center justify-between gap-3">
+          <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
+            <Receipt size={18} className="text-tide" /> Spending
+          </h2>
+          <Link to="/settings/usage" className="text-sm text-tide hover:underline">
+            Full breakdown
+          </Link>
+        </div>
+        {usage ? (
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            <div className="rounded-xl bg-night-deep/60 p-3">
+              <div className="tabular font-display text-xl">{money(usage.llm.month.cost)}</div>
+              <div className="text-xs text-haze">AI this month · {usage.llm.month.calls} requests</div>
+            </div>
+            <div className="rounded-xl bg-night-deep/60 p-3">
+              <div className="tabular font-display text-xl">{money(usage.googleMonthBilledEstimate)}</div>
+              <div className="text-xs text-haze">Google this month, after free tier</div>
+            </div>
+            <div className="rounded-xl bg-night-deep/60 p-3">
+              <div className="tabular font-display text-xl">{money(usage.llm.all.cost)}</div>
+              <div className="text-xs text-haze">AI since tracking began</div>
+            </div>
+          </div>
+        ) : (
+          <p className="text-sm text-haze">Nothing recorded yet.</p>
+        )}
+        {s.pricing && <p className="mt-3 text-xs text-haze">{s.pricing}</p>}
+      </Panel>
 
       <Panel className="mb-6 p-6">
         <h2 className="mb-1 flex items-center gap-2 font-display text-lg font-semibold">
@@ -184,19 +253,32 @@ export default function Settings() {
         </h2>
         <div className="space-y-4">
           <Toggle checked={a.sfxOn} onChange={a.toggleSfx} label="Sound effects" />
-          <Field label="Music station">
+          <Field label={a.usingFiles ? "Track" : "Music station"}>
             <select className={inputCls} value={a.stationId} onChange={(e) => a.setStation(e.target.value)}>
               {a.stations.map((st) => (
                 <option key={st.id} value={st.id}>
-                  {st.name} — {st.mood}
+                  {st.name}
+                  {st.mood ? ` (${st.mood})` : ""}
                 </option>
               ))}
             </select>
           </Field>
-          <p className="text-sm text-haze">
-            The built-in stations are synthwave generated live in your browser, so there is no licensing to worry about. To add your own tracks, drop MP3/OGG files into{" "}
-            <code className="rounded bg-dusk-2 px-1">data/music/</code> and reload.
-          </p>
+          {a.usingFiles ? (
+            <p className="text-sm text-haze">
+              {a.credit}.{" "}
+              {a.creditLink && (
+                <a href={a.creditLink} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-tide hover:underline">
+                  White Bat Audio on YouTube <ExternalLink size={12} />
+                </a>
+              )}{" "}
+              Tracks play in order and loop as a playlist. Files live in <code className="rounded bg-dusk-2 px-1">data/music/</code>.
+            </p>
+          ) : (
+            <p className="text-sm text-haze">
+              The soundtrack isn't installed, so music is generated live in your browser. Run <code className="rounded bg-dusk-2 px-1">npm run assets</code> to download Karl Casey's synthwave (free to use with
+              credit), or drop your own MP3/OGG/Opus files into <code className="rounded bg-dusk-2 px-1">data/music/</code>.
+            </p>
+          )}
         </div>
       </Panel>
     </div>

@@ -1,0 +1,137 @@
+{
+ "id": "yellow-plates",
+ "order": 7,
+ "slide": 7,
+ "title": "Yellow license plates",
+ "short": "Yellow plates",
+ "kind": "world",
+ "category": "plates",
+ "scope": "world",
+ "logic": "likelihood",
+ "question": "Are there yellow license plates, and on which cars?",
+ "summary": "Yellow plates on ordinary cars: Colombia, Namibia, Oman, Israel, the Netherlands, Luxembourg, Laos (and New Jersey). A white front and a yellow rear plate: the UK, East Africa, Botswana and Sri Lanka.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 516,
+  "notes": [
+   "Normally yellow: Colombia, Namibia, Oman, Israel, the Netherlands, Luxembourg — and New Jersey. (Laos should also be yellow.)",
+   "Sometimes yellow: Japan (small kei cars), India (some vehicles), New Mexico, New York, Alaska, Palestine, Hong Kong, Singapore.",
+   "Occasionally: Peru (government), old plates in France, Denmark (utility vehicles), Korea (commercial), Indonesia (government), New South Wales.",
+   "Rears only (white front, yellow back): the UK, East Africa, Botswana, Sri Lanka.",
+   "Taxis only: the green countries."
+  ]
+ },
+ "groups": [
+  {
+   "id": "normally",
+   "label": "Yellow plates are normal",
+   "color": "#fcfe33",
+   "look": "Private cars carry yellow plates front and back.",
+   "countries": [
+    "CO",
+    "IL",
+    "LA",
+    "LU",
+    "NA",
+    "NL",
+    "OM",
+    "US-NJ"
+   ]
+  },
+  {
+   "id": "sometimes",
+   "label": "Yellow plates sometimes",
+   "color": "#f3af61",
+   "look": "A share of vehicles carry yellow plates.",
+   "countries": [
+    "HK",
+    "IN",
+    "JP",
+    "PS",
+    "SG",
+    "US-AK",
+    "US-NM",
+    "US-NY"
+   ]
+  },
+  {
+   "id": "occasionally",
+   "label": "Yellow plates occasionally",
+   "color": "#cb322e",
+   "look": "Rare yellow plates (government, old or special vehicles).",
+   "countries": [
+    "AU",
+    "DK",
+    "FR",
+    "ID",
+    "KR",
+    "PE"
+   ]
+  },
+  {
+   "id": "rears-only",
+   "label": "Yellow rear, white front",
+   "color": "#7c107d",
+   "look": "White front plate, yellow rear plate.",
+   "countries": [
+    "BW",
+    "GB",
+    "KE",
+    "LK",
+    "RW",
+    "TZ",
+    "UG"
+   ]
+  },
+  {
+   "id": "taxi",
+   "label": "Yellow on taxis only",
+   "color": "#1d6d29",
+   "look": "Only taxis or commercial vehicles have yellow plates.",
+   "countries": [
+    "BT",
+    "CL",
+    "GH",
+    "SE",
+    "VN"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "yellow-both",
+   "label": "Yellow plates front and back on ordinary cars",
+   "look": "Ordinary private cars with yellow plates at both ends",
+   "factors": {
+    "normally": 1,
+    "sometimes": 0.6,
+    "occasionally": 0.15,
+    "taxi": 0.1,
+    "rears-only": 0.05,
+    "*": 0.03
+   }
+  },
+  {
+   "id": "yellow-rear",
+   "label": "White front plate, yellow rear plate",
+   "look": "Cars with a white plate at the front and a yellow plate at the back",
+   "factors": {
+    "rears-only": 1,
+    "*": 0.03
+   }
+  },
+  {
+   "id": "yellow-taxi",
+   "label": "Yellow plates only on taxis/commercial vehicles",
+   "look": "Only taxis or vans have yellow plates",
+   "factors": {
+    "taxi": 1,
+    "sometimes": 0.5,
+    "occasionally": 0.5,
+    "normally": 0.2,
+    "*": 0.1
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

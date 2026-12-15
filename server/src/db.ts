@@ -96,6 +96,12 @@ CREATE TABLE IF NOT EXISTS geocode_cache (
 );
 `);
 
+// Additive migrations (SQLite has no "ADD COLUMN IF NOT EXISTS").
+for (const [table, col, type] of [["cases", "analysis_stage", "TEXT"]] as const) {
+  const cols = (db.prepare(`PRAGMA table_info(${table})`).all() as { name: string }[]).map((c) => c.name);
+  if (!cols.includes(col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${type}`);
+}
+
 export const newId = (prefix = "") => prefix + crypto.randomBytes(8).toString("hex");
 export const now = () => new Date().toISOString();
 
@@ -117,6 +123,7 @@ export interface CaseRow {
   heading: number | null;
   analysis_status: string;
   analysis_error: string | null;
+  analysis_stage: string | null;
   analysis_json: string | null;
   analysis_model: string | null;
   analyzed_at: string | null;
@@ -187,11 +194,13 @@ export function caseDto(r: CaseRow, opts: { images?: ImageRow[]; full?: boolean 
     heading: r.heading,
     analysisStatus: r.analysis_status,
     analysisError: r.analysis_error,
+    analysisStage: r.analysis_stage,
     analysisModel: r.analysis_model,
     analyzedAt: r.analyzed_at,
     analysis: opts.full ? analysis : undefined,
     headline: analysis?.headline ?? null,
     clueCount: analysis?.images ? analysis.images.reduce((n: number, i: any) => n + (i.clues?.length || 0), 0) : 0,
+    cost: typeof analysis?.cost === "number" ? analysis.cost : null,
     images: opts.images ? opts.images.map(imageDto) : undefined,
     createdAt: r.created_at,
     updatedAt: r.updated_at,

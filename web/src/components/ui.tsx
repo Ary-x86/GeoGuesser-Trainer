@@ -7,7 +7,7 @@ import type { CategoryId } from "../lib/types";
 type Variant = "sun" | "ghost" | "outline" | "danger" | "tide";
 
 const variants: Record<Variant, string> = {
-  sun: "bg-gradient-to-b from-[#ff7ab3] to-sun text-night font-semibold shadow-[0_8px_30px_-10px_rgb(255_93_162/0.7)] hover:brightness-110",
+  sun: "bg-sun text-night-deep font-semibold shadow-[0_10px_28px_-12px_rgb(242_165_65/0.8)] hover:brightness-110",
   tide: "bg-tide text-night font-semibold hover:brightness-110",
   outline: "border border-ridge bg-dusk/60 text-paper hover:border-haze/60 hover:bg-dusk-2",
   ghost: "text-haze hover:text-paper hover:bg-dusk-2/70",
@@ -87,15 +87,15 @@ export function Empty({ title, children, action }: { title: string; children?: R
 }
 
 export const CATEGORY_COLORS: Record<CategoryId, string> = {
-  sun: "#ffb547",
+  sun: "#f2a541",
   driving: "#ff8a5e",
   script: "#c39bff",
-  signs: "#ff5da2",
+  signs: "#ee7a5b",
   road_lines: "#f7e36b",
   bollards: "#ff6b8a",
   plates: "#7ab8ff",
   poles: "#b9a37a",
-  car: "#4de1d2",
+  car: "#4cc9b8",
   vegetation: "#8ee07a",
   terrain: "#d9905b",
   architecture: "#e7c8a0",

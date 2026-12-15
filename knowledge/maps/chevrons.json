@@ -1,0 +1,206 @@
+{
+ "id": "chevrons",
+ "order": 11,
+ "slide": 11,
+ "title": "European curve chevrons",
+ "short": "Chevrons",
+ "kind": "world",
+ "category": "infrastructure",
+ "scope": "europe",
+ "logic": "multi",
+ "question": "What colour are the curve chevron signs?",
+ "summary": "Red-and-white chevrons are Central and Eastern Europe; blue means France, Spain or (with yellow) Sweden; yellow-on-black is the Atlantic edge: Iceland, Ireland, Portugal, Norway, plus Finland and Luxembourg; Italy, Albania and Greece use white on black.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 839,
+  "notes": [
+   "Chevrons are the arrows on posts around bends. Europe uses them more, and with more variety, than anywhere else.",
+   "Red and white (either way round) is all over Eastern Europe and almost never in Western Europe — Belgium is the westernmost.",
+   "Blue: Spain and France; Sweden has its flag colours.",
+   "Yellow on black is the western, Atlantic edge — Iceland, Ireland, Portugal, Norway — plus Finland and Luxembourg.",
+   "Italy, Albania and Greece all use the same scheme."
+  ]
+ },
+ "credit": "Map from zi8gzag’s collection (original author unknown)",
+ "groups": [
+  {
+   "id": "red-on-white",
+   "label": "Red chevrons on white",
+   "color": "#ff3030",
+   "look": "White sign with red chevrons.",
+   "countries": [
+    "BA",
+    "BE",
+    "BG",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "HR",
+    "LT",
+    "LV",
+    "MK",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK",
+    "TR"
+   ]
+  },
+  {
+   "id": "white-on-red",
+   "label": "White chevrons on red",
+   "color": "#c40000",
+   "look": "Red sign with white chevrons.",
+   "countries": [
+    "BY",
+    "HU",
+    "RU",
+    "UA"
+   ]
+  },
+  {
+   "id": "white-on-black",
+   "label": "White chevrons on black",
+   "color": "#222222",
+   "look": "Black sign with white chevrons.",
+   "countries": [
+    "AL",
+    "CH",
+    "ES",
+    "GB",
+    "GR",
+    "IT",
+    "ME",
+    "SI"
+   ]
+  },
+  {
+   "id": "black-on-white",
+   "label": "Black chevrons on white",
+   "color": "#9b9b9b",
+   "look": "White sign with black chevrons.",
+   "countries": [
+    "RS"
+   ]
+  },
+  {
+   "id": "yellow-on-black",
+   "label": "Yellow chevrons on black",
+   "color": "#ffd500",
+   "look": "Black sign with yellow chevrons (Atlantic fringe).",
+   "countries": [
+    "FI",
+    "IE",
+    "IS",
+    "LU",
+    "NO",
+    "PT"
+   ]
+  },
+  {
+   "id": "yellow-on-blue",
+   "label": "Yellow chevrons on blue",
+   "color": "#1f5bff",
+   "look": "Blue sign with yellow chevrons (Sweden).",
+   "countries": [
+    "SE"
+   ]
+  },
+  {
+   "id": "white-on-blue",
+   "label": "White chevrons on blue",
+   "color": "#2f6bff",
+   "look": "Blue sign with white chevrons (France, Spain).",
+   "countries": [
+    "ES",
+    "FR"
+   ]
+  },
+  {
+   "id": "red-yellow",
+   "label": "Red and yellow",
+   "color": "#ff9900",
+   "look": "Red and yellow chevrons (Austria, Montenegro).",
+   "countries": [
+    "AT",
+    "ME"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "red-on-white",
+   "label": "Red chevrons on white",
+   "look": "White sign with red chevrons.",
+   "factors": {
+    "red-on-white": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "white-on-red",
+   "label": "White chevrons on red",
+   "look": "Red sign with white chevrons.",
+   "factors": {
+    "white-on-red": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "white-on-black",
+   "label": "White chevrons on black",
+   "look": "Black sign with white chevrons.",
+   "factors": {
+    "white-on-black": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "black-on-white",
+   "label": "Black chevrons on white",
+   "look": "White sign with black chevrons.",
+   "factors": {
+    "black-on-white": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "yellow-on-black",
+   "label": "Yellow chevrons on black",
+   "look": "Black sign with yellow chevrons (Atlantic fringe).",
+   "factors": {
+    "yellow-on-black": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "yellow-on-blue",
+   "label": "Yellow chevrons on blue",
+   "look": "Blue sign with yellow chevrons (Sweden).",
+   "factors": {
+    "yellow-on-blue": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "white-on-blue",
+   "label": "White chevrons on blue",
+   "look": "Blue sign with white chevrons (France, Spain).",
+   "factors": {
+    "white-on-blue": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "red-yellow",
+   "label": "Red and yellow",
+   "look": "Red and yellow chevrons (Austria, Montenegro).",
+   "factors": {
+    "red-yellow": 1,
+    "*": 0
+   }
+  }
+ ]
+}

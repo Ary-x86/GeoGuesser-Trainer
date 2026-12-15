@@ -1,0 +1,197 @@
+{
+ "id": "warning-signs",
+ "order": 4,
+ "slide": 4,
+ "title": "Warning sign shapes",
+ "short": "Warning signs",
+ "kind": "world",
+ "category": "signs",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "What do the warning signs (bend, junction, animals) look like?",
+ "summary": "Yellow diamonds mean the Americas, Australia, New Zealand, Japan, Ireland and much of Southeast Asia; red-bordered triangles mean Europe, Africa and most of Asia. A yellow fill inside the triangle points to the Nordics, Poland, Greece, Korea or Vietnam.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 327,
+  "notes": [
+   "Super useful for telling Europe from the Americas: the Americas use the yellow diamond, Europe the red-bordered triangle.",
+   "The triangle is often filled yellow in Iceland, Sweden, Finland and Greece, and sometimes in Southeast Asia.",
+   "Sri Lanka uses yellow diamonds, unlike India — a rare infrastructure difference between them.",
+   "Taiwan and the Philippines use triangles.",
+   "Southern Africa used blue-filled triangles decades ago; ignore that part of the map."
+  ]
+ },
+ "credit": "Map: Wikimedia Commons (warning sign world map), via zi8gzag’s collection",
+ "groups": [
+  {
+   "id": "diamond",
+   "label": "Yellow diamond",
+   "color": "#f0b818",
+   "look": "Diamond-shaped (square rotated 45°) yellow warning sign with a black border and black symbol.",
+   "countries": [
+    "AR",
+    "AS",
+    "AU",
+    "BO",
+    "BR",
+    "CA",
+    "CL",
+    "CO",
+    "CR",
+    "DO",
+    "EC",
+    "GT",
+    "GU",
+    "ID",
+    "IE",
+    "JP",
+    "KH",
+    "LK",
+    "MP",
+    "MX",
+    "MY",
+    "NZ",
+    "PA",
+    "PE",
+    "PR",
+    "PY",
+    "TH",
+    "US",
+    "UY",
+    "VI"
+   ]
+  },
+  {
+   "id": "red-triangle",
+   "label": "Red-bordered triangle, white fill",
+   "color": "#ba121a",
+   "look": "Triangular warning sign with a red border and a white background.",
+   "countries": [
+    "AE",
+    "AT",
+    "BA",
+    "BD",
+    "BG",
+    "BT",
+    "BW",
+    "BY",
+    "CW",
+    "CZ",
+    "DE",
+    "EE",
+    "EG",
+    "ES",
+    "FR",
+    "GB",
+    "GH",
+    "GL",
+    "HK",
+    "HU",
+    "IN",
+    "IT",
+    "JO",
+    "KE",
+    "KG",
+    "KZ",
+    "LA",
+    "LB",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MG",
+    "MK",
+    "ML",
+    "MN",
+    "MO",
+    "NA",
+    "NG",
+    "NP",
+    "OM",
+    "PH",
+    "PK",
+    "PT",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SG",
+    "SI",
+    "SK",
+    "SN",
+    "ST",
+    "SZ",
+    "TN",
+    "TR",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "ZA"
+   ]
+  },
+  {
+   "id": "yellow-triangle-red",
+   "label": "Red-bordered triangle, yellow fill",
+   "color": "#3c1620",
+   "look": "Triangular warning sign with a red border and a yellow background (Nordics, Poland, Greece, Korea, Vietnam).",
+   "countries": [
+    "FI",
+    "GR",
+    "IS",
+    "KR",
+    "NO",
+    "PL",
+    "SE",
+    "VN"
+   ]
+  },
+  {
+   "id": "yellow-triangle-black",
+   "label": "Black-bordered triangle, yellow fill",
+   "color": "#006030",
+   "look": "Yellow triangular warning sign with a thick black border (China).",
+   "countries": [
+    "CN"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "diamond",
+   "label": "Yellow diamond",
+   "look": "Diamond-shaped (square rotated 45°) yellow warning sign with a black border and black symbol.",
+   "factors": {
+    "diamond": 1,
+    "*": 0.03
+   }
+  },
+  {
+   "id": "red-triangle",
+   "label": "Red-bordered triangle, white fill",
+   "look": "Triangular warning sign with a red border and a white background.",
+   "factors": {
+    "red-triangle": 1,
+    "*": 0.03
+   }
+  },
+  {
+   "id": "yellow-triangle-red",
+   "label": "Red-bordered triangle, yellow fill",
+   "look": "Triangular warning sign with a red border and a yellow background (Nordics, Poland, Greece, Korea, Vietnam).",
+   "factors": {
+    "yellow-triangle-red": 1,
+    "*": 0.03
+   }
+  },
+  {
+   "id": "yellow-triangle-black",
+   "label": "Black-bordered triangle, yellow fill",
+   "look": "Yellow triangular warning sign with a thick black border (China).",
+   "factors": {
+    "yellow-triangle-black": 1,
+    "*": 0.03
+   }
+  }
+ ]
+}

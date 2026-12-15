@@ -2,7 +2,7 @@ import { Router } from "express";
 import { z } from "zod";
 import { db, newId, now, type CaseRow } from "../db.js";
 import { countryAt, haversineKm, scoreFor } from "../geo/countries.js";
-import { getCountries, getCountry, flagOf } from "../knowledge/index.js";
+import { getCountries, getCountry, flagOf, kindFor } from "../knowledge/index.js";
 import { getSettings } from "../config.js";
 
 export const trainer = Router();
@@ -124,7 +124,9 @@ trainer.post("/trainer/sessions/:id/finish", (req, res) => {
 // ---- knowledge drills (work with zero API keys) ---------------------------------------------
 trainer.get("/drill/question", (req, res) => {
   const continent = req.query.continent as string | undefined;
-  const pool = getCountries().filter((c) => (!continent || c.continent === continent) && c.clues.length + c.signature.length > 0);
+  const hideMeta = getSettings().prefs.hideMeta;
+  const usable = (k: { kind?: string }) => !hideMeta || k.kind !== "meta";
+  const pool = getCountries().filter((c) => (!continent || c.continent === continent) && c.clues.filter(usable).length + c.signature.filter(usable).length > 0);
   if (pool.length < 4) return res.status(404).json({ error: "Not enough countries in the knowledge base for this filter." });
   const stats = countryStats();
   const drillStats = new Map(
@@ -141,7 +143,8 @@ trainer.get("/drill/question", (req, res) => {
   const total = weighted.reduce((s, x) => s + x.w, 0);
   let roll = Math.random() * total;
   const target = (weighted.find((x) => (roll -= x.w) <= 0) || weighted[0]).c;
-  const clues = [...target.signature.map((s) => ({ ...s, strength: "strong" as const })), ...target.clues.filter((c) => c.strength !== "weak")];
+  let clues = [...target.signature.map((s) => ({ ...s, strength: "strong" as const })), ...target.clues.filter((c) => c.strength !== "weak")].filter(usable);
+  if (!clues.length) clues = target.clues.filter(usable);
   const clue = clues[Math.floor(Math.random() * clues.length)];
   const distractorCodes = new Set<string>();
   for (const conf of target.confusions.sort(() => Math.random() - 0.5)) if (distractorCodes.size < 2 && getCountry(conf.code)) distractorCodes.add(conf.code);
@@ -156,6 +159,7 @@ trainer.get("/drill/question", (req, res) => {
     kind: "knowledge",
     id: `${target.code}:${clues.indexOf(clue)}`,
     category: clue.category,
+    clueKind: clue.kind,
     prompt,
     options,
     answer: target.code,
@@ -166,6 +170,7 @@ trainer.get("/drill/question", (req, res) => {
 
 /** Image drill: a labelled clue from an analysed case, the player names the country. */
 trainer.get("/drill/image", (_req, res) => {
+  const hideMeta = getSettings().prefs.hideMeta;
   const rows = db.prepare("SELECT * FROM cases WHERE analysis_status = 'done' AND country_code IS NOT NULL").all() as CaseRow[];
   const candidates: { c: CaseRow; clue: any; file: string }[] = [];
   for (const r of rows) {
@@ -174,7 +179,11 @@ trainer.get("/drill/image", (_req, res) => {
     for (const im of a?.images || []) {
       const img = imgs.find((x) => x.id === a.frameIds?.[im.index]) || imgs[im.index];
       if (!img) continue;
-      for (const clue of im.clues || []) if (clue.strength === "decisive" || clue.strength === "strong") candidates.push({ c: r, clue, file: img.file });
+      for (const clue of im.clues || []) {
+        const kind = clue.kind === "meta" || clue.kind === "world" ? clue.kind : kindFor(clue.category);
+        if (hideMeta && kind === "meta") continue;
+        if (clue.strength === "decisive" || clue.strength === "strong") candidates.push({ c: r, clue: { ...clue, kind }, file: img.file });
+      }
     }
   }
   if (!candidates.length) return res.status(404).json({ error: "No analysed cases yet. Analyse a few locations and image drills unlock." });

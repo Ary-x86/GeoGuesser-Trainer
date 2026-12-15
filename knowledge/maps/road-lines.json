@@ -1,0 +1,193 @@
+{
+ "id": "road-lines",
+ "order": 2,
+ "slide": 2,
+ "title": "Road line colours",
+ "short": "Road lines",
+ "kind": "world",
+ "category": "road_lines",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "What colour are the centre line and the edge lines?",
+ "summary": "Pros often look at road lines first. Yellow centre lines dominate the Americas; white centre lines dominate Europe; yellow edge lines with a white centre are typical of southern Africa and the Middle East.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 153,
+  "notes": [
+   "Western hemisphere: yellow centre, white edges, like the USA. Chile rarely has yellow; Argentina and Uruguay use yellow only for solid centre lines, dashed centre lines are white.",
+   "Europe: white centre lines, the big exception being Norway (yellow). Greece, Turkey and Finland can be odd.",
+   "Africa splits in three: North and West Africa follow Europe; southern Africa has yellow edge lines with a white centre; East Africa has US-style yellow centre lines.",
+   "Yellow edge lines also appear in Ireland, Nepal, Hong Kong and Macau.",
+   "Middle East mostly yellow edges; Qatar and the UAE do their own thing. India mostly white centre lines; Nepal has yellow edges.",
+   "Southeast Asia is mixed: Malaysia and Laos use white centre lines; Korea and Taiwan use yellow centre lines."
+  ]
+ },
+ "groups": [
+  {
+   "id": "white-centre",
+   "label": "White centre, white edges",
+   "color": "#d91e2b",
+   "look": "All markings white: white (often dashed) centre line and white edge lines.",
+   "countries": [
+    "AD",
+    "AL",
+    "AT",
+    "AU",
+    "BA",
+    "BD",
+    "BE",
+    "BG",
+    "BT",
+    "BY",
+    "CH",
+    "CL",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GH",
+    "GL",
+    "GR",
+    "HR",
+    "HU",
+    "IN",
+    "IS",
+    "IT",
+    "KG",
+    "KZ",
+    "LA",
+    "LI",
+    "LK",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MG",
+    "MK",
+    "MN",
+    "MY",
+    "NG",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "RU",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "SN",
+    "TN",
+    "UA"
+   ]
+  },
+  {
+   "id": "yellow-centre",
+   "label": "Yellow centre, white edges",
+   "color": "#fcfe38",
+   "look": "Yellow centre line (single, double or dashed) with white edge lines, as in the USA.",
+   "countries": [
+    "BO",
+    "BR",
+    "CA",
+    "CO",
+    "CR",
+    "DO",
+    "EC",
+    "GT",
+    "KE",
+    "KH",
+    "KR",
+    "MX",
+    "NO",
+    "PA",
+    "PE",
+    "PY",
+    "RW",
+    "TH",
+    "TW",
+    "UG",
+    "US",
+    "VN"
+   ]
+  },
+  {
+   "id": "yellow-outer",
+   "label": "White centre, yellow edges",
+   "color": "#288552",
+   "look": "White centre line with yellow edge (shoulder) lines.",
+   "countries": [
+    "BW",
+    "HK",
+    "IE",
+    "IL",
+    "JO",
+    "LS",
+    "MO",
+    "NA",
+    "NP",
+    "OM",
+    "PS",
+    "SZ",
+    "ZA"
+   ]
+  },
+  {
+   "id": "mixed",
+   "label": "Mixed or unreliable",
+   "color": "#84419d",
+   "wild": true,
+   "look": "Several systems in use.",
+   "countries": [
+    "AE",
+    "AR",
+    "ID",
+    "JP",
+    "NZ",
+    "PH",
+    "QA",
+    "TR",
+    "UY"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "white-centre",
+   "label": "White centre, white edges",
+   "look": "All markings white: white (often dashed) centre line and white edge lines.",
+   "factors": {
+    "white-centre": 1,
+    "*": 0.05,
+    "mixed": 1
+   }
+  },
+  {
+   "id": "yellow-centre",
+   "label": "Yellow centre, white edges",
+   "look": "Yellow centre line (single, double or dashed) with white edge lines, as in the USA.",
+   "factors": {
+    "yellow-centre": 1,
+    "*": 0.05,
+    "mixed": 1
+   }
+  },
+  {
+   "id": "yellow-outer",
+   "label": "White centre, yellow edges",
+   "look": "White centre line with yellow edge (shoulder) lines.",
+   "factors": {
+    "yellow-outer": 1,
+    "*": 0.05,
+    "mixed": 1
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

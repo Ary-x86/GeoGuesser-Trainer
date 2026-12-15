@@ -255,7 +255,7 @@ function Game({ session, setup, onExit, onAgain }: { session: { id: string; mode
     <div className="fixed inset-0 z-[60] bg-night-deep">
       {/* View */}
       {session.mode === "streetview" && config?.googleMapsKey ? (
-        <StreetView ref={sv} key={round.caseId + idx} apiKey={config.googleMapsKey} lat={round.lat} lng={round.lng} panoId={round.panoId} mode={setup.move} className="absolute inset-0" />
+        <StreetView ref={sv} key={round.caseId + idx} apiKey={config.googleMapsKey} lat={round.lat} lng={round.lng} panoId={round.panoId} mode={setup.move} purpose="train" className="absolute inset-0" />
       ) : (
         <PhotoViewer images={round.images} className="absolute inset-0" />
       )}
@@ -468,8 +468,8 @@ function Summary({ session, results, onExit, onAgain }: { session: { rounds: Rou
   const markers = useMemo(
     () =>
       results.flatMap((r, i) => [
-        { pos: { lat: r.answer.lat, lng: r.answer.lng }, label: `Round ${i + 1}: ${r.answer.countryName}`, color: "#ff5da2" },
-        ...(r.guess ? [{ pos: r.guess, label: `Your guess, round ${i + 1}`, color: "#4de1d2" }] : []),
+        { pos: { lat: r.answer.lat, lng: r.answer.lng }, label: `Round ${i + 1}: ${r.answer.countryName}`, color: "#ee7a5b" },
+        ...(r.guess ? [{ pos: r.guess, label: `Your guess, round ${i + 1}`, color: "#4cc9b8" }] : []),
       ]),
     [results],
   );

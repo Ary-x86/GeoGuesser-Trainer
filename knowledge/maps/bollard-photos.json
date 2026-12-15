@@ -1,0 +1,17 @@
+{
+ "id": "bollard-photos",
+ "order": 18,
+ "slide": 18,
+ "title": "Bollards of the world",
+ "short": "Bollard photos",
+ "kind": "world",
+ "category": "bollards",
+ "scope": "world",
+ "logic": "reference",
+ "question": "What does this country’s bollard look like?",
+ "summary": "A photo of a typical bollard for each country. Use it alongside the bollard tips on each country page.",
+ "credit": "Map from zi8gzag’s collection (original author unknown)",
+ "groups": [],
+ "observations": [],
+ "video": null
+}

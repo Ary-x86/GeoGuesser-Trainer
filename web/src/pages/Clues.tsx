@@ -4,6 +4,7 @@ import clsx from "clsx";
 import { Search } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
+import { MetaBadge } from "../components/kind";
 import { CATEGORY_COLORS, CategoryChip, Empty, LinkButton, PageHeader, StrengthMeter, inputCls } from "../components/ui";
 
 /** Zooms the frame toward the clue's box so the card shows the evidence first. */
@@ -20,7 +21,7 @@ function ClueCrop({ src, box }: { src: string; box: { x: number; y: number; w: n
 }
 
 export default function Clues() {
-  const { config, category } = useConfig();
+  const { config, category, hideMeta } = useConfig();
   const [clues, setClues] = useState<any[] | null>(null);
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("all");
@@ -32,11 +33,12 @@ export default function Clues() {
     () =>
       (clues || []).filter(
         (c) =>
+          (!hideMeta || c.kind !== "meta") &&
           (cat === "all" || c.category === cat) &&
           (strength === "all" || c.strength === strength) &&
           (!q || `${c.label} ${c.observation} ${c.implication} ${c.countryName} ${c.region}`.toLowerCase().includes(q.toLowerCase())),
       ),
-    [clues, cat, strength, q],
+    [clues, cat, strength, q, hideMeta],
   );
   const counts = useMemo(() => (clues || []).reduce<Record<string, number>>((m, c) => ((m[c.category] = (m[c.category] || 0) + 1), m), {}), [clues]);
 
@@ -88,7 +90,10 @@ export default function Clues() {
                     <CategoryChip id={c.category} label={category(c.category)?.label} small />
                     <StrengthMeter strength={c.strength} />
                   </div>
-                  <p className="mt-2 font-semibold">{c.label}</p>
+                  <p className="mt-2 font-semibold">
+                    {c.label}
+                    {c.kind === "meta" && <MetaBadge className="ml-1.5" />}
+                  </p>
                   <p className="mt-1 text-sm text-haze">{c.implication || c.observation}</p>
                   <p className="mt-2 text-xs text-haze">
                     {c.flag} {c.countryName}

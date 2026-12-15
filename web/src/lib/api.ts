@@ -1,4 +1,4 @@
-import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult } from "./types";
+import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult, MapsDto, RefMapDto, UsageDto } from "./types";
 
 export class ApiError extends Error {
   status: number;
@@ -77,5 +77,12 @@ export const api = {
   saveSettings: (b: unknown) => req<SettingsDto>("/settings", { method: "PUT", body: json(b) }),
   testLlm: () => req<{ ok: boolean; model?: string; answer?: unknown; ms?: number; error?: string }>("/settings/test-llm", { method: "POST" }),
   testGoogle: () => req<{ ok: boolean; panoId?: string; date?: string; error?: string }>("/settings/test-google", { method: "POST" }),
-  music: () => req<{ tracks: { name: string; url: string }[] }>("/music"),
+  maps: () => req<MapsDto>("/maps"),
+  map: (id: string) => req<RefMapDto>(`/maps/${id}`),
+  usage: () => req<UsageDto>("/usage"),
+  /** Report a Street View panorama load (billed by Google as Dynamic Street View). Fire-and-forget. */
+  panoramaLoaded: (purpose: string) => {
+    void req("/usage/event", { method: "POST", body: json({ kind: "sv_dynamic", purpose }) }).catch(() => {});
+  },
+  music: () => req<{ credit: string | null; link: string | null; tracks: { name: string; url: string; artist: string | null; credit: string | null }[] }>("/music"),
 };

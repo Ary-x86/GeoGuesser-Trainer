@@ -1,8 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import clsx from "clsx";
-import { MapContainer, GeoJSON } from "react-leaflet";
-import type { Layer } from "leaflet";
+import { WorldMap } from "../components/WorldMap";
 import { Search } from "lucide-react";
 import { api } from "../lib/api";
 import type { CountrySummary } from "../lib/types";
@@ -13,13 +12,11 @@ const CONTINENTS = ["Europe", "Asia", "Africa", "North America", "South America"
 export default function Atlas() {
   const nav = useNavigate();
   const [countries, setCountries] = useState<CountrySummary[]>([]);
-  const [geo, setGeo] = useState<any>(null);
   const [q, setQ] = useState("");
   const [cont, setCont] = useState("all");
   const [hover, setHover] = useState<string | null>(null);
   useEffect(() => {
     api.countries().then((r) => setCountries(r.countries)).catch(() => {});
-    fetch("/geo/countries-110m.json").then((r) => r.json()).then(setGeo).catch(() => {});
   }, []);
   const known = useMemo(() => new Map(countries.map((c) => [c.code, c])), [countries]);
   const shown = countries.filter((c) => (cont === "all" || c.continent === cont) && (!q || `${c.name} ${c.code} ${c.scripts.join(" ")}`.toLowerCase().includes(q.toLowerCase())));
@@ -27,28 +24,22 @@ export default function Atlas() {
 
   return (
     <div>
-      <PageHeader title="Clue atlas" lede={`${countries.length} countries with Street View coverage, each with its signature clues, look-alikes and regional tells.`} />
-      <div className="relative mb-8 h-[380px] overflow-hidden rounded-[var(--radius-card)] border border-ridge/70">
-        <MapContainer center={[25, 10]} zoom={2} minZoom={1} className="size-full" zoomControl={false} worldCopyJump attributionControl>
-          {geo && countries.length > 0 && (
-            <GeoJSON
-              data={geo}
-              style={(f: any) => {
-                const k = known.get(f.properties.code);
-                return { color: k ? "#ff5da2" : "#3a3278", weight: k ? 1 : 0.5, fillColor: k ? (hover === f.properties.code ? "#ffb547" : "#ff5da2") : "#1f1a44", fillOpacity: k ? (hover === f.properties.code ? 0.55 : 0.22) : 0.3 };
-              }}
-              onEachFeature={(f: any, layer: Layer) => {
-                layer.on({
-                  mouseover: () => setHover(f.properties.code),
-                  mouseout: () => setHover(null),
-                  click: () => known.has(f.properties.code) && nav(`/atlas/${f.properties.code}`),
-                });
-              }}
-            />
-          )}
-        </MapContainer>
+      <PageHeader title="Country atlas" lede={`${countries.length} countries with Street View coverage, each with its signature clues, look-alikes and regional tells.`} />
+      <div className="relative mb-8">
+        <WorldMap
+          label="Countries in the atlas"
+          styleOf={(code) => {
+            const cc = code.slice(0, 2);
+            const k = known.get(cc);
+            if (!k) return { fill: "#111d30" };
+            const inFilter = cont === "all" || k.continent === cont;
+            return { fill: hover === cc ? "#ee7a5b" : "#f2a541", opacity: hover === cc ? 1 : inFilter ? 0.72 : 0.18, emphasize: true };
+          }}
+          onHover={(code) => setHover(code ? code.slice(0, 2) : null)}
+          onSelect={(code) => known.has(code.slice(0, 2)) && nav(`/atlas/${code.slice(0, 2)}`)}
+        />
         {hovered && (
-          <div className="pointer-events-none absolute top-3 left-3 z-[500] max-w-xs rounded-xl border border-ridge bg-night/90 p-3 backdrop-blur">
+          <div className="pointer-events-none absolute top-3 left-3 z-10 max-w-xs rounded-xl border border-ridge bg-night/90 p-3 backdrop-blur">
             <div className="font-semibold">
               {hovered.flag} {hovered.name}
             </div>

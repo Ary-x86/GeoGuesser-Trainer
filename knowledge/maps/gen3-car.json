@@ -1,0 +1,328 @@
+{
+ "id": "gen3-car",
+ "order": 16,
+ "slide": 16,
+ "title": "Most likely Gen 3 car",
+ "short": "Gen 3 car",
+ "kind": "coverage",
+ "category": "car",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "In Gen 3 coverage, what does the car look like?",
+ "summary": "Gen 3 car looks are very consistent across Latin America (stubby antenna in Mexico, Brazil, Colombia, Ecuador; black car back in Argentina and Uruguay). Roof racks are typical of West and East Africa, Kyrgyzstan, Mongolia, Laos and Bangladesh.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 1037,
+  "notes": [
+   "Pause and study it; the most useful zone is Latin America because it is so consistent.",
+   "Blue countries had the roof rack — that’s where you look down and see e.g. Ghana’s black tape or Kenya’s snorkel."
+  ]
+ },
+ "groups": [
+  {
+   "id": "black-carback",
+   "label": "Black car back",
+   "color": "#000000",
+   "look": "Gen 3 car: black car back.",
+   "countries": [
+    "AR",
+    "JO",
+    "KR",
+    "UY"
+   ]
+  },
+  {
+   "id": "white-carback",
+   "label": "White car back",
+   "color": "#ffffff",
+   "look": "Gen 3 car: white car back.",
+   "countries": [
+    "AE",
+    "BO",
+    "BW",
+    "CL",
+    "ID",
+    "LS",
+    "MY",
+    "PE",
+    "SZ",
+    "ZA"
+   ]
+  },
+  {
+   "id": "silver-carback",
+   "label": "Silver car back",
+   "color": "#969696",
+   "look": "Gen 3 car: silver car back.",
+   "countries": [
+    "BT",
+    "PH"
+   ]
+  },
+  {
+   "id": "stubby-antenna",
+   "label": "Stubby antenna",
+   "color": "#7a1179",
+   "look": "Gen 3 car: stubby antenna.",
+   "countries": [
+    "BR",
+    "CO",
+    "EC",
+    "MX"
+   ]
+  },
+  {
+   "id": "roof-rack",
+   "label": "Truck / roof rack",
+   "color": "#4263c6",
+   "look": "Gen 3 car: truck / roof rack.",
+   "countries": [
+    "BD",
+    "DO",
+    "GH",
+    "GT",
+    "KE",
+    "KG",
+    "LA",
+    "MN",
+    "NG",
+    "SN",
+    "UG"
+   ]
+  },
+  {
+   "id": "no-car",
+   "label": "No car",
+   "color": "#7aad48",
+   "look": "Gen 3 car: no car.",
+   "countries": [
+    "CA",
+    "MK",
+    "NO",
+    "RS",
+    "TH",
+    "TR",
+    "US"
+   ]
+  },
+  {
+   "id": "white-carfront",
+   "label": "White car front",
+   "color": "#dba7a5",
+   "look": "Gen 3 car: white car front.",
+   "countries": [
+    "KH",
+    "LK",
+    "VN"
+   ]
+  },
+  {
+   "id": "red-long-antenna",
+   "label": "Red car, long antenna",
+   "color": "#d62028",
+   "look": "Gen 3 car: red car, long antenna.",
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "white-long-antenna",
+   "label": "White car, long antenna",
+   "color": "#fefddb",
+   "look": "Gen 3 car: white car, long antenna.",
+   "countries": [
+    "AU",
+    "IS",
+    "SE"
+   ]
+  },
+  {
+   "id": "black-long-antenna",
+   "label": "Black car, long antenna",
+   "color": "#875010",
+   "look": "Gen 3 car: black car, long antenna.",
+   "countries": [
+    "ES",
+    "IL",
+    "RU",
+    "TW"
+   ]
+  },
+  {
+   "id": "short-antenna",
+   "label": "Short antenna",
+   "color": "#0e4318",
+   "look": "Gen 3 car: short antenna.",
+   "countries": [
+    "AD",
+    "AL",
+    "AT",
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "ME",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "SM",
+    "TN"
+   ]
+  },
+  {
+   "id": "lowcam",
+   "label": "Low cam",
+   "color": "#f9fe37",
+   "look": "Gen 3 car: low cam.",
+   "countries": [
+    "CH",
+    "JP",
+    "LI"
+   ]
+  },
+  {
+   "id": "ribbed-antenna",
+   "label": "Ribbed antenna",
+   "color": "#9dd9c7",
+   "look": "Gen 3 car: ribbed antenna.",
+   "countries": [
+    "NZ"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "black-carback",
+   "label": "Black car back",
+   "look": "Gen 3 car: black car back.",
+   "factors": {
+    "black-carback": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "white-carback",
+   "label": "White car back",
+   "look": "Gen 3 car: white car back.",
+   "factors": {
+    "white-carback": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "silver-carback",
+   "label": "Silver car back",
+   "look": "Gen 3 car: silver car back.",
+   "factors": {
+    "silver-carback": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "stubby-antenna",
+   "label": "Stubby antenna",
+   "look": "Gen 3 car: stubby antenna.",
+   "factors": {
+    "stubby-antenna": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "roof-rack",
+   "label": "Truck / roof rack",
+   "look": "Gen 3 car: truck / roof rack.",
+   "factors": {
+    "roof-rack": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "no-car",
+   "label": "No car",
+   "look": "Gen 3 car: no car.",
+   "factors": {
+    "no-car": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "white-carfront",
+   "label": "White car front",
+   "look": "Gen 3 car: white car front.",
+   "factors": {
+    "white-carfront": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "red-long-antenna",
+   "label": "Red car, long antenna",
+   "look": "Gen 3 car: red car, long antenna.",
+   "factors": {
+    "red-long-antenna": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "white-long-antenna",
+   "label": "White car, long antenna",
+   "look": "Gen 3 car: white car, long antenna.",
+   "factors": {
+    "white-long-antenna": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "black-long-antenna",
+   "label": "Black car, long antenna",
+   "look": "Gen 3 car: black car, long antenna.",
+   "factors": {
+    "black-long-antenna": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "short-antenna",
+   "label": "Short antenna",
+   "look": "Gen 3 car: short antenna.",
+   "factors": {
+    "short-antenna": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "lowcam",
+   "label": "Low cam",
+   "look": "Gen 3 car: low cam.",
+   "factors": {
+    "lowcam": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "ribbed-antenna",
+   "label": "Ribbed antenna",
+   "look": "Gen 3 car: ribbed antenna.",
+   "factors": {
+    "ribbed-antenna": 1,
+    "*": 0.05
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

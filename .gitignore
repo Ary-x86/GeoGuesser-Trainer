@@ -10,3 +10,8 @@ research/raw/
 *.log
 .DS_Store
 .vite/
+__pycache__/
+*.pyc
+# personal notes and exported chat logs kept next to the code
+/initial_prompt.txt
+/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*.txt

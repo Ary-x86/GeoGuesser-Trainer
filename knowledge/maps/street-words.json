@@ -1,0 +1,546 @@
+{
+ "id": "street-words",
+ "order": 9,
+ "slide": 9,
+ "title": "“Street” across Europe",
+ "short": "Street words",
+ "kind": "world",
+ "category": "script",
+ "scope": "europe",
+ "logic": "multi",
+ "question": "Which word for “street” appears on the street-name signs?",
+ "summary": "Street-name signs carry the local word for street: gata, gate, katu, iela, gatvė, ulica, utca, straße, straat, rue, calle, rua, strada, οδός, rrugë, triq…",
+ "credit": "Map from zi8gzag’s collection (original author unknown)",
+ "groups": [
+  {
+   "id": "gata",
+   "label": "Gata",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Gata”.",
+   "countries": [
+    "IS",
+    "SE"
+   ]
+  },
+  {
+   "id": "gate",
+   "label": "Gate",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Gate”.",
+   "countries": [
+    "NO"
+   ]
+  },
+  {
+   "id": "gade",
+   "label": "Gade",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Gade”.",
+   "countries": [
+    "DK"
+   ]
+  },
+  {
+   "id": "gota",
+   "label": "Gøta",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Gøta”.",
+   "countries": [
+    "FO"
+   ]
+  },
+  {
+   "id": "katu",
+   "label": "Katu",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Katu”.",
+   "countries": [
+    "FI"
+   ]
+  },
+  {
+   "id": "tanav",
+   "label": "Tänav",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Tänav”.",
+   "countries": [
+    "EE"
+   ]
+  },
+  {
+   "id": "iela",
+   "label": "Iela",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Iela”.",
+   "countries": [
+    "LV"
+   ]
+  },
+  {
+   "id": "gatve",
+   "label": "Gatvė",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Gatvė”.",
+   "countries": [
+    "LT"
+   ]
+  },
+  {
+   "id": "ulica",
+   "label": "Ulica",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Ulica”.",
+   "countries": [
+    "BA",
+    "HR",
+    "ME",
+    "PL",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "id": "ulice",
+   "label": "Ulice",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Ulice”.",
+   "countries": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "utca",
+   "label": "Utca",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Utca”.",
+   "countries": [
+    "HU"
+   ]
+  },
+  {
+   "id": "ulitsa",
+   "label": "Улица",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Улица”.",
+   "countries": [
+    "BG",
+    "MK",
+    "RS",
+    "RU"
+   ]
+  },
+  {
+   "id": "vulytsia",
+   "label": "Вулиця",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Вулиця”.",
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "vulitsa",
+   "label": "Вуліца",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Вуліца”.",
+   "countries": [
+    "BY"
+   ]
+  },
+  {
+   "id": "strada",
+   "label": "Strada / Stradă",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Strada / Stradă”.",
+   "countries": [
+    "IT",
+    "RO",
+    "SM"
+   ]
+  },
+  {
+   "id": "strasse",
+   "label": "Straße / Strasse",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Straße / Strasse”.",
+   "countries": [
+    "AT",
+    "CH",
+    "DE",
+    "LI"
+   ]
+  },
+  {
+   "id": "straat",
+   "label": "Straat",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Straat”.",
+   "countries": [
+    "BE",
+    "NL"
+   ]
+  },
+  {
+   "id": "strooss",
+   "label": "Strooss",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Strooss”.",
+   "countries": [
+    "LU"
+   ]
+  },
+  {
+   "id": "rue",
+   "label": "Rue",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Rue”.",
+   "countries": [
+    "BE",
+    "CH",
+    "FR",
+    "LU",
+    "MC"
+   ]
+  },
+  {
+   "id": "calle",
+   "label": "Calle",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Calle”.",
+   "countries": [
+    "ES"
+   ]
+  },
+  {
+   "id": "carrer",
+   "label": "Carrer",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Carrer”.",
+   "countries": [
+    "AD",
+    "ES"
+   ]
+  },
+  {
+   "id": "rua",
+   "label": "Rua",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Rua”.",
+   "countries": [
+    "PT"
+   ]
+  },
+  {
+   "id": "street",
+   "label": "Street",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Street”.",
+   "countries": [
+    "GB",
+    "IE",
+    "MT"
+   ]
+  },
+  {
+   "id": "sraid",
+   "label": "Sráid",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Sráid”.",
+   "countries": [
+    "IE"
+   ]
+  },
+  {
+   "id": "cadde",
+   "label": "Cadde / Sokak",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Cadde / Sokak”.",
+   "countries": [
+    "TR"
+   ]
+  },
+  {
+   "id": "odos",
+   "label": "Οδός",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Οδός”.",
+   "countries": [
+    "CY",
+    "GR"
+   ]
+  },
+  {
+   "id": "rruge",
+   "label": "Rrugë",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Rrugë”.",
+   "countries": [
+    "AL"
+   ]
+  },
+  {
+   "id": "triq",
+   "label": "Triq",
+   "color": "#5b8def",
+   "look": "Street-name sign containing “Triq”.",
+   "countries": [
+    "MT"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "gata",
+   "label": "Gata",
+   "look": "Street-name sign containing “Gata”.",
+   "factors": {
+    "gata": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "gate",
+   "label": "Gate",
+   "look": "Street-name sign containing “Gate”.",
+   "factors": {
+    "gate": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "gade",
+   "label": "Gade",
+   "look": "Street-name sign containing “Gade”.",
+   "factors": {
+    "gade": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "gota",
+   "label": "Gøta",
+   "look": "Street-name sign containing “Gøta”.",
+   "factors": {
+    "gota": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "katu",
+   "label": "Katu",
+   "look": "Street-name sign containing “Katu”.",
+   "factors": {
+    "katu": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "tanav",
+   "label": "Tänav",
+   "look": "Street-name sign containing “Tänav”.",
+   "factors": {
+    "tanav": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "iela",
+   "label": "Iela",
+   "look": "Street-name sign containing “Iela”.",
+   "factors": {
+    "iela": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "gatve",
+   "label": "Gatvė",
+   "look": "Street-name sign containing “Gatvė”.",
+   "factors": {
+    "gatve": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "ulica",
+   "label": "Ulica",
+   "look": "Street-name sign containing “Ulica”.",
+   "factors": {
+    "ulica": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "ulice",
+   "label": "Ulice",
+   "look": "Street-name sign containing “Ulice”.",
+   "factors": {
+    "ulice": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "utca",
+   "label": "Utca",
+   "look": "Street-name sign containing “Utca”.",
+   "factors": {
+    "utca": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "ulitsa",
+   "label": "Улица",
+   "look": "Street-name sign containing “Улица”.",
+   "factors": {
+    "ulitsa": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "vulytsia",
+   "label": "Вулиця",
+   "look": "Street-name sign containing “Вулиця”.",
+   "factors": {
+    "vulytsia": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "vulitsa",
+   "label": "Вуліца",
+   "look": "Street-name sign containing “Вуліца”.",
+   "factors": {
+    "vulitsa": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "strada",
+   "label": "Strada / Stradă",
+   "look": "Street-name sign containing “Strada / Stradă”.",
+   "factors": {
+    "strada": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "strasse",
+   "label": "Straße / Strasse",
+   "look": "Street-name sign containing “Straße / Strasse”.",
+   "factors": {
+    "strasse": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "straat",
+   "label": "Straat",
+   "look": "Street-name sign containing “Straat”.",
+   "factors": {
+    "straat": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "strooss",
+   "label": "Strooss",
+   "look": "Street-name sign containing “Strooss”.",
+   "factors": {
+    "strooss": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "rue",
+   "label": "Rue",
+   "look": "Street-name sign containing “Rue”.",
+   "factors": {
+    "rue": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "calle",
+   "label": "Calle",
+   "look": "Street-name sign containing “Calle”.",
+   "factors": {
+    "calle": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "carrer",
+   "label": "Carrer",
+   "look": "Street-name sign containing “Carrer”.",
+   "factors": {
+    "carrer": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "rua",
+   "label": "Rua",
+   "look": "Street-name sign containing “Rua”.",
+   "factors": {
+    "rua": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "street",
+   "label": "Street",
+   "look": "Street-name sign containing “Street”.",
+   "factors": {
+    "street": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "sraid",
+   "label": "Sráid",
+   "look": "Street-name sign containing “Sráid”.",
+   "factors": {
+    "sraid": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "cadde",
+   "label": "Cadde / Sokak",
+   "look": "Street-name sign containing “Cadde / Sokak”.",
+   "factors": {
+    "cadde": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "odos",
+   "label": "Οδός",
+   "look": "Street-name sign containing “Οδός”.",
+   "factors": {
+    "odos": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "rruge",
+   "label": "Rrugë",
+   "look": "Street-name sign containing “Rrugë”.",
+   "factors": {
+    "rruge": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "triq",
+   "label": "Triq",
+   "look": "Street-name sign containing “Triq”.",
+   "factors": {
+    "triq": 1,
+    "*": 0
+   }
+  }
+ ],
+ "video": null
+}

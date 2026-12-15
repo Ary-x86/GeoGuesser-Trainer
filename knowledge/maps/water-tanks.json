@@ -1,0 +1,301 @@
+{
+ "id": "water-tanks",
+ "order": 17,
+ "slide": 17,
+ "title": "Rooftop water tank colours",
+ "short": "Water tanks",
+ "kind": "world",
+ "category": "architecture",
+ "scope": "world",
+ "logic": "multi",
+ "question": "Are there water tanks on the roofs, and what colour are they?",
+ "summary": "Black tanks in West and East Africa, green in southern Africa, wide blue tubs in Brazil, black or white in Mexico and Argentina, stainless steel in Vietnam and Taiwan, orange/red in Indonesia, solar heaters in southern Europe. Cold countries have none.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 1074,
+  "notes": [
+   "Water tanks sit on roofs mostly in warm climates; cold countries don’t use them.",
+   "West and East Africa: black tanks. Southern Africa: green.",
+   "Brazil: the wider blue tub. Argentina and Mexico: black or white.",
+   "Indonesia’s islands can be told apart by tank colour.",
+   "Focus on Latin America first, then Africa. In Europe you’ll only see them in the south."
+  ]
+ },
+ "credit": "Map from zi8gzag’s collection (original author unknown)",
+ "groups": [
+  {
+   "id": "black",
+   "label": "Black",
+   "color": "#111111",
+   "look": "Black plastic water tank.",
+   "countries": [
+    "AR",
+    "BO",
+    "BT",
+    "CL",
+    "CO",
+    "DO",
+    "EC",
+    "GH",
+    "GT",
+    "IL",
+    "IN",
+    "KE",
+    "LK",
+    "MX",
+    "MY",
+    "NG",
+    "NP",
+    "PE",
+    "RW",
+    "SN",
+    "UG",
+    "UY"
+   ]
+  },
+  {
+   "id": "white",
+   "label": "White",
+   "color": "#f4f4f4",
+   "look": "White plastic water tank.",
+   "countries": [
+    "AE",
+    "AR",
+    "CL",
+    "CR",
+    "GT",
+    "IL",
+    "IN",
+    "JO",
+    "LB",
+    "MX",
+    "OM",
+    "PE",
+    "PS",
+    "QA",
+    "TN"
+   ]
+  },
+  {
+   "id": "blue",
+   "label": "Blue",
+   "color": "#2d5be3",
+   "look": "Blue plastic water tank.",
+   "countries": [
+    "BD",
+    "CR",
+    "EC",
+    "ID",
+    "IN",
+    "KH",
+    "LK",
+    "MY",
+    "PA",
+    "PH",
+    "TH"
+   ]
+  },
+  {
+   "id": "blue-wide",
+   "label": "Wide blue tub",
+   "color": "#3e3bb0",
+   "look": "Wide, low blue fibreglass tank (caixa d’água).",
+   "countries": [
+    "BR",
+    "CO",
+    "EC"
+   ]
+  },
+  {
+   "id": "teal",
+   "label": "Light blue / teal",
+   "color": "#21a3c4",
+   "look": "Light-blue or teal tank.",
+   "countries": [
+    "PR",
+    "PY"
+   ]
+  },
+  {
+   "id": "green",
+   "label": "Green",
+   "color": "#2fa863",
+   "look": "Green plastic water tank (JoJo style).",
+   "countries": [
+    "BW",
+    "LS",
+    "NA",
+    "NP",
+    "SZ",
+    "ZA"
+   ]
+  },
+  {
+   "id": "banded",
+   "label": "Black with coloured bands",
+   "color": "#f2d21a",
+   "look": "Black tank with white, yellow or blue bands (Sintex style).",
+   "countries": [
+    "BD",
+    "IN",
+    "NP"
+   ]
+  },
+  {
+   "id": "stainless",
+   "label": "Stainless steel",
+   "color": "#b8bcc2",
+   "look": "Shiny stainless-steel tank, often on legs.",
+   "countries": [
+    "JP",
+    "PH",
+    "PR",
+    "TW",
+    "VN"
+   ]
+  },
+  {
+   "id": "clay-jar",
+   "label": "Brown clay jar",
+   "color": "#9b5a49",
+   "look": "Big brown glazed clay jar (Thai ‘ong’).",
+   "countries": [
+    "KH",
+    "LA",
+    "TH"
+   ]
+  },
+  {
+   "id": "orange-red",
+   "label": "Orange / red",
+   "color": "#ef5a2f",
+   "look": "Orange or red tank (Indonesia).",
+   "countries": [
+    "ID"
+   ]
+  },
+  {
+   "id": "solar-heater",
+   "label": "Solar heater frame",
+   "color": "#c9cbe6",
+   "look": "Rooftop solar water heater on a metal frame.",
+   "countries": [
+    "AR",
+    "AU",
+    "CL",
+    "CY",
+    "ES",
+    "GR",
+    "IL",
+    "IT",
+    "JP",
+    "MT",
+    "PT",
+    "TN",
+    "TR",
+    "ZA"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "black",
+   "label": "Black",
+   "look": "Black plastic water tank.",
+   "factors": {
+    "black": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "white",
+   "label": "White",
+   "look": "White plastic water tank.",
+   "factors": {
+    "white": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "blue",
+   "label": "Blue",
+   "look": "Blue plastic water tank.",
+   "factors": {
+    "blue": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "blue-wide",
+   "label": "Wide blue tub",
+   "look": "Wide, low blue fibreglass tank (caixa d’água).",
+   "factors": {
+    "blue-wide": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "teal",
+   "label": "Light blue / teal",
+   "look": "Light-blue or teal tank.",
+   "factors": {
+    "teal": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "green",
+   "label": "Green",
+   "look": "Green plastic water tank (JoJo style).",
+   "factors": {
+    "green": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "banded",
+   "label": "Black with coloured bands",
+   "look": "Black tank with white, yellow or blue bands (Sintex style).",
+   "factors": {
+    "banded": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "stainless",
+   "label": "Stainless steel",
+   "look": "Shiny stainless-steel tank, often on legs.",
+   "factors": {
+    "stainless": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "clay-jar",
+   "label": "Brown clay jar",
+   "look": "Big brown glazed clay jar (Thai ‘ong’).",
+   "factors": {
+    "clay-jar": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "orange-red",
+   "label": "Orange / red",
+   "look": "Orange or red tank (Indonesia).",
+   "factors": {
+    "orange-red": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "solar-heater",
+   "label": "Solar heater frame",
+   "look": "Rooftop solar water heater on a metal frame.",
+   "factors": {
+    "solar-heater": 1,
+    "*": 0.05
+   }
+  }
+ ]
+}

@@ -12,7 +12,7 @@ export function MusicDock({ compact }: { compact?: boolean }) {
           aria-label={a.musicOn ? "Pause music" : "Play music"}
           className={clsx(
             "grid size-9 shrink-0 cursor-pointer place-items-center rounded-full transition",
-            a.musicOn ? "bg-sun text-night shadow-[0_0_24px_-4px_rgb(255_93_162/0.8)]" : "bg-dusk-2 text-paper hover:bg-ridge",
+            a.musicOn ? "bg-sun text-night shadow-[0_0_24px_-6px_rgb(242_165_65/0.8)]" : "bg-dusk-2 text-paper hover:bg-ridge",
           )}
         >
           {a.musicOn ? <Pause size={16} /> : <Play size={16} className="translate-x-px" />}
@@ -22,9 +22,9 @@ export function MusicDock({ compact }: { compact?: boolean }) {
             <Music2 size={13} className="shrink-0 text-ember" />
             <span className="truncate">{a.station.name}</span>
           </div>
-          <div className="truncate text-[11px] text-haze">{a.musicOn ? a.station.mood : "Synthwave, generated live"}</div>
+          <div className="truncate text-[11px] text-haze">{a.usingFiles ? a.station.mood || "Karl Casey" : a.musicOn ? a.station.mood : "Synthwave, generated live"}</div>
         </div>
-        <button onClick={a.nextStation} aria-label="Next station" className="cursor-pointer rounded-lg p-1.5 text-haze hover:bg-dusk-2 hover:text-paper">
+        <button onClick={a.nextStation} aria-label={a.usingFiles ? "Next track" : "Next station"} className="cursor-pointer rounded-lg p-1.5 text-haze hover:bg-dusk-2 hover:text-paper">
           <SkipForward size={15} />
         </button>
       </div>
@@ -40,6 +40,17 @@ export function MusicDock({ compact }: { compact?: boolean }) {
             </button>
             <input type="range" min={0} max={1} step={0.01} value={a.sfxVolume} disabled={!a.sfxOn} onChange={(e) => a.setSfxVolume(+e.target.value)} className="h-1 flex-1 accent-tide" aria-label="Effects volume" />
           </label>
+          {a.credit && (
+            <p className="text-[10.5px] leading-snug text-haze/80">
+              {a.creditLink ? (
+                <a href={a.creditLink} target="_blank" rel="noreferrer" className="hover:text-paper hover:underline">
+                  {a.credit}
+                </a>
+              ) : (
+                a.credit
+              )}
+            </p>
+          )}
         </div>
       )}
     </div>

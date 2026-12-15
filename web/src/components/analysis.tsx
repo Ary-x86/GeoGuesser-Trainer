@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
-import { ChevronLeft, ChevronRight, Compass, Lightbulb, Shuffle, Target } from "lucide-react";
+import { Camera, ChevronLeft, ChevronRight, Compass, Lightbulb, Shuffle, Target, ZoomIn } from "lucide-react";
 import type { Analysis, Clue, ImageItem } from "../lib/types";
+import { MetaBadge, byKind, META_EXPLAINER } from "./kind";
 import { CATEGORY_COLORS, CategoryChip, StrengthMeter } from "./ui";
 import { useConfig } from "../lib/config";
 import { compassPoint, flagOf } from "../lib/geo";
@@ -39,7 +40,7 @@ export function FrameWithBoxes({ src, clues, active, onHover, className }: { src
                 width: `${c.box!.w * 100}%`,
                 height: `${c.box!.h * 100}%`,
                 border: `2px solid ${color}`,
-                boxShadow: on ? `0 0 0 9999px rgb(15 12 36 / 0.55), 0 0 18px ${color}` : "none",
+                boxShadow: on ? `0 0 0 9999px rgb(9 17 29 / 0.55), 0 0 18px ${color}` : "none",
                 opacity: active && !on ? 0.35 : 1,
                 zIndex: on ? 5 : 1,
               }}
@@ -66,6 +67,7 @@ export function ClueRow({ clue, active, onHover, flagCodes = true }: { clue: Clu
         <div className="flex flex-wrap items-center gap-2">
           <CategoryChip id={clue.category} label={category(clue.category)?.label} small />
           <span className="font-semibold">{clue.label}</span>
+          {clue.kind === "meta" && <MetaBadge />}
         </div>
         <StrengthMeter strength={clue.strength} />
       </div>
@@ -74,6 +76,12 @@ export function ClueRow({ clue, active, onHover, flagCodes = true }: { clue: Clu
         <p className="mt-1.5 flex gap-2 text-sm text-haze">
           <Lightbulb size={15} className="mt-0.5 shrink-0 text-ember" />
           <span>{clue.implication}</span>
+        </p>
+      )}
+      {clue.zoom?.detail && (
+        <p className="mt-1.5 flex gap-2 text-sm text-haze">
+          <ZoomIn size={15} className="mt-0.5 shrink-0 text-tide" />
+          <span>Close-up: {clue.zoom.detail}</span>
         </p>
       )}
       {flagCodes && (clue.pointsTo.length > 0 || clue.rulesOut.length > 0) && (
@@ -96,6 +104,7 @@ export function ClueRow({ clue, active, onHover, flagCodes = true }: { clue: Clu
 
 /** The deduction, told as a sequence of cards: each card is one step from "anywhere" towards the answer. */
 export function StoryCards({ analysis, images, compact }: { analysis: Analysis; images: ImageItem[]; compact?: boolean }) {
+  const { hideMeta } = useConfig();
   const steps = analysis.deduction;
   const [i, setI] = useState(0);
   const [dir, setDir] = useState(1);
@@ -105,7 +114,7 @@ export function StoryCards({ analysis, images, compact }: { analysis: Analysis; 
   const prevCands = i > 0 ? steps[i - 1].candidates : [];
   const frameIdx = step.images[0] ?? allClues.get(step.clues[0])?.frame ?? 0;
   const img = frameImage(analysis, images, frameIdx);
-  const stepClues = step.clues.map((id) => allClues.get(id)?.clue).filter(Boolean) as Clue[];
+  const stepClues = byKind(step.clues.map((id) => allClues.get(id)?.clue).filter(Boolean) as Clue[], hideMeta);
   const boxClues = stepClues.filter((c) => (allClues.get(c.id)?.frame ?? -1) === frameIdx);
   const go = (n: number) => {
     if (n < 0 || n >= steps.length) return;
@@ -230,9 +239,11 @@ function KeyNav({ onLeft, onRight }: { onLeft: () => void; onRight: () => void }
 /** Every frame with its labelled clues; hovering a clue highlights its box. */
 export function FrameBreakdown({ analysis, images }: { analysis: Analysis; images: ImageItem[] }) {
   const [active, setActive] = useState<string | null>(null);
+  const { hideMeta } = useConfig();
   return (
     <div className="space-y-10">
-      {analysis.images.map((f) => {
+      {analysis.images.map((frame) => {
+        const f = { ...frame, clues: byKind(frame.clues, hideMeta) };
         const img = frameImage(analysis, images, f.index);
         return (
           <section key={f.index} className="grid gap-5 lg:grid-cols-[1.2fr_1fr]">
@@ -264,8 +275,11 @@ export function FrameBreakdown({ analysis, images }: { analysis: Analysis; image
 
 export function AllCluesTable({ analysis }: { analysis: Analysis }) {
   const { category } = useConfig();
+  const { hideMeta } = useConfig();
   const [cat, setCat] = useState<string>("all");
-  const all = analysis.images.flatMap((f) => f.clues.map((c) => ({ ...c, frame: f.index })));
+  const every = analysis.images.flatMap((f) => f.clues.map((c) => ({ ...c, frame: f.index })));
+  const all = byKind(every, hideMeta);
+  const hidden = every.length - all.length;
   const cats = [...new Set(all.map((c) => c.category))];
   const shown = all.filter((c) => cat === "all" || c.category === cat).sort((a, b) => ["decisive", "strong", "medium", "weak"].indexOf(a.strength) - ["decisive", "strong", "medium", "weak"].indexOf(b.strength));
   return (
@@ -280,6 +294,7 @@ export function AllCluesTable({ analysis }: { analysis: Analysis }) {
           </button>
         ))}
       </div>
+      {hidden > 0 && <p className="-mt-1 mb-4 text-xs text-haze">{hidden} coverage-meta clue{hidden > 1 ? "s are" : " is"} hidden (Settings → Learning).</p>}
       <div className="grid gap-2.5 md:grid-cols-2">
         {shown.map((c) => (
           <div key={c.id} className="relative">
@@ -293,16 +308,18 @@ export function AllCluesTable({ analysis }: { analysis: Analysis }) {
 }
 
 export function LookForList({ analysis }: { analysis: Analysis }) {
-  const { category } = useConfig();
+  const { category, hideMeta } = useConfig();
+  const lookFor = byKind(analysis.lookFor, hideMeta);
   return (
     <div className="space-y-6">
-      {analysis.lookFor.length > 0 && (
+      {lookFor.length > 0 && (
         <div>
           <h3 className="mb-3 font-display text-lg font-semibold">Not visible here, but worth checking next time</h3>
           <ul className="grid gap-2 md:grid-cols-2">
-            {analysis.lookFor.map((l, i) => (
+            {lookFor.map((l, i) => (
               <li key={i} className="rounded-xl border border-ridge/60 bg-night-deep/40 p-3.5 text-sm">
                 <CategoryChip id={l.category} label={category(l.category)?.label} small />
+                {l.kind === "meta" && <MetaBadge className="ml-1.5" />}
                 <p className="mt-2 text-paper/90">{l.tip}</p>
               </li>
             ))}
@@ -327,5 +344,30 @@ export function LookForList({ analysis }: { analysis: Analysis }) {
         </div>
       )}
     </div>
+  );
+}
+
+/** Shortcuts that only work because of how Google filmed the place. Kept apart from the real-world story. */
+export function MetaShortcuts({ analysis, images }: { analysis: Analysis; images: ImageItem[] }) {
+  const { hideMeta } = useConfig();
+  const list = analysis.metaShortcuts || [];
+  if (hideMeta || !list.length) return null;
+  return (
+    <section className="mt-8 rounded-[var(--radius-card)] border border-twilight/40 bg-twilight/[0.07] p-5">
+      <h3 className="flex items-center gap-2 font-display text-lg">
+        <Camera size={18} className="text-[#b9b0f2]" /> Coverage-meta shortcuts
+      </h3>
+      <p className="mt-1 max-w-3xl text-sm text-haze">{META_EXPLAINER}</p>
+      <ul className="mt-4 space-y-3">
+        {list.map((m, i) => (
+          <li key={i} className="rounded-xl bg-night-deep/50 p-3.5">
+            <div className="font-medium">{m.title}</div>
+            <p className="mt-1 text-[15px] text-paper/90">{m.reasoning}</p>
+            {m.images.length > 0 && <p className="mt-1 text-xs text-haze">Frame {m.images.map((n) => n + 1).join(", ")}</p>}
+          </li>
+        ))}
+      </ul>
+      {images.length === 0 && null}
+    </section>
   );
 }

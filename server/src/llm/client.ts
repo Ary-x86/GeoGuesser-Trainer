@@ -1,4 +1,5 @@
 import { getSettings, type Settings } from "../config.js";
+import { recordLlm } from "../services/usage.js";
 
 export type ContentPart =
   | { type: "text"; text: string }
@@ -29,7 +30,7 @@ function endpoint(base: string) {
 
 export async function chat(
   messages: ChatMessage[],
-  opts: { json?: boolean; maxTokens?: number; timeoutMs?: number; settings?: Settings["llm"] } = {},
+  opts: { json?: boolean; maxTokens?: number; timeoutMs?: number; settings?: Settings["llm"]; purpose?: string; caseId?: string | null } = {},
 ): Promise<ChatResult> {
   const s = opts.settings || getSettings().llm;
   if (!s.apiKey && s.provider !== "custom") throw new LlmError("No API key set. Add one under Settings → AI model.");
@@ -92,6 +93,11 @@ export async function chat(
   }
   const choice = j?.choices?.[0];
   const content = choice?.message?.content;
+  try {
+    recordLlm({ provider: s.provider, model: j?.model || s.model, purpose: opts.purpose || "other", caseId: opts.caseId, usage: j?.usage });
+  } catch (e) {
+    console.warn("[usage] could not record LLM call:", (e as Error).message);
+  }
   return {
     content: typeof content === "string" ? content : Array.isArray(content) ? content.map((p: any) => p.text || "").join("") : "",
     reasoning: choice?.message?.reasoning_content || choice?.message?.reasoning || undefined,

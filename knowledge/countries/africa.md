@@ -74,7 +74,7 @@ summary: East Africa: left traffic, red dirt, the snorkel on the truck and yello
 ### Regions
 - **Mombasa coast**: Palms, thatch roofs, hot and humid.
 - **Rift Valley**: Dry escarpments and acacia.
-- **A3 road**: Three smudges on the camera lens.
+- **A3 road** [meta]: Three smudges on the camera lens.
 ### Confusions
 - UG: White truck without roof rack, very red unpaved roads.
 - TZ: Only Kilimanjaro and Gombe.

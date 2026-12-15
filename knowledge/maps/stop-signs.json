@@ -1,0 +1,424 @@
+{
+ "id": "stop-signs",
+ "order": 8,
+ "slide": 8,
+ "title": "Stop signs of the guessable world",
+ "short": "Stop signs",
+ "kind": "world",
+ "category": "signs",
+ "scope": "world",
+ "logic": "multi",
+ "question": "What is written on the stop sign?",
+ "summary": "Most of the world just writes STOP. ALTO means Mexico or Central America, PARE means South America, ARRÊT means Québec, DUR means Turkey, BERHENTI means Malaysia, and Japan uses a red triangle.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 622,
+  "notes": [
+   "Turkey: DUR. Europe: STOP everywhere. South America: PARE. North/Central America: ALTO (remember: an alto sings high, but not the highest).",
+   "Québec writes ARRÊT (France itself uses STOP); New Brunswick uses STOP or ARRÊT.",
+   "Malaysia says BERHENTI, Indonesia just says STOP.",
+   "Costa Rica and Panama were left open on the map."
+  ]
+ },
+ "credit": "Map: u/melongated (“Stop signs around the guessable world”), via zi8gzag’s collection",
+ "groups": [
+  {
+   "id": "stop-en",
+   "label": "STOP (English only)",
+   "color": "#ff3b3b",
+   "look": "Red octagon with the word STOP only.",
+   "countries": [
+    "AD",
+    "AL",
+    "AS",
+    "AT",
+    "AU",
+    "BA",
+    "BD",
+    "BE",
+    "BG",
+    "BM",
+    "BT",
+    "BW",
+    "CA",
+    "CA-NB",
+    "CH",
+    "CR",
+    "CW",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FO",
+    "FR",
+    "GB",
+    "GH",
+    "GL",
+    "GR",
+    "GU",
+    "HR",
+    "HU",
+    "ID",
+    "IE",
+    "IN",
+    "IS",
+    "IT",
+    "KE",
+    "KG",
+    "KZ",
+    "LI",
+    "LK",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MG",
+    "MK",
+    "ML",
+    "MP",
+    "MT",
+    "NA",
+    "NG",
+    "NL",
+    "NO",
+    "NP",
+    "NZ",
+    "OM",
+    "PA",
+    "PH",
+    "PK",
+    "PL",
+    "PM",
+    "PR",
+    "PT",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SN",
+    "ST",
+    "SZ",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "VI",
+    "VN",
+    "ZA"
+   ]
+  },
+  {
+   "id": "alto",
+   "label": "ALTO",
+   "color": "#ffe94d",
+   "look": "Red octagon with ALTO (Mexico and Central America).",
+   "countries": [
+    "GT",
+    "MX"
+   ]
+  },
+  {
+   "id": "pare",
+   "label": "PARE",
+   "color": "#56c35a",
+   "look": "Red octagon with PARE (South America, Dominican Republic).",
+   "countries": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "DO",
+    "EC",
+    "PE",
+    "PY",
+    "UY"
+   ]
+  },
+  {
+   "id": "arret",
+   "label": "ARRÊT",
+   "color": "#3d7bff",
+   "look": "Red octagon with ARRÊT (Québec).",
+   "countries": [
+    "CA-NB",
+    "CA-QC"
+   ]
+  },
+  {
+   "id": "dur",
+   "label": "DUR",
+   "color": "#ff9a1f",
+   "look": "Red octagon with DUR (Turkey).",
+   "countries": [
+    "TR"
+   ]
+  },
+  {
+   "id": "berhenti",
+   "label": "BERHENTI",
+   "color": "#b6ff3b",
+   "look": "Red octagon with BERHENTI (Malaysia). Indonesia uses STOP.",
+   "countries": [
+    "MY"
+   ]
+  },
+  {
+   "id": "arabic",
+   "label": "قف + STOP",
+   "color": "#58b6ff",
+   "look": "Red octagon with Arabic قف above STOP.",
+   "countries": [
+    "AE",
+    "JO",
+    "LB",
+    "OM",
+    "PS",
+    "QA",
+    "TN"
+   ]
+  },
+  {
+   "id": "hand",
+   "label": "Hand symbol",
+   "color": "#0a7a3a",
+   "look": "Red octagon with a white raised hand instead of text (Israel).",
+   "countries": [
+    "IL"
+   ]
+  },
+  {
+   "id": "thai",
+   "label": "หยุด (Thai)",
+   "color": "#c98bff",
+   "look": "Red octagon with Thai text หยุด.",
+   "countries": [
+    "TH"
+   ]
+  },
+  {
+   "id": "lao",
+   "label": "ຢຸດ (Lao)",
+   "color": "#ff9fb1",
+   "look": "Red octagon with Lao text ຢຸດ.",
+   "countries": [
+    "LA"
+   ]
+  },
+  {
+   "id": "khmer",
+   "label": "ឈប់ + STOP (Khmer)",
+   "color": "#6a5cff",
+   "look": "Red octagon with Khmer ឈប់ and a small STOP.",
+   "countries": [
+    "KH"
+   ]
+  },
+  {
+   "id": "korean",
+   "label": "정지 + STOP",
+   "color": "#8ef0c8",
+   "look": "Red octagon with Korean 정지 above STOP.",
+   "countries": [
+    "KR"
+   ]
+  },
+  {
+   "id": "japanese",
+   "label": "止まれ (triangle)",
+   "color": "#e03bd6",
+   "look": "Red downward-pointing TRIANGLE with 止まれ (and often STOP).",
+   "countries": [
+    "JP"
+   ]
+  },
+  {
+   "id": "chinese",
+   "label": "停 (Chinese)",
+   "color": "#3fd0c0",
+   "look": "Red octagon with a single Chinese character 停.",
+   "countries": [
+    "TW"
+   ]
+  },
+  {
+   "id": "chinese-en",
+   "label": "STOP + 停",
+   "color": "#ff6f6f",
+   "look": "Red octagon with STOP and 停.",
+   "countries": [
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "id": "mongolian",
+   "label": "ЗОГС (Cyrillic)",
+   "color": "#ffd9b8",
+   "look": "Red octagon with Cyrillic ЗОГС.",
+   "countries": [
+    "MN"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "stop-en",
+   "label": "STOP (English only)",
+   "look": "Red octagon with the word STOP only.",
+   "factors": {
+    "stop-en": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "alto",
+   "label": "ALTO",
+   "look": "Red octagon with ALTO (Mexico and Central America).",
+   "factors": {
+    "alto": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "pare",
+   "label": "PARE",
+   "look": "Red octagon with PARE (South America, Dominican Republic).",
+   "factors": {
+    "pare": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "arret",
+   "label": "ARRÊT",
+   "look": "Red octagon with ARRÊT (Québec).",
+   "factors": {
+    "arret": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "dur",
+   "label": "DUR",
+   "look": "Red octagon with DUR (Turkey).",
+   "factors": {
+    "dur": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "berhenti",
+   "label": "BERHENTI",
+   "look": "Red octagon with BERHENTI (Malaysia). Indonesia uses STOP.",
+   "factors": {
+    "berhenti": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "arabic",
+   "label": "قف + STOP",
+   "look": "Red octagon with Arabic قف above STOP.",
+   "factors": {
+    "arabic": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "hand",
+   "label": "Hand symbol",
+   "look": "Red octagon with a white raised hand instead of text (Israel).",
+   "factors": {
+    "hand": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "thai",
+   "label": "หยุด (Thai)",
+   "look": "Red octagon with Thai text หยุด.",
+   "factors": {
+    "thai": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "lao",
+   "label": "ຢຸດ (Lao)",
+   "look": "Red octagon with Lao text ຢຸດ.",
+   "factors": {
+    "lao": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "khmer",
+   "label": "ឈប់ + STOP (Khmer)",
+   "look": "Red octagon with Khmer ឈប់ and a small STOP.",
+   "factors": {
+    "khmer": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "korean",
+   "label": "정지 + STOP",
+   "look": "Red octagon with Korean 정지 above STOP.",
+   "factors": {
+    "korean": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "japanese",
+   "label": "止まれ (triangle)",
+   "look": "Red downward-pointing TRIANGLE with 止まれ (and often STOP).",
+   "factors": {
+    "japanese": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "chinese",
+   "label": "停 (Chinese)",
+   "look": "Red octagon with a single Chinese character 停.",
+   "factors": {
+    "chinese": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "chinese-en",
+   "label": "STOP + 停",
+   "look": "Red octagon with STOP and 停.",
+   "factors": {
+    "chinese-en": 1,
+    "*": 0
+   }
+  },
+  {
+   "id": "mongolian",
+   "label": "ЗОГС (Cyrillic)",
+   "look": "Red octagon with Cyrillic ЗОГС.",
+   "factors": {
+    "mongolian": 1,
+    "*": 0
+   }
+  }
+ ],
+ "exceptions": [
+  "Older or private signs may differ; a stop sign with only STOP is weak evidence on its own."
+ ]
+}

@@ -10,6 +10,10 @@ dotenv.config({ path: path.join(ROOT, ".env") });
 export const DATA_DIR = path.resolve(ROOT, process.env.DATA_DIR || "data");
 export const IMAGE_DIR = path.join(DATA_DIR, "images");
 export const MUSIC_DIR = path.join(DATA_DIR, "music");
+/** Slide images from zi8gzag's map deck (scripts/fetch_maps.py). */
+export const REFMAP_DIR = path.join(DATA_DIR, "maps");
+/** Reference sign pictures (scripts/fetch_signs.py, Wikimedia Commons). */
+export const SIGN_DIR = path.join(ROOT, "knowledge", "signs");
 export const KNOWLEDGE_DIR = path.join(ROOT, "knowledge");
 export const ASSET_DIR = path.join(ROOT, "server", "assets");
 export const WEB_DIST = path.join(ROOT, "web", "dist");
@@ -18,7 +22,7 @@ export const HOST = process.env.HOST || "127.0.0.1";
 /** Optional shared password for when the app is exposed beyond localhost. */
 export const APP_PASSWORD = process.env.APP_PASSWORD || "";
 
-for (const dir of [DATA_DIR, IMAGE_DIR, MUSIC_DIR]) fs.mkdirSync(dir, { recursive: true });
+for (const dir of [DATA_DIR, IMAGE_DIR, MUSIC_DIR, REFMAP_DIR]) fs.mkdirSync(dir, { recursive: true });
 
 export type ProviderId = "deepseek" | "openrouter" | "gemini" | "openai" | "custom";
 
@@ -94,6 +98,12 @@ export interface Settings {
   nominatim: {
     enabled: boolean;
   };
+  prefs: {
+    /** Hide coverage-dependent "meta" clues (Google car, camera, blur, capture date) everywhere. */
+    hideMeta: boolean;
+    /** Run the extra zoom pass on detected objects (slightly more cost, better detail). */
+    zoomPass: boolean;
+  };
 }
 
 const SETTINGS_FILE = path.join(DATA_DIR, "settings.json");
@@ -114,6 +124,7 @@ function defaults(): Settings {
     },
     google: { mapsApiKey: "" },
     nominatim: { enabled: true },
+    prefs: { hideMeta: false, zoomPass: true },
   };
 }
 
@@ -133,6 +144,7 @@ export function getSettings(): Settings {
     llm: { ...base.llm, ...(stored.llm || {}) },
     google: { ...base.google, ...(stored.google || {}) },
     nominatim: { ...base.nominatim, ...(stored.nominatim || {}) },
+    prefs: { ...base.prefs, ...(stored.prefs || {}) },
   };
   if (!stored.llm?.provider && process.env.LLM_PROVIDER) {
     const preset = PROVIDERS.find((p) => p.id === process.env.LLM_PROVIDER);

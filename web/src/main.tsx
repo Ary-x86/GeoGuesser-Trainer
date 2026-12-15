@@ -21,6 +21,10 @@ const CountryPage = lazy(() => import("./pages/CountryPage"));
 const Clues = lazy(() => import("./pages/Clues"));
 const Guides = lazy(() => import("./pages/Guides"));
 const Settings = lazy(() => import("./pages/Settings"));
+const Maps = lazy(() => import("./pages/Maps"));
+const MapDetail = lazy(() => import("./pages/MapDetail"));
+const Start = lazy(() => import("./pages/Start"));
+const Usage = lazy(() => import("./pages/Usage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 function Loading() {
@@ -62,7 +66,11 @@ function App() {
             <Route path="clues" element={<Clues />} />
             <Route path="guides" element={<Guides />} />
             <Route path="guides/:slug" element={<Guides />} />
+            <Route path="maps" element={<Maps />} />
+            <Route path="maps/:id" element={<MapDetail />} />
+            <Route path="start" element={<Start />} />
             <Route path="settings" element={<Settings />} />
+            <Route path="settings/usage" element={<Usage />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

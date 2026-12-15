@@ -1,8 +1,12 @@
 import { Router } from "express";
 import { db, type CaseRow } from "../db.js";
 import { CATEGORIES } from "../llm/categories.js";
-import { getCountries, getCountry, getGuides, getGuide, getSeeds, flagOf } from "../knowledge/index.js";
+import { getCountries, getCountry, getGuides, getGuide, getSeeds, flagOf, kindFor } from "../knowledge/index.js";
+import fs from "node:fs";
+import path from "node:path";
 import { allCountries } from "../geo/countries.js";
+import { getMaps, getMap, baseCountries } from "../knowledge/maps.js";
+import { REFMAP_DIR, SIGN_DIR } from "../config.js";
 
 export const knowledge = Router();
 
@@ -80,6 +84,8 @@ knowledge.get("/clues", (req, res) => {
         if (strength && c.strength !== strength) continue;
         out.push({
           ...c,
+          // analyses from before the world/meta split have no kind: infer it from the category
+          kind: c.kind === "meta" || c.kind === "world" ? c.kind : kindFor(c.category),
           caseId: r.id,
           caseTitle: r.title,
           countryCode: r.country_code,
@@ -93,4 +99,37 @@ knowledge.get("/clues", (req, res) => {
     }
   }
   res.json({ clues: out });
+});
+
+const slideUrl = (n?: number | null) =>
+  n && fs.existsSync(path.join(REFMAP_DIR, `slide-${String(n).padStart(2, "0")}.webp`))
+    ? { full: `/refmaps/slide-${String(n).padStart(2, "0")}.webp`, thumb: `/refmaps/slide-${String(n).padStart(2, "0")}.thumb.webp` }
+    : null;
+
+let signIndex: Record<string, any> | null = null;
+function signs() {
+  if (signIndex) return signIndex;
+  try {
+    signIndex = JSON.parse(fs.readFileSync(path.join(SIGN_DIR, "index.json"), "utf8"));
+  } catch {
+    signIndex = {};
+  }
+  return signIndex!;
+}
+
+/** Reference maps (zi8gzag's collection + generated script/hemisphere maps). */
+knowledge.get("/maps", (_req, res) => {
+  signIndex = null;
+  res.json({
+    base: baseCountries(),
+    maps: getMaps().map((m) => ({ ...m, image: slideUrl(m.slide) })),
+    slidesInstalled: !!slideUrl(1),
+    signs: signs(),
+  });
+});
+
+knowledge.get("/maps/:id", (req, res) => {
+  const m = getMap(req.params.id);
+  if (!m) return res.status(404).json({ error: "Map not found" });
+  res.json({ ...m, image: slideUrl(m.slide), signs: signs()[m.id] || null });
 });

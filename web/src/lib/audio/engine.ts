@@ -171,7 +171,7 @@ export class AudioEngine {
   }
 
   // ---------------------------------------------------------------- music
-  start(station: Station) {
+  start(station: Station, opts: { onEnded?: () => void; onError?: () => void } = {}) {
     const ctx = this.unlock();
     this.stop();
     this.station = station;
@@ -179,7 +179,12 @@ export class AudioEngine {
     if (station.url) {
       const el = new Audio(station.url);
       el.crossOrigin = "anonymous";
-      el.loop = true;
+      el.loop = !opts.onEnded;
+      if (opts.onEnded) el.onended = opts.onEnded;
+      if (opts.onError) el.onerror = opts.onError;
+      // The generator may have faded the shared bus down; bring it back for the file.
+      this.musicBus.gain.cancelScheduledValues(ctx.currentTime);
+      this.musicBus.gain.setTargetAtTime(Math.max(0.001, this.musicVolume * 0.9), ctx.currentTime, 0.2);
       this.fileEl = el;
       this.fileSrc = ctx.createMediaElementSource(el);
       this.fileSrc.connect(this.musicBus);
@@ -202,6 +207,8 @@ export class AudioEngine {
     if (this.timer != null) window.clearInterval(this.timer);
     this.timer = null;
     if (this.fileEl) {
+      this.fileEl.onended = null;
+      this.fileEl.onerror = null;
       this.fileEl.pause();
       this.fileSrc?.disconnect();
       this.fileEl = null;

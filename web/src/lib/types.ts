@@ -1,3 +1,6 @@
+import type { MapObservation, RefMap } from "../../../shared/reasoning";
+export type { MapObservation, RefMap, RefGroup, RefObservation, ReasonStep } from "../../../shared/reasoning";
+
 export type CategoryId =
   | "sun" | "driving" | "script" | "signs" | "road_lines" | "bollards" | "plates" | "poles" | "car"
   | "vegetation" | "terrain" | "architecture" | "infrastructure" | "vehicles" | "people" | "landmarks" | "climate" | "other";
@@ -5,6 +8,9 @@ export type CategoryId =
 export interface Category { id: CategoryId; label: string; hint: string }
 
 export interface Box { x: number; y: number; w: number; h: number }
+
+/** "world": physically there. "meta": depends on how Google captured it (car, camera, blur, date). */
+export type ClueKind = "world" | "meta";
 
 export interface Clue {
   id: string;
@@ -18,6 +24,8 @@ export interface Clue {
   rulesOut: string[];
   strength: "decisive" | "strong" | "medium" | "weak";
   confidence: number;
+  kind?: ClueKind;
+  zoom?: { map: string; value: string | null; detail: string };
 }
 
 export interface FrameAnalysis { index: number; title: string; description: string; clues: Clue[] }
@@ -27,10 +35,13 @@ export interface DeductionStep {
   title: string;
   images: number[];
   clues: string[];
+  maps?: string[];
   reasoning: string;
   candidates: string[];
   confidence: number;
 }
+
+export interface MetaShortcut { title: string; images: number[]; clues: string[]; reasoning: string }
 
 export interface Analysis {
   headline: string;
@@ -40,11 +51,17 @@ export interface Analysis {
   difficulty: number;
   images: FrameAnalysis[];
   deduction: DeductionStep[];
-  lookFor: { category: CategoryId; tip: string }[];
+  metaShortcuts?: MetaShortcut[];
+  lookFor: { category: CategoryId; tip: string; kind?: ClueKind }[];
   confusions: { country: string; code: string; howToTell: string }[];
   takeaways: string[];
   tags: string[];
   frameIds?: string[];
+  version?: number;
+  observations?: MapObservation[];
+  zooms?: { map: string; frame: number; box: Box; value: string | null; confidence: number; detail: string }[];
+  passes?: { name: string; model: string; ms: number; usage: any }[];
+  cost?: number;
 }
 
 export interface ImageItem {
@@ -82,6 +99,8 @@ export interface CaseItem {
   heading: number | null;
   analysisStatus: "none" | "queued" | "running" | "done" | "error";
   analysisError: string | null;
+  analysisStage?: string | null;
+  cost?: number | null;
   analysisModel: string | null;
   analyzedAt: string | null;
   analysis?: Analysis | null;
@@ -94,7 +113,7 @@ export interface CaseItem {
   updatedAt: string;
 }
 
-export interface KClue { category: CategoryId; text: string; strength: "strong" | "medium" | "weak" }
+export interface KClue { category: CategoryId; text: string; strength: "strong" | "medium" | "weak"; kind?: ClueKind }
 
 export interface CountrySummary {
   code: string;
@@ -122,7 +141,7 @@ export interface CountryDetail {
   summary: string;
   signature: KClue[];
   clues: KClue[];
-  regions: { name: string; text: string }[];
+  regions: { name: string; text: string; kind?: ClueKind }[];
   confusions: { code: string; text: string; name: string; flag: string }[];
   cases: { id: string; title: string; region: string | null; analysisStatus: string; thumb: string | null }[];
 }
@@ -147,12 +166,17 @@ export interface SettingsDto {
   };
   google: { mapsApiKey: string; hasKey: boolean };
   nominatim: { enabled: boolean };
+  prefs: Prefs;
   providers: ProviderPreset[];
+  pricing: string | null;
 }
+
+export interface Prefs { hideMeta: boolean; zoomPass: boolean }
 
 export interface AppConfig {
   googleMapsKey: string | null;
   llm: { ready: boolean; provider: string; model: string };
+  prefs: Prefs;
   categories: Category[];
 }
 
@@ -173,4 +197,33 @@ export interface GuessResult {
   guessCountryName: string | null;
   answer: { lat: number; lng: number; countryCode: string | null; countryName: string | null; region: string | null; flag: string };
   countryCorrect: boolean;
+}
+
+export interface RefMapDto extends RefMap {
+  image: { full: string; thumb: string } | null;
+}
+
+export interface SignRef { file: string; title: string; license: string; artist: string; source: string }
+
+export interface MapsDto {
+  base: string[];
+  maps: RefMapDto[];
+  slidesInstalled: boolean;
+  /** map id → country/subdivision code → reference sign pictures */
+  signs: Record<string, Record<string, SignRef[]>>;
+}
+
+export interface UsageDto {
+  since: string | null;
+  month: string;
+  llm: {
+    all: { cost: number; input: number; cached: number; output: number; calls: number };
+    month: { cost: number; input: number; cached: number; output: number; calls: number };
+    byModel: { model: string; calls: number; input: number; cached: number; output: number; cost: number }[];
+  };
+  google: { kind: string; label: string; per1000: number; freePerMonth: number | null; monthUnits: number; allUnits: number; monthListCost: number; monthBilledEstimate: number }[];
+  googleMonthBilledEstimate: number;
+  byPurpose: { kind: string; purpose: string; calls: number; cost: number; units: number }[];
+  days: { day: string; llm: number; google_list: number; static_images: number; panoramas: number }[];
+  notes: string[];
 }

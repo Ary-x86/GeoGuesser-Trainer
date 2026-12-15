@@ -18,11 +18,24 @@ summary: one or two sentences
 - [category] text
 ### Clues
 - [category|strong|medium|weak] text
+- [category|medium|meta] text   <- third tag marks a coverage-dependent ("meta") clue
 ### Regions
 - **Region name**: what gives it away
+- **Region name** [meta]: a coverage-dependent regional tip
 ### Confusions
 - YY: how to tell XX apart from YY
 ```
+
+### Real-world clues vs coverage meta
+
+Every clue is one of two kinds:
+
+- **world** (default): something physically there — signs, road lines, poles, plates, plants, soil.
+  It survives when Google re-drives the road.
+- **meta**: something about how Google captured the imagery — the car, roof rack, antenna, camera
+  generation, blur, smudges, capture season or date. Accurate today, gone after the next update.
+  Clues in the `car` category are meta automatically; tag anything else with `|meta` (or `[meta]` on
+  a region). Players can hide all meta clues in Settings.
 
 Categories: sun, driving, script, signs, road_lines, bollards, plates, poles, car, vegetation, terrain,
 architecture, infrastructure, vehicles, people, landmarks, climate, other.

@@ -1,3 +1,4 @@
+import { api } from "../lib/api";
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { loadGoogleMaps, nearestPano } from "../lib/google";
 import { compassPoint } from "../lib/geo";
@@ -35,12 +36,14 @@ interface Props {
   onChange?: (s: PanoState) => void;
   onMissing?: () => void;
   showCompass?: boolean;
+  /** what the panorama load is for, in the spending breakdown */
+  purpose?: string;
 }
 
 const fovFromZoom = (z: number) => Math.max(10, Math.min(120, 180 / Math.pow(2, z)));
 
 export const StreetView = forwardRef<StreetViewHandle, Props>(function StreetView(
-  { apiKey, lat, lng, panoId, heading, mode = "move", hideLabels = true, className, onReady, onChange, onMissing, showCompass = true },
+  { apiKey, lat, lng, panoId, heading, mode = "move", hideLabels = true, className, onReady, onChange, onMissing, showCompass = true, purpose = "capture" },
   ref,
 ) {
   const el = useRef<HTMLDivElement>(null);
@@ -127,6 +130,8 @@ export const StreetView = forwardRef<StreetViewHandle, Props>(function StreetVie
             setError("Street View could not load this panorama.");
             cbs.current.onMissing?.();
           } else {
+            // Each panorama the browser opens is one billable Dynamic Street View load.
+            api.panoramaLoaded(purpose);
             const s = read();
             if (s) cbs.current.onReady?.(s);
           }

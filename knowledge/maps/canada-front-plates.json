@@ -1,0 +1,74 @@
+{
+ "id": "canada-front-plates",
+ "order": 20,
+ "slide": 20,
+ "title": "Canadian front plates",
+ "short": "Canada front plates",
+ "kind": "world",
+ "category": "plates",
+ "scope": "ca",
+ "logic": "exclusive",
+ "question": "Do cars have a front license plate (Canada)?",
+ "summary": "Only four provinces use front plates — British Columbia, Manitoba, Ontario and New Brunswick — and all four border the USA.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 1181,
+  "notes": [
+   "Remember the four with front plates: British Columbia, Manitoba, Ontario and New Brunswick. All of them border the US."
+  ]
+ },
+ "credit": "Map from zi8gzag’s collection (original author unknown)",
+ "groups": [
+  {
+   "id": "front-rear",
+   "label": "Front and rear plates",
+   "color": "#2fad48",
+   "look": "Cars with a front plate.",
+   "countries": [
+    "CA-BC",
+    "CA-MB",
+    "CA-ON",
+    "CA-NB"
+   ]
+  },
+  {
+   "id": "rear-only",
+   "label": "Rear plate only",
+   "color": "#30b4e6",
+   "look": "Cars without a front plate.",
+   "countries": [
+    "CA-AB",
+    "CA-NL",
+    "CA-NS",
+    "CA-NT",
+    "CA-NU",
+    "CA-PE",
+    "CA-QC",
+    "CA-SK",
+    "CA-YT"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "no-front",
+   "label": "Cars have no front plate",
+   "look": "Cars seen from the front with no plate",
+   "factors": {
+    "rear-only": 1,
+    "front-rear": 0.1,
+    "*": 1
+   }
+  },
+  {
+   "id": "front",
+   "label": "Cars have a front plate",
+   "look": "Cars seen from the front carry a plate",
+   "factors": {
+    "rear-only": 0.1,
+    "front-rear": 1,
+    "*": 1
+   }
+  }
+ ]
+}

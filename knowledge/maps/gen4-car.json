@@ -1,0 +1,114 @@
+{
+ "id": "gen4-car",
+ "order": 6,
+ "slide": 6,
+ "title": "Gen 4 car: Opel or Honda",
+ "short": "Gen 4 car",
+ "duplicates": [
+  "gen4-forms"
+ ],
+ "kind": "coverage",
+ "category": "car",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "In Gen 4 coverage, is it the Opel (back tab) or the Honda (bonnet)?",
+ "summary": "Google uses two main Gen 4 cars. The Opel — where you can see the back tab — appears only in Europe, Turkey and South Africa. Everywhere else it is the Honda, where you see the bonnet at the front.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 453,
+  "notes": [
+   "The cars come in many colours, so ignore colour: look for the back tab (Opel) or the bonnet (Honda).",
+   "The Honda is less consistent, but the visible front also tells you the driving direction."
+  ]
+ },
+ "groups": [
+  {
+   "id": "opel",
+   "label": "Opel (back tab visible)",
+   "color": "#3b92bf",
+   "look": "Gen 4 car where the rear of the car shows: a small tab/rack at the back of the roof.",
+   "countries": [
+    "BA",
+    "BG",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "TR",
+    "ZA"
+   ]
+  },
+  {
+   "id": "honda",
+   "label": "Honda (car hood visible)",
+   "color": "#1e6e2b",
+   "look": "Gen 4 car where the front of the car (bonnet/hood) shows at the bottom of the view.",
+   "countries": [
+    "AE",
+    "AR",
+    "AU",
+    "BD",
+    "BR",
+    "CA",
+    "CL",
+    "CO",
+    "ID",
+    "IL",
+    "MX",
+    "MY",
+    "NZ",
+    "PE",
+    "PH",
+    "SG",
+    "TH",
+    "TW",
+    "US",
+    "VN"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "opel",
+   "label": "Opel (back tab visible)",
+   "look": "Gen 4 car where the rear of the car shows: a small tab/rack at the back of the roof.",
+   "factors": {
+    "opel": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "honda",
+   "label": "Honda (car hood visible)",
+   "look": "Gen 4 car where the front of the car (bonnet/hood) shows at the bottom of the view.",
+   "factors": {
+    "honda": 1,
+    "*": 0.05
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

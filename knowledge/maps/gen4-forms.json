@@ -1,0 +1,204 @@
+{
+ "id": "gen4-forms",
+ "order": 14,
+ "slide": 14,
+ "title": "Most common Gen 4 form",
+ "short": "Gen 4 forms",
+ "kind": "coverage",
+ "category": "car",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "In Gen 4 coverage, what does the car look like (excluding small cam)?",
+ "summary": "Opel in Europe, Turkey and South Africa; Honda in the Americas, Southeast Asia and Oceania; trucks in parts of Africa, Bolivia, Paraguay, Uruguay, Iceland and Serbia; no car in Russia, Austria, Belgium and Luxembourg; low cam in Japan, Sri Lanka and Switzerland.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 1037,
+  "notes": [
+   "Bolivia, Uruguay, the Dominican Republic, Ghana, Kosovo, Serbia, North Macedonia, Albania and Georgia had confirmed but unreleased Gen 4 when the map was made."
+  ]
+ },
+ "groups": [
+  {
+   "id": "opel",
+   "label": "Opel (back tab)",
+   "color": "#3e90bf",
+   "look": "Opel Gen 4 car: back tab visible.",
+   "countries": [
+    "BA",
+    "BG",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LV",
+    "MC",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "TR",
+    "ZA"
+   ]
+  },
+  {
+   "id": "honda",
+   "label": "Honda (car hood)",
+   "color": "#1e6c2b",
+   "look": "Honda Gen 4 car: bonnet visible.",
+   "countries": [
+    "AE",
+    "AR",
+    "AU",
+    "BD",
+    "BR",
+    "CA",
+    "CL",
+    "CO",
+    "ID",
+    "IL",
+    "MX",
+    "MY",
+    "NZ",
+    "PE",
+    "PH",
+    "SG",
+    "TH",
+    "TW",
+    "US",
+    "VN"
+   ]
+  },
+  {
+   "id": "truck",
+   "label": "Truck",
+   "color": "#fdfd35",
+   "look": "Gen 4 from a pickup truck (tailgate/truck bed visible).",
+   "countries": [
+    "BO",
+    "CR",
+    "EC",
+    "GH",
+    "IS",
+    "KE",
+    "NA",
+    "NG",
+    "OM",
+    "PA",
+    "PY",
+    "RS",
+    "RW",
+    "SN",
+    "UY"
+   ]
+  },
+  {
+   "id": "no-car",
+   "label": "No car visible",
+   "color": "#cd302d",
+   "look": "Gen 4 with no car visible when looking down.",
+   "countries": [
+    "AT",
+    "BE",
+    "LU",
+    "RU"
+   ]
+  },
+  {
+   "id": "lowcam",
+   "label": "Low cam",
+   "color": "#7b107b",
+   "look": "Camera mounted low; car body takes up much of the view.",
+   "countries": [
+    "CH",
+    "JP",
+    "LI",
+    "LK"
+   ]
+  },
+  {
+   "id": "smallcam",
+   "label": "Small cam only",
+   "color": "#f58c28",
+   "look": "Only small-camera (Gen 4 small cam) coverage.",
+   "countries": [
+    "AL",
+    "DO",
+    "IN",
+    "MK"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "opel",
+   "label": "Opel (back tab)",
+   "look": "Opel Gen 4 car: back tab visible.",
+   "factors": {
+    "opel": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "honda",
+   "label": "Honda (car hood)",
+   "look": "Honda Gen 4 car: bonnet visible.",
+   "factors": {
+    "honda": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "truck",
+   "label": "Truck",
+   "look": "Gen 4 from a pickup truck (tailgate/truck bed visible).",
+   "factors": {
+    "truck": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "no-car",
+   "label": "No car visible",
+   "look": "Gen 4 with no car visible when looking down.",
+   "factors": {
+    "no-car": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "lowcam",
+   "label": "Low cam",
+   "look": "Camera mounted low; car body takes up much of the view.",
+   "factors": {
+    "lowcam": 1,
+    "*": 0.05
+   }
+  },
+  {
+   "id": "smallcam",
+   "label": "Small cam only",
+   "look": "Only small-camera (Gen 4 small cam) coverage.",
+   "factors": {
+    "smallcam": 1,
+    "*": 0.05
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

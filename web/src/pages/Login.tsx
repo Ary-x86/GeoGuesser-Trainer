@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { api } from "../lib/api";
 import { Button, inputCls } from "../components/ui";
-import { SynthSun } from "../components/SynthSun";
+import { Wordmark } from "../components/Logo";
 
 export default function Login({ onDone }: { onDone: () => void }) {
   const [pw, setPw] = useState("");
@@ -20,14 +20,15 @@ export default function Login({ onDone }: { onDone: () => void }) {
           }
         }}
       >
-        <SynthSun className="relative h-36" />
         <div className="space-y-4 p-6">
-          <h1 className="font-display text-xl font-semibold">GeoTrainer is locked</h1>
+          <Wordmark />
+          <h1 className="pt-2 font-display text-xl">This GeoTrainer is password-protected</h1>
           <input type="password" autoFocus className={inputCls} placeholder="Password" value={pw} onChange={(e) => setPw(e.target.value)} />
           {err && <p className="text-sm text-alarm">{err}</p>}
           <Button variant="sun" className="w-full" type="submit">
             Unlock
           </Button>
+          <p className="text-xs text-haze">The password is the APP_PASSWORD set on the server.</p>
         </div>
       </form>
     </div>

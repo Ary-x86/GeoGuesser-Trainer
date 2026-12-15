@@ -9,12 +9,16 @@ import { audio } from "../lib/audio/engine";
 import type { CaseItem } from "../lib/types";
 import { flagOf, formatCoord } from "../lib/geo";
 import { Button, Empty, LinkButton, Panel, Spinner, inputCls } from "../components/ui";
-import { AllCluesTable, FrameBreakdown, LookForList, StoryCards } from "../components/analysis";
+import { AllCluesTable, FrameBreakdown, LookForList, MetaShortcuts, StoryCards } from "../components/analysis";
+import { ReasoningTrail } from "../components/reasoning";
+import { useMaps } from "./Maps";
+import { money } from "./Usage";
 import { Analyzing } from "../components/Analyzing";
 import { GuessMap } from "../components/maps";
 
 const TABS = [
   { id: "story", label: "Deduction story" },
+  { id: "maps", label: "Elimination map" },
   { id: "frames", label: "Frame by frame" },
   { id: "clues", label: "All clues" },
   { id: "next", label: "Look for next time" },
@@ -24,7 +28,8 @@ export default function CaseView() {
   const { id } = useParams();
   const nav = useNavigate();
   const toast = useToast();
-  const { config } = useConfig();
+  const { config, hideMeta } = useConfig();
+  const { data: maps } = useMaps();
   const [c, setC] = useState<CaseItem | null>(null);
   const [tab, setTab] = useState<(typeof TABS)[number]["id"]>("story");
   const [editing, setEditing] = useState(false);
@@ -100,6 +105,7 @@ export default function CaseView() {
             </a>
             <span>{c.source === "seed" ? "Starter location" : "Your capture"}</span>
             {c.analysisModel && <span>Analysed by {c.analysisModel}</span>}
+            {c.cost != null && c.cost > 0 && <span title="What this analysis cost on your AI key">{money(c.cost)}</span>}
           </div>
           <div className="mt-5 flex flex-wrap gap-2">
             <LinkButton to={`/capture/${c.id}`}>
@@ -121,7 +127,7 @@ export default function CaseView() {
         </div>
       </div>
 
-      {busy && <Analyzing status={c.analysisStatus} />}
+      {busy && <Analyzing status={c.analysisStatus} stage={c.analysisStage} />}
       {c.analysisStatus === "error" && (
         <Panel className="mb-6 border-alarm/40 p-4">
           <p className="font-medium text-alarm">The last analysis failed</p>
@@ -157,7 +163,7 @@ export default function CaseView() {
             )}
           </Panel>
           <div className="mb-5 flex gap-1 overflow-x-auto border-b border-ridge/60" role="tablist">
-            {TABS.map((t) => (
+            {TABS.filter((t) => t.id !== "maps" || (a.observations?.length ?? 0) > 0).map((t) => (
               <button
                 key={t.id}
                 role="tab"
@@ -170,7 +176,32 @@ export default function CaseView() {
               </button>
             ))}
           </div>
-          {tab === "story" && <StoryCards analysis={a} images={images} />}
+          {tab === "story" && (
+            <>
+              <StoryCards analysis={a} images={images} />
+              <MetaShortcuts analysis={a} images={images} />
+            </>
+          )}
+          {tab === "maps" &&
+            (maps ? (
+              <div>
+                <p className="mb-4 max-w-3xl text-haze">
+                  What the AI read off the frames, applied one reference map at a time. Press play to watch the world narrow down. A reading it wasn't sure about only fades countries instead of ruling them
+                  out.
+                </p>
+                <ReasoningTrail
+                  maps={maps.maps}
+                  base={maps.base}
+                  observations={a.observations || []}
+                  truth={c.countryCode}
+                  truthSub={c.address?.["ISO3166-2-lvl4"] || null}
+                  hideMeta={hideMeta}
+                  frameNames={(n) => `frame ${n + 1}`}
+                />
+              </div>
+            ) : (
+              <Spinner className="size-5 text-sun" />
+            ))}
           {tab === "frames" && <FrameBreakdown analysis={a} images={images} />}
           {tab === "clues" && <AllCluesTable analysis={a} />}
           {tab === "next" && <LookForList analysis={a} />}

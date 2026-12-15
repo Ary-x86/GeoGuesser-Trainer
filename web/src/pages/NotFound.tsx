@@ -7,7 +7,7 @@ export default function NotFound() {
       <p className="mt-4 text-lg">This page is somewhere in the ocean.</p>
       <div className="mt-6">
         <LinkButton to="/" variant="sun">
-          Back to base camp
+          Back home
         </LinkButton>
       </div>
     </div>

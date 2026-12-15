@@ -9,7 +9,7 @@ hemisphere: south
 coverage: Gen 3 and Gen 4; black Google car in some Gen 3.
 summary: Huge and empty: pampas, Chaco, Patagonia and the Andes. Black plates with a "dot", yellow centre lines and alternating pole hangers.
 ### Signature
-- [plates] Older short black plates with white text read as a black dot through the blur; newer Mercosur plates are white with a blue band on top.
+- [plates|medium|meta] Older short black plates with white text read as a black dot through the blur; newer Mercosur plates are white with a blue band on top.
 ### Clues
 - [road_lines|strong] Yellow centre lines with white edge lines (Chile uses all white).
 - [poles|medium] Round concrete poles with hangers alternating sides, never all one way (Peru: all one way).
@@ -21,7 +21,7 @@ summary: Huge and empty: pampas, Chaco, Patagonia and the Andes. Black plates wi
 - **Patagonia**: Wind-flattened steppe, gravel roads, very few trees.
 - **Northwest (Salta, Jujuy)**: Andes, red rock and cardón cactus.
 - **Pampas**: Flat farmland grid with eucalyptus windbreaks.
-- **Bariloche**: The only Gen 4 winter coverage in Argentina.
+- **Bariloche** [meta]: The only Gen 4 winter coverage in Argentina.
 ### Confusions
 - UY: Trident poles, white Mercosur plates, double-yellow with dashed white between.
 - CL: White centre lines and hollow squared poles.

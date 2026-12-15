@@ -4,12 +4,13 @@ import { Crosshair, Car, Languages, Sun, Camera } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import type { CountryDetail, KClue } from "../lib/types";
+import { MetaBadge, byKind } from "../components/kind";
 import { Button, CategoryChip, Empty, LinkButton, Panel, Spinner } from "../components/ui";
 
 export default function CountryPage() {
   const { code } = useParams();
   const nav = useNavigate();
-  const { category } = useConfig();
+  const { category, hideMeta } = useConfig();
   const [c, setC] = useState<CountryDetail | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [aiClues, setAiClues] = useState<any[]>([]);
@@ -21,11 +22,15 @@ export default function CountryPage() {
   if (err) return <Empty title="No guide for this country yet">{err}</Empty>;
   if (!c) return <Spinner className="size-6 text-sun" />;
 
-  const byCat = c.clues.reduce<Record<string, KClue[]>>((m, x) => ((m[x.category] ||= []).push(x), m), {});
+  const signature = byKind(c.signature, hideMeta);
+  const regions = byKind(c.regions, hideMeta);
+  const allClues = byKind(c.clues, hideMeta);
+  const hiddenCount = c.clues.length + c.signature.length + c.regions.length - allClues.length - signature.length - regions.length;
+  const byCat = allClues.reduce<Record<string, KClue[]>>((m, x) => ((m[x.category] ||= []).push(x), m), {});
   return (
     <div>
       <Link to="/atlas" className="text-sm text-haze hover:text-paper">
-        Clue atlas
+        Country atlas
       </Link>
       <div className="mt-1 flex flex-wrap items-end justify-between gap-4">
         <h1 className="font-display text-4xl font-semibold md:text-5xl">
@@ -51,13 +56,23 @@ export default function CountryPage() {
         {c.coverage && <p className="mt-3 text-sm text-haze">Coverage: {c.coverage}</p>}
       </Panel>
 
-      {c.signature.length > 0 && (
+      {hiddenCount > 0 && (
+        <p className="mt-4 text-sm text-haze">
+          {hiddenCount} coverage-meta note{hiddenCount > 1 ? "s are" : " is"} hidden.{" "}
+          <Link to="/settings" className="text-tide hover:underline">
+            Settings
+          </Link>
+        </p>
+      )}
+
+      {signature.length > 0 && (
         <section className="mt-8">
           <h2 className="mb-3 font-display text-xl font-semibold">Signature clues</h2>
           <div className="grid gap-3 md:grid-cols-2">
-            {c.signature.map((s, i) => (
+            {signature.map((s, i) => (
               <div key={i} className="rounded-2xl border border-sun/40 bg-sun/[0.06] p-4">
                 <CategoryChip id={s.category} label={category(s.category)?.label} small />
+                {s.kind === "meta" && <MetaBadge className="ml-1.5" />}
                 <p className="mt-2 text-paper">{s.text}</p>
               </div>
             ))}
@@ -77,7 +92,10 @@ export default function CountryPage() {
                     <span className={x.strength === "strong" ? "text-ember" : x.strength === "weak" ? "text-haze/60" : "text-haze"} title={`${x.strength} clue`}>
                       {x.strength === "strong" ? "●" : x.strength === "weak" ? "○" : "◐"}
                     </span>
-                    <span className="text-paper/90">{x.text}</span>
+                    <span className="text-paper/90">
+                      {x.text}
+                      {x.kind === "meta" && <MetaBadge className="ml-2" />}
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -86,13 +104,16 @@ export default function CountryPage() {
         </div>
       </section>
 
-      {c.regions.length > 0 && (
+      {regions.length > 0 && (
         <section className="mt-8">
           <h2 className="mb-3 font-display text-xl font-semibold">Regional tells</h2>
           <div className="grid gap-3 md:grid-cols-2">
-            {c.regions.map((r, i) => (
+            {regions.map((r, i) => (
               <Panel key={i} className="p-4">
-                <div className="font-semibold text-tide">{r.name}</div>
+                <div className="font-semibold text-tide">
+                  {r.name}
+                  {r.kind === "meta" && <MetaBadge className="ml-2" />}
+                </div>
                 <p className="mt-1 text-sm text-paper/90">{r.text}</p>
               </Panel>
             ))}

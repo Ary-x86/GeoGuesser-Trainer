@@ -127,7 +127,7 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - **Sumatra**: Minangkabau horn-shaped roofs in West Sumatra.
 - **Central Sulawesi**: Concrete bollards painted yellow, white and black.
 - **Central Kalimantan**: Green pavement on bridges.
-- **North Kalimantan**: Gen 4 coverage with a foggy blur on the camera.
+- **North Kalimantan** [meta]: Gen 4 coverage with a foggy blur on the camera.
 ### Confusions
 - MY: Malaysia also uses "Jalan" but has black plates with white letters and a black pole sticker on the peninsula.
 - PH: Right traffic, English signs.
@@ -317,7 +317,7 @@ summary: Empty grassland with gers and dirt tracks.
 - [car|medium] Several cars: colourful side mirrors with roof bars, camping gear, or a snorkel.
 - [car|strong] Main car carries a tent/roof bag and a spare tyre on the back.
 ### Regions
-- **Dalanzadgad**: The only Mongolian city with sunset coverage.
+- **Dalanzadgad** [meta]: The only Mongolian city with sunset coverage.
 ### Confusions
 - KZ: Kazakh steppe has roads and power lines; letters ә, қ.
 - KG: Mountains.

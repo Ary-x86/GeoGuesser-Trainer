@@ -154,7 +154,7 @@ summary: Long Adriatic coast with karst and stone walls, plus flat Slavonia inla
 ### Clues
 - [script|medium] č, ć, đ, š, ž; "ulica".
 - [infrastructure|medium] Flat (box-section) guardrails; dry-stone walls and karst along the coast.
-- [plates|medium] In 2011 coverage plates rarely show the blue EU strip.
+- [plates|medium|meta] In 2011 coverage plates rarely show the blue EU strip.
 - [architecture|weak] Unfinished brick houses inland; terracotta roofs on the coast.
 ### Confusions
 - HU: Hungarian bollard looks the same but is taller with a longer white section.
@@ -552,7 +552,7 @@ summary: Few covered roads; the Gen 3 car never has an antenna.
 - [signs|medium] Black backs of signs.
 - [infrastructure|weak] Trees planted between guardrails on the motorway west of Skopje.
 ### Regions
-- **Kičevo southward (E65)**: A big green truck follows the antenna-less car.
+- **Kičevo southward (E65)** [meta]: A big green truck follows the antenna-less car.
 ### Confusions
 - RS: Also no antenna, but flat guardrails and letters Ђ, Ћ.
 - BG: Car has an antenna; blue signs.
@@ -603,7 +603,7 @@ hemisphere: north
 coverage: Gen 3 and Gen 4.
 summary: Atlantic Iberia: eucalyptus, terracotta, tiny bollards and a yellow strip on older plates.
 ### Signature
-- [plates] Older plates have a yellow strip on the right (fading out in new coverage).
+- [plates|medium|meta] Older plates have a yellow strip on the right (fading out in new coverage).
 ### Clues
 - [bollards|medium] Tiny bollard like Croatia's but without a red reflector.
 - [script|medium] ã, õ, ç; "Rua".
@@ -647,14 +647,14 @@ summary: Vast. Russian Cyrillic, long white plates with no EU strip, and bollard
 - [plates|strong] Long white plates without an EU strip; small flag on the right.
 - [bollards|medium] Many bollards around junctions; "kite on a stick" bollard only in Siberia.
 - [signs|medium] Sign posts painted white with a black "sock" at the base.
-- [climate|weak] Very hazy coverage around Yakutsk (2021 wildfires).
+- [climate|weak|meta] Very hazy coverage around Yakutsk (2021 wildfires).
 - [car|weak] Black car with a long antenna.
 ### Regions
 - **Moscow region**: Taller trees than elsewhere in Russia.
 - **Siberia / Far East**: Kite-shaped bollards on poles.
 - **Ulyanovsk Oblast**: Red-and-white striped poles.
 - **Samara Oblast**: Thick black-and-white striped poles.
-- **Kaliningrad**: Autumn coverage with a long antenna.
+- **Kaliningrad** [meta]: Autumn coverage with a long antenna.
 - **Around Surgut**: Sandy roadsides.
 - **Sakhalin**: Giant cabbage-like roadside plants (also in Hokkaido).
 ### Confusions

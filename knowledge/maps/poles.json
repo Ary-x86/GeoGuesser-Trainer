@@ -1,0 +1,216 @@
+{
+ "id": "poles",
+ "order": 5,
+ "slide": 5,
+ "title": "Utility pole material",
+ "short": "Pole type",
+ "kind": "world",
+ "category": "poles",
+ "scope": "world",
+ "logic": "exclusive",
+ "question": "What are the utility poles made of — or are there none?",
+ "summary": "Wooden poles: USA, Canada, the Nordics, the British Isles, southern Africa, Australia. Concrete: most of Latin America, Eastern Europe, Southeast Asia. In Germany, the Netherlands, Switzerland, Austria and Denmark wires usually run underground.",
+ "video": {
+  "id": "44hfvarkGsk",
+  "start": 383,
+  "notes": [
+   "The USA and Canada love wooden poles. Mexico uses octagonal concrete poles; Latin America in general uses concrete, with some wood in the green countries (and occasionally in Chile).",
+   "None of this is hard and fast — it is about the majority.",
+   "Ghana (wood) and Nigeria (concrete) can often be told apart by pole type when you cannot see the car.",
+   "In the red area of Europe there are often no poles at all because wires run underground. The Nordics and British Isles use wood.",
+   "Southeast Asia: lots of concrete."
+  ]
+ },
+ "groups": [
+  {
+   "id": "wood",
+   "label": "Mostly wooden poles",
+   "color": "#87510e",
+   "look": "Utility poles made of brown/grey wood (round, natural timber).",
+   "countries": [
+    "AU",
+    "BW",
+    "CA",
+    "CY",
+    "FI",
+    "GB",
+    "GH",
+    "IE",
+    "KE",
+    "LS",
+    "LV",
+    "NA",
+    "NO",
+    "OM",
+    "RW",
+    "SE",
+    "SZ",
+    "UG",
+    "US",
+    "ZA"
+   ]
+  },
+  {
+   "id": "concrete",
+   "label": "Mostly concrete poles",
+   "color": "#525252",
+   "look": "Grey concrete utility poles (square, H-shaped, octagonal, holed or round).",
+   "countries": [
+    "AL",
+    "BA",
+    "BD",
+    "BE",
+    "BG",
+    "BR",
+    "CL",
+    "CO",
+    "CR",
+    "CZ",
+    "DO",
+    "EC",
+    "EE",
+    "GR",
+    "HR",
+    "ID",
+    "IN",
+    "JP",
+    "KG",
+    "KH",
+    "KR",
+    "KZ",
+    "LA",
+    "LK",
+    "LT",
+    "LU",
+    "ME",
+    "MK",
+    "MO",
+    "MX",
+    "MY",
+    "NG",
+    "PA",
+    "PE",
+    "PH",
+    "PL",
+    "PR",
+    "PS",
+    "PT",
+    "PY",
+    "RO",
+    "RS",
+    "RU",
+    "SK",
+    "SN",
+    "TH",
+    "TW",
+    "UA",
+    "VN"
+   ]
+  },
+  {
+   "id": "metal",
+   "label": "Mostly metal poles",
+   "color": "#2e3494",
+   "look": "Metal/steel utility poles or lattice poles.",
+   "countries": [
+    "BT",
+    "GL",
+    "IL",
+    "TN"
+   ]
+  },
+  {
+   "id": "wood-concrete",
+   "label": "Wood and concrete mixed",
+   "color": "#368945",
+   "look": "Both wooden and concrete poles.",
+   "countries": [
+    "AR",
+    "BO",
+    "ES",
+    "FR",
+    "GT",
+    "HU",
+    "MN",
+    "NZ",
+    "UY"
+   ]
+  },
+  {
+   "id": "concrete-metal",
+   "label": "Concrete and metal mixed",
+   "color": "#faff37",
+   "look": "Both concrete and metal poles.",
+   "countries": [
+    "IT",
+    "JO",
+    "NP",
+    "SM",
+    "TR"
+   ]
+  },
+  {
+   "id": "underground",
+   "label": "Wires mostly underground",
+   "color": "#d81f27",
+   "look": "Built-up areas with no overhead power lines at all.",
+   "countries": [
+    "AD",
+    "AT",
+    "CH",
+    "DE",
+    "DK",
+    "HK",
+    "IS",
+    "LI",
+    "NL",
+    "SG",
+    "SI"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "id": "wood",
+   "label": "Wooden poles",
+   "look": "Wooden utility poles",
+   "factors": {
+    "wood": 1,
+    "wood-concrete": 1,
+    "*": 0.15
+   }
+  },
+  {
+   "id": "concrete",
+   "label": "Concrete poles",
+   "look": "Concrete utility poles",
+   "factors": {
+    "concrete": 1,
+    "wood-concrete": 1,
+    "concrete-metal": 1,
+    "underground": 0.4,
+    "*": 0.15
+   }
+  },
+  {
+   "id": "metal",
+   "label": "Metal poles",
+   "look": "Metal or lattice utility poles",
+   "factors": {
+    "metal": 1,
+    "concrete-metal": 1,
+    "*": 0.2
+   }
+  },
+  {
+   "id": "underground",
+   "label": "No overhead wires in a built-up area",
+   "look": "Built-up street with no poles or overhead wires",
+   "factors": {
+    "underground": 1,
+    "*": 0.5
+   }
+  }
+ ],
+ "credit": "Map collection: zi8gzag, “Most Useful Maps 2026”"
+}

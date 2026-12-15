@@ -3,6 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { IMAGE_DIR, getSettings } from "../config.js";
 import { db, newId, now, type ImageRow } from "../db.js";
+import { recordGoogle } from "./usage.js";
 
 export const MAX_IMAGES_PER_CASE = 20;
 
@@ -40,19 +41,31 @@ function key() {
 }
 
 /** Street View Static API metadata: nearest outdoor panorama to a point (free call). */
-export async function panoMetadata(lat: number, lng: number, radius = 1000) {
+export async function panoMetadata(lat: number, lng: number, radius = 1000, purpose = "lookup") {
   const url = `https://maps.googleapis.com/maps/api/streetview/metadata?location=${lat},${lng}&radius=${radius}&source=outdoor&key=${key()}`;
   const j: any = await (await fetch(url)).json();
+  recordGoogle("sv_metadata", 1, purpose);
   if (j.status !== "OK") return null;
   return { panoId: j.pano_id as string, lat: j.location.lat as number, lng: j.location.lng as number, date: (j.date as string) || null, copyright: j.copyright as string };
 }
 
 /** Download one Street View Static API frame (max 640×640 on the standard plan). */
-export async function fetchStaticFrame(p: { panoId?: string | null; lat?: number; lng?: number; heading: number; pitch: number; fov: number }) {
+export async function fetchStaticFrame(p: {
+  panoId?: string | null;
+  lat?: number;
+  lng?: number;
+  heading: number;
+  pitch: number;
+  fov: number;
+  purpose?: string;
+  caseId?: string | null;
+}) {
   const loc = p.panoId ? `pano=${encodeURIComponent(p.panoId)}` : `location=${p.lat},${p.lng}`;
   const fov = Math.max(10, Math.min(120, Math.round(p.fov)));
   const url = `https://maps.googleapis.com/maps/api/streetview?size=640x640&${loc}&heading=${p.heading.toFixed(1)}&pitch=${p.pitch.toFixed(1)}&fov=${fov}&return_error_code=true&source=outdoor&key=${key()}`;
   const res = await fetch(url);
+  // Google bills a Static Street View request whether or not the image is useful; errors are not billed.
+  if (res.ok) recordGoogle("sv_static", 1, p.purpose || "capture", p.caseId ?? null);
   if (!res.ok) throw new StreetViewError(`Street View Static API answered ${res.status}. Is the "Street View Static API" enabled for this key?`);
   return Buffer.from(await res.arrayBuffer());
 }

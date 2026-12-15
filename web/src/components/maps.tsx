@@ -17,9 +17,9 @@ function pin(color: string, glyph = "") {
     html: `<svg width="30" height="40" viewBox="0 0 30 40" style="filter: drop-shadow(0 4px 6px rgb(0 0 0 / .45))"><path d="M15 1C7.3 1 1.5 6.9 1.5 14.3 1.5 24.6 15 39 15 39s13.5-14.4 13.5-24.7C28.5 6.9 22.7 1 15 1z" fill="${color}" stroke="#15122e" stroke-width="2"/><circle cx="15" cy="14.5" r="5.5" fill="#15122e"/>${glyph}</svg>`,
   });
 }
-export const guessIcon = pin("#4de1d2");
-export const answerIcon = pin("#ff5da2");
-export const dotIcon = (color = "#ffb547") =>
+export const guessIcon = pin("#4cc9b8");
+export const answerIcon = pin("#ee7a5b");
+export const dotIcon = (color = "#f2a541") =>
   L.divIcon({ className: "", iconSize: [14, 14], iconAnchor: [7, 7], html: `<span style="display:block;width:14px;height:14px;border-radius:99px;background:${color};border:2px solid #15122e;box-shadow:0 0 0 3px ${color}55"></span>` });
 
 function ClickCatcher({ onClick }: { onClick?: (p: LatLng) => void }) {
@@ -90,8 +90,8 @@ export function GuessMap({
       {!answer && <ClickCatcher onClick={onGuess} />}
       {guess && <Marker position={[guess.lat, guess.lng]} icon={guessIcon} />}
       {answer && <Marker position={[answer.lat, answer.lng]} icon={answerIcon} />}
-      {line && <Polyline positions={line} pathOptions={{ color: "#15122e", weight: 5, opacity: 0.5 }} />}
-      {line && <Polyline positions={line} pathOptions={{ color: "#ffb547", weight: 3, dashArray: "8 8", className: "gt-dash" }} />}
+      {line && <Polyline positions={line} pathOptions={{ color: "#09111d", weight: 5, opacity: 0.5 }} />}
+      {line && <Polyline positions={line} pathOptions={{ color: "#f2a541", weight: 3, dashArray: "8 8", className: "gt-dash" }} />}
       {extraMarkers?.map((m, i) => (
         <Marker key={i} position={[m.pos.lat, m.pos.lng]} icon={dotIcon(m.color)} eventHandlers={m.onClick ? { click: m.onClick } : undefined}>
           <Tooltip className="gt-tip" direction="top" offset={[0, -8]}>

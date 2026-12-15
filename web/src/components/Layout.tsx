@@ -3,38 +3,59 @@ import { NavLink, Outlet, useLocation } from "react-router";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
-import { BookOpen, Camera, Crosshair, Earth, FolderOpen, Layers, Menu, ScanEye, Settings2, Tent, X } from "lucide-react";
+import { BookOpen, Camera, Compass, Crosshair, Earth, FolderOpen, House, Layers, Map as MapIcon, Menu, ScanEye, Settings2, X } from "lucide-react";
 import { MusicDock } from "./MusicDock";
+import { Wordmark } from "./Logo";
 import { audio } from "../lib/audio/engine";
 
-const NAV = [
-  { to: "/", label: "Base camp", icon: Tent, end: true },
-  { to: "/train", label: "Train", icon: Crosshair },
-  { to: "/drill", label: "Clue drills", icon: Layers },
-  { to: "/capture", label: "Capture", icon: Camera },
-  { to: "/cases", label: "Case files", icon: FolderOpen },
-  { to: "/atlas", label: "Clue atlas", icon: Earth },
-  { to: "/clues", label: "Clue bank", icon: ScanEye },
-  { to: "/guides", label: "Guides", icon: BookOpen },
-  { to: "/settings", label: "Settings", icon: Settings2 },
+const NAV: { group?: string; items: { to: string; label: string; icon: typeof House; end?: boolean }[] }[] = [
+  {
+    items: [
+      { to: "/", label: "Home", icon: House, end: true },
+      { to: "/start", label: "Getting started", icon: Compass },
+    ],
+  },
+  {
+    group: "Play",
+    items: [
+      { to: "/train", label: "Train", icon: Crosshair },
+      { to: "/drill", label: "Clue drills", icon: Layers },
+    ],
+  },
+  {
+    group: "Learn",
+    items: [
+      { to: "/maps", label: "Reference maps", icon: MapIcon },
+      { to: "/atlas", label: "Country atlas", icon: Earth },
+      { to: "/clues", label: "Clue bank", icon: ScanEye },
+      { to: "/guides", label: "Guides", icon: BookOpen },
+    ],
+  },
+  {
+    group: "Build",
+    items: [
+      { to: "/capture", label: "Capture", icon: Camera },
+      { to: "/cases", label: "Case files", icon: FolderOpen },
+    ],
+  },
+  { items: [{ to: "/settings", label: "Settings", icon: Settings2 }] },
 ];
 
 function Brand() {
   return (
-    <NavLink to="/" className="flex items-center gap-3 px-2">
-      <img src="/favicon.svg" alt="" className="size-9" />
-      <div className="leading-tight">
-        <div className="font-display text-[17px] font-semibold tracking-tight">GeoTrainer</div>
-        <div className="text-[11px] text-haze">Learn the clues on purpose</div>
-      </div>
+    <NavLink to="/" className="flex items-center px-2" aria-label="GeoTrainer home">
+      <Wordmark />
     </NavLink>
   );
 }
 
 function NavList({ onNavigate }: { onNavigate?: () => void }) {
   return (
-    <nav className="flex flex-col gap-0.5">
-      {NAV.map(({ to, label, icon: Icon, end }) => (
+    <nav className="flex flex-col gap-4">
+      {NAV.map((sec, i) => (
+        <div key={i} className="flex flex-col gap-0.5">
+          {sec.group && <div className="font-label px-3 pb-1 text-[12px] text-haze/70">{sec.group}</div>}
+          {sec.items.map(({ to, label, icon: Icon, end }) => (
         <NavLink
           key={to}
           to={to}
@@ -45,8 +66,9 @@ function NavList({ onNavigate }: { onNavigate?: () => void }) {
           }}
           className={({ isActive }) =>
             clsx(
-              "group relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-[15px] transition",
+              "group relative flex items-center gap-3 rounded-xl px-3 text-[15px] transition",
               isActive ? "bg-dusk-2 text-paper" : "text-haze hover:bg-dusk/80 hover:text-paper",
+              "py-2",
             )
           }
         >
@@ -58,6 +80,8 @@ function NavList({ onNavigate }: { onNavigate?: () => void }) {
             </>
           )}
         </NavLink>
+          ))}
+        </div>
       ))}
     </nav>
   );
@@ -71,8 +95,8 @@ export function Layout() {
   }, [loc.pathname]);
   return (
     <div className="min-h-screen md:pl-[248px]">
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-[248px] flex-col justify-between border-r border-ridge/50 bg-night-deep/60 px-3 py-5 backdrop-blur md:flex">
-        <div className="space-y-7">
+      <aside className="fixed inset-y-0 left-0 z-40 hidden w-[248px] flex-col justify-between gap-4 overflow-y-auto border-r border-ridge/50 bg-night-deep/70 px-3 py-5 backdrop-blur md:flex">
+        <div className="space-y-6">
           <Brand />
           <NavList />
         </div>
