@@ -14,6 +14,8 @@ export const MUSIC_DIR = path.join(DATA_DIR, "music");
 export const REFMAP_DIR = path.join(DATA_DIR, "maps");
 /** Reference sign pictures (scripts/fetch_signs.py, Wikimedia Commons). */
 export const SIGN_DIR = path.join(ROOT, "knowledge", "signs");
+/** Photo-trainer frames, downloaded from Street View with your own key (never committed). */
+export const PHOTO_DIR = path.join(DATA_DIR, "photos");
 export const KNOWLEDGE_DIR = path.join(ROOT, "knowledge");
 export const ASSET_DIR = path.join(ROOT, "server", "assets");
 export const WEB_DIST = path.join(ROOT, "web", "dist");
@@ -22,7 +24,7 @@ export const HOST = process.env.HOST || "127.0.0.1";
 /** Optional shared password for when the app is exposed beyond localhost. */
 export const APP_PASSWORD = process.env.APP_PASSWORD || "";
 
-for (const dir of [DATA_DIR, IMAGE_DIR, MUSIC_DIR, REFMAP_DIR]) fs.mkdirSync(dir, { recursive: true });
+for (const dir of [DATA_DIR, IMAGE_DIR, MUSIC_DIR, REFMAP_DIR, PHOTO_DIR]) fs.mkdirSync(dir, { recursive: true });
 
 export type ProviderId = "deepseek" | "openrouter" | "gemini" | "openai" | "custom";
 

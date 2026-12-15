@@ -38,6 +38,12 @@ const PATH = [
     cta: "Try Narrow it down",
   },
   {
+    title: "Learn poles, stop signs and scripts by sight",
+    body: "The photo trainer puts real Street View pictures side by side: each country's utility poles, where power lines are buried, stop signs per region and the scripts of the world. Study the gallery, then drill it.",
+    to: "/photos",
+    cta: "Open the photo trainer",
+  },
+  {
     title: "Drill the clues",
     body: "Clue drills show you a clue or a frame and ask for the country. Five minutes a day beats an hour once a week.",
     to: "/drill",

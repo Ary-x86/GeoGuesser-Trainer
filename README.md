@@ -25,6 +25,7 @@ Street View spot you capture and explain it the way a strong player would.
 
 - **Train.** GeoGuessr-style rounds on live Street View (move, no-move, NMPZ) or on frames you captured. Score out of 5,000, then a debrief for that exact spot. Weak-spot mode serves the countries you miss.
 - **Clue drills.** Quick multiple choice from the knowledge base or from clues cropped out of your own frames.
+- **Photo trainer.** Real Street View pictures of utility poles from over 80 countries, stop signs for every region (ALTO, PARE, ARRÊT, DUR, قف, 止まれ…), scripts from Thai to Georgian, and roads where the power lines are buried. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
 
 **Build**
 
@@ -68,6 +69,16 @@ the repo:
 
 `npm run assets` runs both. Without them the maps still work (they are drawn from data) and the
 music falls back to a small synthwave generator built into the app.
+
+The photo trainer's pictures are Street View images, so they are not in the repo either:
+`knowledge/photos.json` only records where each one was taken. Open **Photo trainer** and press
+**Download photos** once you have a Google key. It fetches each picture at 640×400 and stores it
+as a small WebP (about 30 KB each, a few MB in all) in `data/photos/`, well inside the free
+allowance.
+
+To add your own, `server/src/scripts/scoutPhotos.ts` finds poles, stop signs and shop signs in
+OpenStreetMap, frames them from the nearest panorama and writes contact sheets to review; its
+`accept` mode adds the ones you keep to `knowledge/photos.json`.
 
 ## Keys
 
@@ -152,6 +163,7 @@ knowledge/
   countries/       country notes in Markdown (format in knowledge/README.md)
   guides/          the twelve guides
   maps/            reference maps as JSON (built by scripts/maps/build_maps.py)
+  photos.json      where each photo-trainer picture was taken (the pictures download to data/)
   signs/           reference sign drawings from Wikimedia Commons, with licences
   seeds.json       starter locations and tip examples
 research/          notes from GeoGuessr tip videos (raw transcripts are git-ignored)
@@ -168,7 +180,7 @@ Edit anything in `knowledge/`, then `POST /api/knowledge/reload` (or restart).
 - **Tips:** distilled from public videos by zi8gzag, Rainbolt, GeoRaptor (Ross), GeoDucky, GeoPeter and trulybuzzy, listed with video IDs in `research/youtube-notes.md`, and rewritten in our own words.
 - **Music:** "Neon Skylines" by Karl Casey @ White Bat Audio. Free to use with credit; not redistributed here.
 - **Sign drawings:** Wikimedia Commons. Author and licence for every file are in `knowledge/signs/index.json` (mostly public domain, some CC BY-SA).
-- **Map data:** [Natural Earth](https://www.naturalearthdata.com/) (public domain). Map tiles and place names © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; tip-example spots were found with the Overpass API.
+- **Map data:** [Natural Earth](https://www.naturalearthdata.com/) (public domain). Map tiles and place names © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; tip-example and photo-trainer spots were found with the Overpass API.
 - **Inspiration:** related open-source projects are listed in `docs/INSPIRATION.md`.
 
 ## Licence

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import clsx from "clsx";
 import { ArrowLeft, ExternalLink, PlayCircle } from "lucide-react";
@@ -8,6 +8,8 @@ import { useCountryIndex, placeName } from "../lib/countries";
 import { Empty, Panel, Segmented, Spinner } from "../components/ui";
 import { WorldMap, type GeoShape } from "../components/WorldMap";
 import { MetaBadge, META_EXPLAINER } from "../components/kind";
+import { api } from "../lib/api";
+import type { PhotoItem, RefMapDto } from "../lib/types";
 
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
@@ -191,6 +193,8 @@ export default function MapDetail() {
         </section>
       )}
 
+      <PhotoExamples map={m} />
+
       <footer className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-ridge/50 pt-5 text-sm">
         <p className="text-haze">
           {m.credit}
@@ -218,5 +222,66 @@ export default function MapDetail() {
         </nav>
       </footer>
     </div>
+  );
+}
+
+/** Which photo-trainer pictures illustrate a map, if any. */
+const PHOTO_SETS_FOR: Record<string, { sets: string[]; study: string }> = {
+  "stop-signs": { sets: ["stop"], study: "stop" },
+  script: { sets: ["script"], study: "script" },
+  poles: { sets: ["poles"], study: "poles" },
+  "power-lines": { sets: ["power", "poles"], study: "power" },
+};
+
+function PhotoExamples({ map }: { map: RefMapDto }) {
+  const want = PHOTO_SETS_FOR[map.id];
+  const [photos, setPhotos] = useState<PhotoItem[] | null>(null);
+  useEffect(() => {
+    if (!want) return;
+    api
+      .photos()
+      .then((l) => setPhotos(l.photos.filter((p) => p.url && want.sets.includes(p.set))))
+      .catch(() => setPhotos([]));
+  }, [want]);
+  if (!want || !photos?.length) return null;
+  // One picture per group first, so every group gets an example before any gets a second.
+  const groupOf = (p: PhotoItem) => (map.id === "script" ? map.groups.find((g) => g.id === p.script) : shapeGroups(map, p.sub || p.country).find((g) => g.id !== "stop-en") || shapeGroups(map, p.country)[0]);
+  const byGroup = new Map<string, PhotoItem[]>();
+  for (const p of photos) {
+    const g = groupOf(p);
+    if (g) byGroup.set(g.id, [...(byGroup.get(g.id) || []), p]);
+  }
+  const picks: PhotoItem[] = [];
+  for (let round = 0; picks.length < 8 && round < 4; round++)
+    for (const g of map.groups) {
+      const p = byGroup.get(g.id)?.[round];
+      if (p && picks.length < 8) picks.push(p);
+    }
+  if (!picks.length) return null;
+  return (
+    <section className="mt-10">
+      <div className="flex flex-wrap items-baseline justify-between gap-3">
+        <h2 className="font-display text-base">Real Street View examples</h2>
+        <Link to={`/photos?tab=study&set=${want.study}`} className="text-sm text-tide hover:underline">
+          All of them in the photo trainer
+        </Link>
+      </div>
+      <div className="mt-3 grid grid-cols-2 gap-3 md:grid-cols-4">
+        {picks.map((p) => {
+          const g = groupOf(p);
+          return (
+            <figure key={p.id} className="overflow-hidden rounded-xl border border-ridge/50 bg-dusk/40">
+              <img src={p.url!} alt={p.note || `${p.set} in ${p.countryName}`} loading="lazy" className="aspect-[8/5] w-full object-cover" />
+              <figcaption className="px-2.5 py-2 text-xs">
+                <span className="font-semibold">
+                  {p.flag} {p.countryName}
+                </span>
+                {g && <span className="block truncate text-haze">{g.label}</span>}
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </section>
   );
 }

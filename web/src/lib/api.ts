@@ -1,4 +1,4 @@
-import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult, MapsDto, RefMapDto, UsageDto } from "./types";
+import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult, MapsDto, RefMapDto, UsageDto, PhotoLibrary, PhotoQuestion } from "./types";
 
 export class ApiError extends Error {
   status: number;
@@ -70,6 +70,10 @@ export const api = {
   finish: (sessionId: string) => req<unknown>(`/trainer/sessions/${sessionId}/finish`, { method: "POST" }),
   drill: (continent?: string) => req<any>(`/drill/question${continent ? `?continent=${encodeURIComponent(continent)}` : ""}`),
   imageDrill: () => req<any>("/drill/image"),
+  photos: () => req<PhotoLibrary>("/photos"),
+  fetchPhotos: () => req<{ fetched: number; failed: string[]; total: number; missing: number }>("/photos/fetch", { method: "POST" }),
+  photoDrill: (set: string, continent?: string) =>
+    req<PhotoQuestion>(`/drill/photo?set=${encodeURIComponent(set)}${continent ? `&continent=${encodeURIComponent(continent)}` : ""}`),
   drillAnswer: (b: { kind: string; id: string; answer: string; picked: string | null }) => req<{ ok: boolean }>("/drill/answer", { method: "POST", body: json(b) }),
   stats: () => req<any>("/stats"),
 

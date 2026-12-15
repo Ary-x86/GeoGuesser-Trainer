@@ -294,6 +294,31 @@ write({
     ],
 })
 
+# Power lines ── not from the deck: a rough guide for the photo trainer ───────────────────────────
+power_buried = ["NL", "DK", "SG", "HK", "MO", "MC"]
+power_mixed = ["DE", "CH", "GB", "LU"]
+write({
+    "id": "power-lines", "order": 21, "slide": None, "generated": True, "title": "Power lines: overhead or buried",
+    "short": "Power lines", "kind": "world", "category": "poles", "scope": "world", "logic": "likelihood",
+    "question": "Can you see power or phone lines strung on poles?",
+    "summary": "Most of the guessable world hangs its wires on poles. The Netherlands, Denmark, Singapore, Hong Kong, Macau and Monaco bury almost all of them, so a road with no wires at all points there. Germany, Switzerland, the UK and Luxembourg bury them in towns but still have poles in the countryside.",
+    "credit": "GeoTrainer, from community knowledge (a rough guide, not a survey)",
+    "groups": [
+        {"id": "overhead", "label": "Overhead on poles", "color": "#f2a541", "look": "Wires on wooden, concrete or metal poles along most roads.",
+         "countries": sorted(c for c in CODES if c not in power_buried + power_mixed + ["CN", "EG", "BY"])},
+        {"id": "mixed", "label": "Buried in towns, poles in the countryside", "color": "#4cc9b8", "look": "Clean town streets; poles return on country roads.", "countries": power_mixed},
+        {"id": "buried", "label": "Mostly buried", "color": "#6a5ac8", "look": "No overhead wires even on remote roads.", "countries": power_buried},
+    ],
+    "observations": [
+        {"id": "poles", "label": "Wires on poles", "look": "Power or phone lines strung on poles beside the road",
+         "factors": {"overhead": 1, "mixed": 0.85, "buried": 0.25, "*": 1}},
+        {"id": "none", "label": "No overhead wires at all", "look": "No poles or overhead wires anywhere in view, even in a town",
+         "factors": {"buried": 1, "mixed": 0.9, "overhead": 0.6, "*": 1}},
+    ],
+    "exceptions": ["Phone lines can still run on poles where power is buried (common in the UK).",
+                   "Plenty of streets in overhead countries happen to show no wires, so 'no wires' is only a hint."],
+})
+
 # 8 ── Stop signs ───────────────────────────────────────────────────────────────────────────────
 stop_text = {
     "stop-en": ("STOP (English only)", "#ff3b3b", "Red octagon with the word STOP only.",

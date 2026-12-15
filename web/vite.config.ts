@@ -15,6 +15,7 @@ export default defineConfig({
       "/music": api,
       "/refmaps": api,
       "/refsigns": api,
+      "/refphotos": api,
     },
   },
 });

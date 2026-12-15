@@ -243,3 +243,50 @@ export interface UsageDto {
   days: { day: string; llm: number; google_list: number; static_images: number; panoramas: number }[];
   notes: string[];
 }
+
+export type PhotoSet = "poles" | "power" | "stop" | "script";
+export interface PhotoItem {
+  id: string;
+  set: PhotoSet;
+  country: string;
+  countryName: string;
+  flag: string;
+  continent: string;
+  region?: string;
+  sub?: string;
+  lat: number;
+  lng: number;
+  heading: number;
+  pitch: number;
+  fov: number;
+  date?: string | null;
+  note?: string;
+  script?: string;
+  /** Script name or stop-sign group. */
+  label?: string;
+  /** Power-line group of the country. */
+  power?: string;
+  url: string | null;
+  clues: string[];
+}
+export interface PhotoLibrary {
+  sets: { id: PhotoSet; label: string; blurb: string; count: number; available: number }[];
+  photos: PhotoItem[];
+  missing: number;
+}
+export interface PhotoQuestion {
+  kind: "photo";
+  id: string;
+  set: PhotoSet;
+  qtype: "pole-country" | "power-fact" | "power-country" | "stop-region" | "stop-country" | "script-name" | "script-where";
+  image: string | null;
+  revealImage?: string | null;
+  place: string;
+  country: { code: string; name: string; flag: string };
+  note: string | null;
+  pano: { lat: number; lng: number; heading: number; pitch: number } | null;
+  prompt: string;
+  options: { code: string; name: string; flag?: string; detail?: string }[];
+  answer: string;
+  explain: string[];
+}

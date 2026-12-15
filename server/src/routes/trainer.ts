@@ -232,7 +232,10 @@ trainer.get("/stats", (_req, res) => {
   ).map((r) => ({ ...r, name: getCountry(r.code)?.name || r.code, flag: flagOf(r.code) }));
   const drillPerCountry = (
     db.prepare("SELECT answer_country AS code, COUNT(*) AS n, AVG(correct) AS acc FROM drill_answers GROUP BY answer_country").all() as any[]
-  ).map((r) => ({ ...r, name: getCountry(r.code)?.name || r.code, flag: flagOf(r.code) }));
+  )
+    // Photo drills also record answers like "alto" or "thai"; only countries belong here.
+    .filter((r) => getCountry(r.code))
+    .map((r) => ({ ...r, name: getCountry(r.code)!.name, flag: flagOf(r.code) }));
   const sessions = db.prepare("SELECT * FROM sessions WHERE finished_at IS NOT NULL ORDER BY started_at DESC LIMIT 12").all();
   const confusions = (
     db

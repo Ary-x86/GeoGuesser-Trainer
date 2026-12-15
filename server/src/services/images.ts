@@ -59,10 +59,12 @@ export async function fetchStaticFrame(p: {
   fov: number;
   purpose?: string;
   caseId?: string | null;
+  /** WIDTHxHEIGHT, at most 640 on each side (standard plan). */
+  size?: string;
 }) {
   const loc = p.panoId ? `pano=${encodeURIComponent(p.panoId)}` : `location=${p.lat},${p.lng}`;
   const fov = Math.max(10, Math.min(120, Math.round(p.fov)));
-  const url = `https://maps.googleapis.com/maps/api/streetview?size=640x640&${loc}&heading=${p.heading.toFixed(1)}&pitch=${p.pitch.toFixed(1)}&fov=${fov}&return_error_code=true&source=outdoor&key=${key()}`;
+  const url = `https://maps.googleapis.com/maps/api/streetview?size=${p.size || "640x640"}&${loc}&heading=${p.heading.toFixed(1)}&pitch=${p.pitch.toFixed(1)}&fov=${fov}&return_error_code=true&source=outdoor&key=${key()}`;
   const res = await fetch(url);
   // Google bills a Static Street View request whether or not the image is useful; errors are not billed.
   if (res.ok) recordGoogle("sv_static", 1, p.purpose || "capture", p.caseId ?? null);

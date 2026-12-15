@@ -20,6 +20,7 @@ const PURPOSES: Record<string, string> = {
   "analysis:zoom": "Analysis: close-ups",
   "analysis:story": "Analysis: writing the case file",
   autocapture: "Capturing frames (Street View images)",
+  photos: "Photo trainer (downloading and finding pictures)",
   snap: "Snapshots from the panorama",
   capture: "Capture: panorama views",
   train: "Training rounds: panorama views",
