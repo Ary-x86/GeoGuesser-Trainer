@@ -261,6 +261,19 @@
   "note": "Pole beside a village house in Czechia."
  },
  {
+  "id": "poles-de-1",
+  "set": "poles",
+  "country": "DE",
+  "panoId": "GNK_Nwh1OwEXTJghwxb7Dg",
+  "lat": 51.204057,
+  "lng": 13.928537,
+  "heading": 166,
+  "pitch": 10,
+  "fov": 80,
+  "date": "2023-08",
+  "note": "Concrete pole in front of a house in Saxony, Germany."
+ },
+ {
   "id": "poles-do-1",
   "set": "poles",
   "country": "DO",
@@ -597,6 +610,32 @@
   "fov": 80,
   "date": "2017-11",
   "note": "Concrete pole with crossarms, insulators and many wires."
+ },
+ {
+  "id": "poles-kz-1",
+  "set": "poles",
+  "country": "KZ",
+  "panoId": "cdO-2ofqMiNpSc-GJd3d_w",
+  "lat": 53.207817,
+  "lng": 63.575063,
+  "heading": 64,
+  "pitch": 10,
+  "fov": 80,
+  "date": "2023-07",
+  "note": "Concrete poles braced with diagonal struts on the edge of a Kazakh town."
+ },
+ {
+  "id": "poles-la-1",
+  "set": "poles",
+  "country": "LA",
+  "panoId": "UrB6J4pslz1WO8v0ppe3DQ",
+  "lat": 18.007765,
+  "lng": 102.658675,
+  "heading": 354,
+  "pitch": 10,
+  "fov": 80,
+  "date": "2014-10",
+  "note": "Slender concrete pole with a small crossarm beside a dirt lane outside Vientiane."
  },
  {
   "id": "poles-lb-1",
