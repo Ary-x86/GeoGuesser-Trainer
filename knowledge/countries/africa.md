@@ -161,6 +161,8 @@ summary: West Africa's giant: the police escort car follows the Google car in ma
 - [people|medium] Islamic dress more common in the north (Kano); Kano is greener than you expect.
 - [car|medium] The follow car is a Toyota Hilux police pickup with red-blue lights, seen behind the Google car.
 - [car|weak] Some 2023 coverage uses the low-quality 'crap cam'.
+### Regions
+- **Between Benin City and Enugu**: Strongly red soil.
 ### Confusions
 - GH: Black tape on the car, no escort.
 - BR: Same poles but Portuguese and South America.
@@ -218,6 +220,8 @@ summary: Left traffic with yellow edge lines and white centre lines, walls with 
 - [signs|medium] Green direction signs; Afrikaans words ("Straat", "Weg").
 - [poles|medium] Wooden poles with multi-level crossarms; T-bars, doubles and A-frames; metal "A" tops in Western Cape.
 - [landmarks|weak] Coal power stations in Mpumalanga.
+- [signs|medium] Thin red signs with a white chevron are scattered along roads; Australia has none.
+- [car|weak|meta] The Gen 4 car with a bright blue tab at the back, otherwise a European car, also drives South Africa.
 ### Regions
 - **Western Cape**: Mountains, fynbos, vineyards, Cape Dutch houses.
 - **KwaZulu-Natal**: Green rolling hills, sugar cane.

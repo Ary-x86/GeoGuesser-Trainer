@@ -437,3 +437,28 @@ Raw transcripts live in `research/transcripts/` (git-ignored). Source video IDs 
 - JO: black car without antenna.
 - MN: car with a tent/roof bag (main), white car with roof rack + snorkel near the capital, spare tyre on back.
 - IT: front plates about two-thirds the length of rear plates; one of the only short plates in Europe.
+
+## [WFQzRyISZLg] GeoDucky — "A small guide to every country in Europe"
+
+Long country-by-country tour (~25k words). Most valuable for the Balkans, the Baltics and the Nordics, where it gives the tells that separate look-alike neighbours:
+
+- Balkans: mortar on roof corners (Bulgaria, Serbia), no antenna in North Macedonia, red trapezoid guardrail reflectors (Montenegro, Kosovo), "Rruga / Ulica" street signs (Kosovo), yellow town signs (Serbia).
+- Central Europe: four symmetric bolts on Hungarian signs, Croatian wrapped sign backs, Czech black bridge plates, Slovak paired poles, Slovenian yellow-rectangle km markers, Liechtenstein black plates.
+- Baltics: street endings (-tee, -iela, -g.), chevron colours, kilometre-marker orientation (Estonia faces the driver, Latvia faces the road, Lithuania 45°), guardrail reflector colour (none / red / orange), bus-sign window count.
+- Nordics: "tie" (FI), -vägen/-gatan (SE), -gate/-vei (NO), -vej (DK); edge line rhythm (FI solid, SE short dashes, NO long dashes); snow-pole stripe position; Swedish blue-yellow chevrons; Norwegian green plates; Danish red-top bollards.
+- West: Belgian orange sign backs and red plates, Dutch brick roads and yellow plates, Luxembourg three-screw bollards, French offset edge rectangles and blue pole stickers, Spanish eight-stripe pedestrian signs and shark-tooth bollard, Portuguese yellow plate strip and ladder poles with round holes, Andorra "Carrer" and stone walls.
+- Islands: Malta stone walls, Faroes treeless fjords, Isle of Man / Jersey / Guernsey Gen 2, Greenland colourful houses.
+
+All of it went into the country entries (car, antenna and generation notes tagged meta). Kosovo and Georgia were added as new countries.
+
+## [fWi28z861XA] GeoRaptor (Ross) — "Top 20 GeoGuessr tips"
+
+A checklist for every round, in order: coverage (don't guess Belarus, Myanmar, deep Amazon, empty Siberia), hemisphere from the sun (unreliable when the sun is near east/west or low), driving side (signs stand on the driving side), road-line colour (Europe white, Americas yellow centre, South Africa yellow edges + white centre, Chile all-white or all-yellow in parks). Then climate and terrain sanity checks, red soil (Brazil around São Paulo, Western Australia, Nigeria between Benin City and Enugu, Thailand), signature cars (Ghana tape, Mongolia tent, Guatemala bars vs Kyrgyzstan), EU plate strip, European bollards, Russian bollard spam, chevron colours (yellow-black outside Europe; west-to-east in Europe black → blue → white → red), holey poles (Hungary, Romania; Poland stops short of the ground), stop-sign words (Europe STOP except Turkey DUR; ALTO Central America, PARE South America, ARRÊT Québec, BERHENTI Malaysia), crap cam (India, Nepal, Nigeria, Ecuador, Cambodia), low cam (Japan, Switzerland), yellow plates (Netherlands, Luxembourg, UK rear, Colombia, Oman, Israel, Sri Lanka, India), Australia vs South Africa (eucalyptus, white lines, red soil vs thin red chevrons), US vs Canada (SPEED LIMIT mph vs MAXIMUM km/h), domains (.hr is Croatia), and above all: play a lot.
+
+## [H3L9bZ8s3yE] zi8gzag — "How I'd improve as a new player in 2025"
+
+Learning order: coverage map first (don't guess Belarus, China, Egypt, Venezuela, Paraguay), then driving side, then use plonkit.net country guides and the LearnableMeta userscript, then immerse yourself in videos. Examples: the Canadian checkerboard end-of-road diamond, the Brazilian pole. Summarised in the "Building a study habit" guide.
+
+## [0p5Eb4OSZCs] WIRED — "Rainbolt breaks down his GeoGuessr strategy"
+
+Method: driving side, then poles (material, type: ladder, holey, A-frame, hook; stickers), bollards, plate colour and length, then soil and vegetation, then pinpoint by road angle and signs. Specific tips added: Victoria concrete poles, Alberta black-white bollards, Hokkaido arrow signs, Kyrgyzstan north/south cars (meta), dead flies on an eastern North Macedonian road (meta), plate lengths in Mexico/Ecuador/Brazil, white-painted pole bottoms in Guatemala, easy pinpointing in Denmark. Baltics, Indonesia and Russia are the hardest for him.

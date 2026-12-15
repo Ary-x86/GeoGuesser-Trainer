@@ -81,6 +81,8 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - [road_lines|medium] Yellow centre lines, white edges.
 - [signs|weak] Black backs of signs.
 - [car|weak] Short stubby antenna.
+- [plates|weak] Only long plates; Mexico's are short and Ecuador mixes both.
+- [other|medium] Avoid guessing deep in the Amazon (also in Colombia, Peru and Bolivia) unless it really looks like rainforest: coverage there is thin.
 ### Regions
 - **São Paulo state**: Sugar cane on red soil.
 - **Sergipe / Alagoas**: Sugar cane on white sandy soil, hillier.
@@ -116,6 +118,7 @@ summary: Looks American, but speed signs say MAXIMUM and distances are in km.
 - **British Columbia**: Green-painted sign backs.
 - **Manitoba**: Green-white-green sticker on stop signs.
 - **Ontario**: Speed limit signs with a black bar at the bottom.
+- **Alberta**: Bollards striped black-white-black-white.
 ### Confusions
 - US: SPEED LIMIT signs, mph, yellow centre lines too.
 - PM: Saint Pierre and Miquelon has long European plates.
@@ -136,6 +139,8 @@ summary: 4,000 km long and 200 km wide. White road lines and hollow squared pole
 - [signs|medium] PARE stop signs.
 - [vegetation|medium] Eucalyptus plantations around Concepción.
 - [car|weak] White Google car with black parts.
+- [road_lines|medium] All-yellow road lines (edges and centre) appear mainly in national parks, often in the south; no other South American country uses them.
+- [road_lines|weak] Many roads have all-white lines and can look European; check the sun and the signs before sending Europe.
 ### Regions
 - **Atacama**: Extremely dry, bare desert.
 - **Central valley**: Vineyards, Andes visible to the east.
@@ -247,6 +252,7 @@ summary: Volcanoes, colourful houses and chicken buses; the roof rack is visible
 - [vehicles|medium] Painted "chicken buses".
 - [terrain|medium] Volcanic highlands; Petén is flat with long straight roads.
 - [car|medium] Silver car with thick black side mirrors (Kyrgyzstan's mirrors are slimmer).
+- [poles|weak] Pole bottoms painted white; with short plates and Spanish that leans Guatemala.
 ### Confusions
 - MX: Octagonal poles.
 
@@ -266,6 +272,7 @@ summary: Octagonal concrete poles, ALTO signs and topes everywhere.
 - [infrastructure|medium] Speed bumps (topes) everywhere.
 - [architecture|medium] Red brick dominant in west-central towns (Jalisco, Guanajuato, Michoacán).
 - [car|weak] Short antenna.
+- [plates|medium] Short, colourful plates (Ecuador mixes short and long; Brazil only long).
 ### Regions
 - **North**: Looks American; desert.
 - **Yucatán**: Flat, scrubby jungle, limestone.

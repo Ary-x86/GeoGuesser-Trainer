@@ -101,6 +101,7 @@ summary: Huge and varied: left traffic, many scripts, auto-rickshaws and crowded
 - [plates|medium] White private plates, yellow commercial plates.
 - [infrastructure|medium] Black-and-yellow striped kerbs and road dividers.
 - [road_lines|medium] White centre lines (Cambodia: yellow).
+- [car|medium|meta] Much low-quality 'crap cam' coverage (zoom in to check); with crap cam and nothing else, India is the default guess.
 ### Confusions
 - BD: Bengali script, green CNGs.
 - LK: Sinhala script, Sri Lankan dotted poles.
@@ -121,6 +122,7 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - [vehicles|medium] Huge numbers of scooters.
 - [architecture|medium] Many mosques, tiled roofs; Bali has ornate Hindu gates.
 - [sun|weak] Sun can be north or south; Java and southern islands sit just south of the equator.
+- [other|weak] Kalimantan (Indonesian Borneo) is only sparsely covered.
 ### Regions
 - **Bali**: Hindu temples, stone gates and offerings.
 - **Lesser Sunda Islands**: Long metal frames at the top of poles; drier landscape.
@@ -170,6 +172,8 @@ summary: Left traffic, dense poles and wires, kana and kanji. The striped pole s
 - [road_lines|medium] White centre lines (yellow = no overtaking).
 - [bollards|weak] Orange circles on guardrails.
 - [car|weak] Low camera in some Gen 3 coverage.
+### Regions
+- **Hokkaido and heavy-snow areas**: Downward-pointing arrow signs (yabane) above the road mark its edge under snow.
 ### Confusions
 - TW: Right traffic, diagonal orange stripes.
 - KR: Right traffic, Hangul.
@@ -227,6 +231,7 @@ summary: Mountains, mountains, mountains. A visible car with roof bars plus Cyri
 - [script|medium] Kyrgyz Cyrillic with ң, ө, ү.
 - [poles|medium] Russian-style A-frame poles with light-painted bottoms.
 - [plates|medium] Red strip on the left of plates (shared with Albania).
+- [car|weak|meta] North and south were filmed with different cars; the south's lower mirror reflects a different slice of road.
 ### Confusions
 - KZ: White truck, flatter.
 - MN: Mongolian ger tents, different car.
@@ -246,6 +251,7 @@ summary: Mountainous Mekong country with rounded Lao script and Thai-looking pol
 - [poles|medium] Thai-style square dotted poles.
 - [plates|medium] Yellow plates on private cars (Cambodia: white).
 - [landmarks|medium] Big karst towers around Vang Vieng.
+- [other|medium] Only a few places in Laos have coverage.
 ### Confusions
 - TH: Left traffic, angular script.
 - KH: Khmer is spikier; flatter landscape.
@@ -471,6 +477,7 @@ summary: Large country between Europe and Asia: Turkish ğ, ı, ş, metal poles 
 - [plates|medium] EU-like plate with blue TR strip.
 - [poles|medium] Many metal poles, including flat 2D lattice "A" poles.
 - [architecture|medium] Mosques with pencil minarets; apartment blocks.
+- [signs|strong] Intersection warning signs are yellow and black with upward-pointing arrows, almost North American; with Turkish text that is nearly always Turkey.
 ### Confusions
 - GR: Greek script.
 
@@ -545,6 +552,7 @@ coverage: Trekker in the Himalaya, low-quality camera.
 summary: Himalayan trekker coverage only.
 ### Clues
 - [terrain|strong] Himalayan trails, prayer flags, stone villages.
+- [car|medium|meta] Nepal is entirely low-quality camera coverage.
 ### Confusions
 - BT: Car coverage, painted architecture.
 
@@ -560,6 +568,10 @@ summary: Colourful wooden houses on bare rock with snowy mountains.
 - [architecture|strong] Brightly painted wooden houses on rocky ground.
 - [signs|medium] Danish-style signs with metal frames.
 - [car|weak] Red car → Qaqortoq.
+- [architecture|strong] Brightly coloured barn-style houses with black roofs, coast always near.
+### Regions
+- **Nuuk**: Grey truck with black mirrors, seen nowhere else in Greenland.
+- **Sisimiut and the southwest coast**: Snow-capped mountains behind colourful houses; some ATV coverage.
 ### Confusions
 - IS: Yellow bollards, lava fields.
 - FO: Grass roofs.

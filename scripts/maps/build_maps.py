@@ -155,7 +155,9 @@ write({
 })
 
 # 3 ── Street View coverage (base layer) ───────────────────────────────────────────────────────
-limited = ["MG", "TZ", "ML", "PK", "ST", "LB", "NP", "BT", "OM", "GL", "AS", "BM", "VI", "PM", "CW", "MP", "GU", "FO", "LI", "MC", "SM", "AD"]
+limited = ["MG", "TZ", "ML", "PK", "ST", "LB", "NP", "BT", "OM", "GL", "AS", "BM", "VI", "PM", "CW", "MP", "GU", "FO", "LI", "MC", "SM", "AD",
+           # newer coverage not on the 2026 slide (GeoDucky's Europe guide plays both)
+           "XK", "GE"]
 nocov = ["EG", "BY", "CN"]
 official = sorted(c for c in CODES if c not in nocov and c not in limited)
 write({

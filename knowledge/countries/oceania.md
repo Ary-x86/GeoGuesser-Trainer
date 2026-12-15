@@ -30,6 +30,7 @@ summary: Left traffic, white road lines, eucalyptus and the Australian bollard.
 - [terrain|medium] Red outback soil.
 - [signs|medium] Yellow diamond warning signs; giveway signs with black text (New Zealand: red).
 - [poles|medium] Regional poles: Stobie poles (steel + concrete) in South Australia, rusty holey metal in Northern Territory, green-painted bottoms in Western Australia, olive-green possum guards in Tasmania, black patch with white numbers around Brisbane, three big bulbs in Victoria.
+- [poles|medium] About 95% of Australia's concrete poles are in Victoria; a concrete pole on its own already points there.
 ### Regions
 - **South Australia**: Stobie poles almost everywhere in Adelaide.
 - **Northern Territory**: Rusty metal holey poles.

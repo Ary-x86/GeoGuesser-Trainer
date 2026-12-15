@@ -28,8 +28,8 @@ def add(code, section, line):
         block = block[:conf] + ins + block[conf:] if conf != -1 else block.rstrip("\n") + ins + "\n"
     f.write_text(s[:a] + block + s[b:])
 
-def region(code, name, text): add(code, "Regions", f"- **{name}**: {text}")
-def clue(code, cat, strength, text): add(code, "Clues", f"- [{cat}|{strength}] {text}")
+def region(code, name, text, meta=False): add(code, "Regions", f"- **{name}**{' [meta]' if meta else ''}: {text}")
+def clue(code, cat, strength, text, meta=False): add(code, "Clues", f"- [{cat}|{strength}{'|meta' if meta else ''}] {text}")
 
 if __name__ == "__main__":
     region("TH", "Amnat Charoen (northeast)", "Concrete fences with holes along the road.")
