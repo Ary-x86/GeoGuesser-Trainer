@@ -9,7 +9,7 @@ let maps: RefMap[] = [];
 const SCRIPT_COLORS: Record<string, string> = {
   Latin: "#6fa8dc", Cyrillic: "#e06666", Arabic: "#93c47d", Chinese: "#f6b26b", Greek: "#8e7cc3", Hebrew: "#76a5af",
   Thai: "#c27ba0", Lao: "#ffb3c1", Khmer: "#6a5cff", Hangul: "#8ef0c8", Japanese: "#e03bd6", Devanagari: "#ffd966",
-  Bengali: "#b45f06", Tamil: "#a64d79", Sinhala: "#cc0000", Tibetan: "#ff9900", Georgian: "#9fc5e8",
+  Bengali: "#b45f06", Tamil: "#a64d79", Telugu: "#45818e", Sinhala: "#cc0000", Tibetan: "#ff9900", Georgian: "#9fc5e8",
 };
 
 /** Maps derived from the country notes themselves: writing system and hemisphere. */

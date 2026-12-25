@@ -159,7 +159,7 @@ function stopQuestion(p: PhotoSpec) {
 
 const SCRIPT_FAMILIES = [
   ["thai", "lao", "khmer", "tibetan"],
-  ["devanagari", "bengali", "tamil", "sinhala", "tibetan"],
+  ["devanagari", "bengali", "tamil", "telugu", "sinhala", "tibetan"],
   ["chinese", "japanese", "hangul"],
   ["cyrillic", "greek", "georgian", "latin"],
   ["arabic", "hebrew"],

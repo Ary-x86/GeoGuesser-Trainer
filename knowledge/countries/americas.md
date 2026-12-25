@@ -26,6 +26,10 @@ summary: Huge and empty: pampas, Chaco, Patagonia and the Andes. Black plates wi
 - **Chubut**: Welsh words on signs mark the old Welsh colony.
 - **Misiones**: Very red soil with green forest, unlike the rest of the country.
 - **Patagonia (roadside)**: Tiny dark bushes and yellow grass on stony ground, with spindly, poorly kept wooden fences.
+- **Entre Ríos**: Tall yatay palms with arching, feathery leaves, scattered over green pasture. They also grow just across the river in western Uruguay.
+- **Mendoza**: Vineyards with a wall of huge mountains to the west.
+- **Northwest (power lines)**: Grey clumps of ball moss growing on the power lines themselves, with green hills behind.
+- **Northwest (cactus)**: Cardón cactus: shorter and fatter than Mexico's, usually with three to five arms.
 ### Confusions
 - UY: Trident poles, white Mercosur plates, double-yellow with dashed white between.
 - CL: White centre lines and hollow squared poles.
@@ -61,9 +65,12 @@ summary: Altiplano, adobe and red brick. Cholitas in bowler hats and cobblestone
 - [poles|medium] Wavy, crooked wooden poles in the lowlands.
 - [architecture|medium] Unfinished red-brick and adobe houses with tin roofs.
 - [car|weak] White Google car (also Chile, Peru).
+- [plates|medium] White plates with blue text.
 ### Regions
 - **Cochabamba**: Big east-west ridge to the north of the valley.
 - **La Paz / El Alto**: City in a canyon at 3,600 m+.
+- **Santa Cruz (paving)**: Streets paved with hexagonal slabs.
+- **Santa Cruz (landscape)**: The only covered region that is really green and flat.
 ### Confusions
 - PE: Yellow-white bollards, black-and-yellow railings.
 - CL: White lines, orange taxi plates.
@@ -89,6 +96,8 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - [other|medium] Avoid guessing deep in the Amazon (also in Colombia, Peru and Bolivia) unless it really looks like rainforest: coverage there is thin.
 - [terrain|strong] Deep red soil on verges, road cuts and dirt roads, most of all in São Paulo state and the south-east.
 - [signs|strong] Phone area codes give the state: 11-19 São Paulo, 21-24 Rio, 31-38 Minas Gerais, 41-46 Paraná, 51-55 Rio Grande do Sul, 62 and 64 Goiás.
+- [architecture|medium] Large see-through mesh satellite dishes on the roofs.
+- [signs|strong] More phone area codes: 27-28 Espírito Santo, 61 Brasília, 65-66 Mato Grosso, 71-77 Bahia, 81-89 the rest of the northeast, 91-99 the Amazon states and Maranhão. Low numbers are south, high ones north.
 ### Regions
 - **São Paulo state**: Sugar cane on red soil.
 - **Sergipe / Alagoas**: Sugar cane on white sandy soil, hillier.
@@ -103,6 +112,16 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - **Tocantins**: Very long grass along the road, with a single support beam on the poles.
 - **Santa Catarina**: Unusually fat concrete poles.
 - **North (roofs)**: Roof tiles with a duck-bill shape.
+- **Rio Grande do Sul (poles)**: More wooden poles than any other state, some with a trident top whose middle prong is higher, as in Uruguay.
+- **Amazonas (poles)**: Green utility poles: rare, but only here.
+- **Roraima (poles)**: Wooden poles with a rounded, cut-off top.
+- **Mato Grosso (poles)**: Pole tops with two knobs and a third one set higher.
+- **Pará (poles)**: Metal coils on the poles, one or three, holding the wires.
+- **São Paulo (poles)**: Round poles; the usual sectioned concrete pole is less common here.
+- **Piauí (Gen 3)** [meta]: Red, rocky soil heaped up along the roadside.
+- **Roraima**: Flat, open grassland with pale green grass and hardly any trees, with mountains far behind.
+- **Pernambuco (coast)**: Hills covered in palms.
+- **Rio Grande do Sul (camera)** [meta]: A camera fault that turns the picture rainbow-coloured or adds purple and pink pixels, mostly in the north of the state.
 ### Confusions
 - PT: Portugal is in Europe with EU plates.
 - NG: Nigerian poles look similar but the setting is West African.
@@ -125,6 +144,8 @@ summary: Looks American, but speed signs say MAXIMUM and distances are in km.
 - [vegetation|medium] Boreal forest, birch and spruce.
 - [signs|medium] Township road numbers in Alberta/Saskatchewan roughly count miles north of the US border.
 - [road_lines|medium] A single unbroken yellow centre line is more common in Canada and Mexico than in the US.
+- [signs|strong] Fuel prices per litre; the US sells by the gallon.
+- [script|strong] British spelling such as 'centre'.
 ### Regions
 - **Quebec**: French only, ARRÊT signs.
 - **Prairies**: Flat grid of gravel roads, grain elevators.
@@ -141,6 +162,19 @@ summary: Looks American, but speed signs say MAXIMUM and distances are in km.
 - **Nunavut and Northwest Territories**: Polar-bear-shaped plates belong to these territories and nowhere else.
 - **New Brunswick**: Pinkish-red soil by the road, stronger still on Prince Edward Island.
 - **Ontario and Quebec**: Ferns under the trees in eastern Canada mean Ontario, Quebec or the Maritimes, not the Prairies. The west coast has a different, larger fern.
+- **Quebec (bollards)**: Very long, thin bollards, often at bridges.
+- **Ontario (snow)** [meta]: Most of Canada's snowy winter coverage is here.
+- **Ontario (guardrails)**: Wooden guardrails, mostly in the west of the province.
+- **Quebec (plates)**: Cars have no front plate; next door in Ontario they do.
+- **Alberta (plates)**: White plates with red text.
+- **Saskatchewan (poles)**: The crossarm sits right at the top of the pole, often with one insulator set off to the side that changes sides from pole to pole.
+- **Prince Edward Island (poles)**: A small white plate on the utility poles.
+- **Ontario (signs)**: Green and white diamond signs near highways.
+- **Quebec (chevrons)**: White chevrons on red. The rest of Canada uses black on yellow.
+- **Saskatchewan (stop signs)**: A white triangle on the side of the wooden post under a stop sign.
+- **Prince Edward Island (verges)**: Neatly mown grass along almost every road.
+- **Northwest Territories**: Very thin, pointed spruces along the road, getting lower and more stunted further north.
+- **Manitoba (birch)**: The most birches of the Prairie provinces. By Yellowknife they are almost gone.
 ### Confusions
 - US: SPEED LIMIT signs, mph, yellow centre lines too.
 - PM: Saint Pierre and Miquelon has long European plates.
@@ -169,6 +203,8 @@ summary: 4,000 km long and 200 km wide. White road lines and hollow squared pole
 - **South (Los Lagos, Aysén)**: Lush, rainy, volcanoes.
 - **North**: White mushroom-shaped insulators, rarely seen in the south.
 - **Around Temuco (Araucanía)**: Signs in Mapudungun, the Mapuche language.
+- **Magallanes (Route 9)**: All-yellow lines on a concrete road under grey skies, for a couple of hundred kilometres.
+- **Santiago to Concepción**: Pine plantations next to eucalyptus.
 ### Confusions
 - AR: Yellow centre lines, black plates.
 - PE: Yellow bollards.
@@ -192,8 +228,13 @@ summary: Green mountains, yellow plates on every car and the Colombian cross.
 - [signs|strong] Signposts painted bright white; Mexico leaves them unpainted.
 - [poles|medium] Round poles, sometimes with one flat side, which can look octagonal. Check the other sides before calling Mexico.
 - [vegetation|weak] Oil palm plantations; in Latin America also in Ecuador, Guatemala and southern Mexico.
+- [infrastructure|medium] Fences made of rough branches, often with live trees growing in the line.
 ### Regions
 - **Antioquia**: Poles painted with black and yellow bands around Medellín.
+- **Valle del Cauca**: Flat sugar cane fields around Cali.
+- **East of the Andes**: Red soil on flat land, which can pass for Brazil.
+- **Between Cali and Bogotá**: Wax palms: extremely tall and thin with a small crown, on green mountain slopes.
+- **Caribbean coast**: Drier than Mexico's green Gulf coast.
 ### Confusions
 - EC: White plates with a coloured top band.
 - PE: Yellow-white bollards, desert coast.
@@ -264,6 +305,7 @@ summary: Straddles the equator. Andes, coast and Amazon, covered by the Google t
 - [poles|medium] Sectioned poles with short sections.
 - [vegetation|medium] Banana plantations with plastic bags over the fruit north of Guayaquil.
 - [sun|medium] Sun nearly overhead around midday.
+- [infrastructure|medium] Concrete drainage ditches on both sides of the road.
 ### Confusions
 - CO: Yellow plates.
 - PE: Yellow-white bollards.
@@ -285,6 +327,7 @@ summary: Volcanoes, colourful houses and chicken buses; the roof rack is visible
 - [terrain|medium] Volcanic highlands; Petén is flat with long straight roads.
 - [car|medium] Silver car with thick black side mirrors (Kyrgyzstan's mirrors are slimmer).
 - [poles|weak] Pole bottoms painted white; with short plates and Spanish that leans Guatemala.
+- [road_lines|medium] Extremely thin road lines.
 ### Confusions
 - MX: Octagonal poles.
 
@@ -307,6 +350,8 @@ summary: Octagonal concrete poles, ALTO signs and topes everywhere.
 - [plates|medium] Short, colourful plates (Ecuador mixes short and long; Brazil only long).
 - [car|strong|meta] A Google car with orange spray-painted patches is only found here.
 - [poles|medium] Insulators that hang down from the crossbar.
+- [bollards|medium] Short, round, black-and-white bollards with a black base.
+- [vehicles|medium] Many American pickups (Ford, Chevrolet), far more than in South America.
 ### Regions
 - **North**: Looks American; desert.
 - **Yucatán**: Flat, scrubby jungle, limestone.
@@ -316,6 +361,12 @@ summary: Octagonal concrete poles, ALTO signs and topes everywhere.
 - **San Luis Potosí and Zacatecas**: Tree yuccas together with prickly pear and cholla or agave.
 - **Michoacán**: Dark roads, reddish soil and very green vegetation.
 - **US border**: Cars without a front plate are normally close to the border.
+- **Sinaloa (plates)**: A red circle in the middle of the plate, a bit like the Japanese flag.
+- **Jalisco (plates)**: Plates in yellow, white and blue.
+- **Yucatán (ground)**: Flat land with low rock walls everywhere and blindingly white soil by the road.
+- **Baja California and western Sonora**: Cardón: a giant cactus with ten or more arms. The saguaro usually has fewer, starting higher up the trunk.
+- **Central highlands**: Only small cacti, a metre or so high; the giant ones belong to the northwest.
+- **Gulf coast**: Fan palms (Sabal mexicana) along the east side, from Tamaulipas to Yucatán. They reach the southern tip of Texas.
 ### Confusions
 - US: STOP signs, mph.
 - GT: Round concrete poles, roof rack.
@@ -334,6 +385,11 @@ summary: Tropical with US-style signs and a big modern capital.
 - [vegetation|medium] Tropical lowlands.
 - [poles|medium] Very tall concrete poles, shared with Costa Rica.
 - [plates|medium] Cars carry no front plate.
+### Regions
+- **East and west (pole markings)**: Markings on the poles run horizontally west of Panama City and vertically east of it.
+- **Panama City, Colón and David (car)** [meta]: A short antenna that points straight at the camera appears only in cities.
+- **Panama City and Colón (roads)**: Highways split by a row of concrete blocks: the only divided roads in the country.
+- **Highway 1 to Santiago**: A ditch runs beside the road on the east-west stretch, but not as far west as David.
 ### Confusions
 - CR: Truck visible in frame.
 
@@ -356,6 +412,8 @@ summary: Desert coast, Andes and jungle. Yellow-white bollards and Peru-only pol
 - [terrain|medium] Flat land is limited to the Piura area, coastal Ica and the plain around Lake Titicaca.
 - [signs|strong] Black-and-white striped signposts.
 - [poles|medium] Round concrete poles; it does not mix in wooden ones the way Argentina does.
+- [infrastructure|strong] Electricity meter boxes with two slits at the top, often blue or bare metal.
+- [signs|medium] Signposts set in blocks of concrete.
 ### Regions
 - **North**: Distinctive dry shrubs along the road.
 - **South (houses)**: Mud-brick houses, less common in Ecuador.
@@ -398,6 +456,7 @@ summary: Huge and varied. Yellow centre lines, mph and SPEED LIMIT signs.
 - [signs|strong] One- and two-digit interstates cross the country: odd numbers run north-south and rise towards the east, even numbers run east-west and rise towards the north. Three digits means a loop or spur near a city.
 - [signs|medium] Interstate mile markers restart at each state line and count up from the south or the west, so a low number means you are near that edge of the state.
 - [other|medium] Most city grids run exactly north-south. A tilted grid narrows the city (central Denver, for example), so check the compass.
+- [signs|medium] A yellow pennant (a triangle lying on its side) marks the start of a no-passing zone.
 ### Regions
 - **Texas**: Very grainy pavement.
 - **Alaska**: Exposed oil pipeline; yellow plates (also NY, NJ).
@@ -456,6 +515,33 @@ summary: Huge and varied. Yellow centre lines, mph and SPEED LIMIT signs.
 - **Alaska (plants)**: Pink fireweed along the roads; common all around the Arctic Circle.
 - **Rocky Mountains (Utah, Colorado)**: Quaking aspen: pale, birch-like trunks in open groves at altitude. Birch needs the damp north and east.
 - **Mississippi Delta**: Cotton fields with white bolls in autumn, near the river.
+- **Ohio (plates)**: Red along the top edge of the plate.
+- **Oregon (plates)**: A green fir tree in the middle, visible as a green mark through the blur.
+- **Michigan (plates)**: Blue along the bottom edge of the plate.
+- **Southern Idaho**: Very dark volcanic soil and rock. It need not be Hawaii.
+- **Northern Minnesota and Wisconsin**: Tamarack (a larch: light grass-green in summer, yellow in autumn) with aspen on flat land. Maine, Vermont and New Hampshire have the same trees but hills behind them.
+- **Mojave Desert**: Joshua trees: spiky, branching yuccas in southeastern California and southern Nevada. Together with a saguaro you are where the two ranges meet, in western Arizona.
+- **New Mexico**: Only small cacti, such as barrel cactus. No saguaros.
+- **Central Valley foothills (California)**: Gray pine: thin, wispy pines with silvery grey needles, next to big spreading valley oaks. They grow only on the slopes around the valley.
+- **West Texas and New Mexico**: Honey mesquite growing together with creosote.
+- **Central and southern Texas**: Prickly pear under honey mesquite. South of San Antonio acacias join in; towards Dallas you see more live oaks and other broadleaf trees.
+- **Southeast coast (saw palmetto)**: Saw palmetto: fan leaves in low, sprawling clumps under pines, from South Carolina round Florida to Mississippi. The similar pine woods of east Texas and Arkansas do not have it.
+- **Appalachians (Virginia pine)**: Virginia pine: small and scruffy with very short needles, in stands on rocky roadsides. Missing from the Ozarks.
+- **Appalachians (tulip tree)**: Tulip tree: big light green leaves with four points. Kentucky, Tennessee, West Virginia, northern Georgia and Alabama; it suggests east of the Mississippi.
+- **Kentucky, West Virginia and southern Ohio**: Mixed broadleaf forest with hardly any pines. Pines increase both to the south and to the north.
+- **California (manzanita)**: Manzanita: a shrub with smooth, dark red branches, around San Francisco and on the Central Valley slopes.
+- **Texas Hill Country**: Ashe juniper, dark and bushy, together with spreading live oaks around Austin and San Antonio.
+- **Texas Hill Country and Florida (ball moss)**: Ball moss: grey-green tufts sitting on branches and wires. Unlike hanging Spanish moss it is almost only Texas (not Dallas, too cold) and Florida.
+- **Northern Idaho and western Montana**: Western larch: yellow speckles on dark mountain slopes in autumn, lighter green in summer. Also the dry east side of the Cascades; never Colorado or Wyoming.
+- **Pacific Northwest (redcedar)**: Western redcedar: tall, with flat, drooping, fern-like foliage. Also in northern Idaho.
+- **California-Arizona border desert**: Smoke tree: a spiny tree so pale grey it looks like smoke, standing in dry washes.
+- **Deep South**: Wide live oaks arching over the road, hung with Spanish moss. It needs warmth and damp air, so stay near the Gulf or the Atlantic.
+- **Louisiana, Gulf coast and Florida**: Resurrection fern: small ferns covering the top of live oak branches, brown when dry and green after rain.
+- **Louisiana (dwarf palmetto)**: Dwarf palmetto: fan leaves straight from the ground in swampy forest under cypress and oak.
+- **Louisiana and southern swamps**: Bald cypress: a swollen trunk standing in water with knobbly 'knees' around it; feathery light green needles that fall in winter.
+- **New England and Appalachians (hemlock)**: Eastern hemlock: a dark, soft conifer whose new branch tips are much lighter green.
+- **Pacific Northwest (maple)**: Bigleaf maple: the largest leaves of any maple, on broad, mossy trees.
+- **Pacific Northwest (sword fern)**: Western sword fern: upright rings of dark, stiff fronds covering the forest floor. Only along the Pacific side, with a little in northern Idaho.
 ### Confusions
 - CA: MAXIMUM signs, km/h.
 - MX: ALTO signs, octagonal poles.
@@ -478,8 +564,12 @@ summary: Flat green pasture, trident poles and a quiet coastline.
 - [bollards|medium] Australian-style bollards turn up here too, so check the driving side.
 - [signs|strong] Thick wooden signposts painted white; Argentina does not paint them.
 - [terrain|medium] Rolling grassland with low green bushes and a slightly red road.
+- [infrastructure|strong] Guardrail ends bend back into a C; Argentina's do not.
+- [vegetation|medium] Flat, very green pasture with a clump of trees in almost every field and cows underneath.
+- [vegetation|medium] Large eucalyptus plantations.
 ### Regions
 - **Southeast coast**: Many palms beside reddish roads.
+- **North**: Dark bird nests on top of the utility poles, as in southernmost Brazil.
 ### Confusions
 - AR: Black plates, alternating hangers.
 

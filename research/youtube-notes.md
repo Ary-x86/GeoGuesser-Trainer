@@ -558,3 +558,80 @@ How the tips were checked:
 - Where a tip has a picture, the place revealed at the end of the round was compared with the country of the tip. Tips that turned out to describe another place were moved or removed.
 - 125 pictures in `knowledge/photos.json` are cropped frames from these videos.
 - 24 starter locations (`tip-…` in `knowledge/seeds.json`) show one of these tips on Street View. The Florida pole and the Georgia reflectors are the exact spots from "1 Tip For Every US State on Geoguessr"; the others are places where the same thing is clearly visible.
+
+## zi8gzag, second batch — 55 more videos, many from 2022 to 2024
+
+Older videos were read for things that do not age: plants, poles, signs, plates and road paint. Claims about which areas have coverage or which camera was used were left out when they could be out of date.
+
+| Video | Title | Countries |
+| --- | --- | --- |
+| [kiO8yFOE2wM](https://www.youtube.com/watch?v=kiO8yFOE2wM) | A Professional Botanist Challenged me to beat his Plant-based Maps | AR, MX, US |
+| [axDdsqqAUfI](https://www.youtube.com/watch?v=axDdsqqAUfI) | Botanist Exposes UNKNOWN Vegetation Clues in Geoguessr!! | AR, AU, CO, ID, MX, US |
+| [LxWFy5o3dDg](https://www.youtube.com/watch?v=LxWFy5o3dDg) | Geoguessr Tips: Guide to European Utility Poles | LT, RU |
+| [Tyec6VhisuM](https://www.youtube.com/watch?v=Tyec6VhisuM) | 13 Most Unique Regions You NEED to Know on Geoguessr | BO, BR, CA, ID, KE, MX, PT, SK |
+| [LqIZAEDr2b0](https://www.youtube.com/watch?v=LqIZAEDr2b0) | 35 Tips and Metas That ONLY Pros Know | AU, BR, CA, CO, KE, MN, MX, RU, TR, UA, ZA |
+| [D4Po4N-LJSw](https://www.youtube.com/watch?v=D4Po4N-LJSw) | 15 Geoguessr Tips and Metas That Will Boost Your Scores | AU, BR, CA, SK, TR, UY |
+| [iM8lwfb01lE](https://www.youtube.com/watch?v=iM8lwfb01lE) | 20 Quick Tips to ELEVATE Your Geoguessr Level | BR, CA, CZ, FI, IT, JP, KR, ME, RS, TN |
+| [vMV4vkhsJnw](https://www.youtube.com/watch?v=vMV4vkhsJnw) | 14 Cheeky Geoguessr Tips to DECIMATE Your Opponents With | AU, GB, ID, IE, RU |
+| [hJnoeYt-HFE](https://www.youtube.com/watch?v=hJnoeYt-HFE) | 15 Best Tips for Beginner Geoguessr Players (Part 2) | ID, KE, MY, UY |
+| [QAk18C6mmds](https://www.youtube.com/watch?v=QAk18C6mmds) | 1 Tip for EVERY Country on Geoguessr (Part 2) | AT, BT, CH, CZ, FR, GB, GR, HK, IN, IT, JO, JP, KG, KR, LK, MN, PS, PT, QA, RS, RU, SK, UA |
+| [dhwl3GwSKFk](https://www.youtube.com/watch?v=dhwl3GwSKFk) | 1 Tip for EVERY Country in the World on Geoguessr | AR, BR, CA, GH, KE, MX, MY, NZ, PE, PH, SG, TN |
+| [AZtn_br1xAE](https://www.youtube.com/watch?v=AZtn_br1xAE) | Geoguessr Pro Gives 1 Tip for EVERY Country in Europe | CH, ES, FI, IE, LU, NO, PT, RU, SK, UA |
+| [Nw2kMaqUQIQ](https://www.youtube.com/watch?v=Nw2kMaqUQIQ) | 50 QUICK TIPS for Geoguessr (Part 1) | FO, GB, ID, LK, PH |
+| [jYtFcyMqiUQ](https://www.youtube.com/watch?v=jYtFcyMqiUQ) | 50 QUICK TIPS for Geoguessr (Part 2) | AU, CA, CL, ID, MY, SK, TW |
+| [eb7C065nUtc](https://www.youtube.com/watch?v=eb7C065nUtc) | Tips and Tricks For Russia on Geoguessr + Gameplay (feat. Alok) | RU |
+| [Tnf27x-d1gc](https://www.youtube.com/watch?v=Tnf27x-d1gc) | Why Is Brazil Geoguessr's Most HATED Country!? Time To Improve | BR |
+| [BrdK4mNpP4Q](https://www.youtube.com/watch?v=BrdK4mNpP4Q) | Is the Philippines Geoguessr's HARDEST Country?? | PH |
+| [4i8ssXj_atw](https://www.youtube.com/watch?v=4i8ssXj_atw) | Why INDIA is my Favorite Country on Geoguessr | IN |
+| [3KSsNoeen_U](https://www.youtube.com/watch?v=3KSsNoeen_U) | Tips and Metas for Geoguessr's NEWEST Country!! (feat. Duskden2) | IN |
+| [soivPL9Z1dM](https://www.youtube.com/watch?v=soivPL9Z1dM) | I Learned Geoguessr’s NEWEST Country for the World Cup | PA, QA |
+| [OtFtelzrQ5k](https://www.youtube.com/watch?v=OtFtelzrQ5k) | Trying Kazakhstan on Geoguessr for the FIRST TIME! | KZ |
+| [qgKRCHGuvTI](https://www.youtube.com/watch?v=qgKRCHGuvTI) | Australia Tips and Hints For Geoguessr - Definitive Edition 🇦🇺 | AU |
+| [KHKKa_-arv0](https://www.youtube.com/watch?v=KHKKa_-arv0) | SOUTH AFRICA Beginner's Guide: Geoguessr | SZ, ZA |
+| [GRF70Q4gv6M](https://www.youtube.com/watch?v=GRF70Q4gv6M) | Why is CHILE the Perfect Geoguessr Country? | CL |
+| [6xzQCunQ20c](https://www.youtube.com/watch?v=6xzQCunQ20c) | You Must Practice This Country to Improve at Geoguessr | RU |
+| [HgV-rzjZ4yQ](https://www.youtube.com/watch?v=HgV-rzjZ4yQ) | The Ultimate Geoguessr Bollards Tierlist! | FO, KH, MN, MX |
+| [1e0_pIcPMFk](https://www.youtube.com/watch?v=1e0_pIcPMFk) | Geoguessr Pro Attempts the ULTIMATE Geoguessr Meta Quiz!! | KH, SG |
+| [AjSu6YY3iNY](https://www.youtube.com/watch?v=AjSu6YY3iNY) | How Good is zi8gzag at Geoguessr WITHOUT Metas?? | LK |
+| [TjY8dXn0-Vo](https://www.youtube.com/watch?v=TjY8dXn0-Vo) | Attempting a Geoguessr World Record Without Car Meta | NO |
+| [P18WJSADjl0](https://www.youtube.com/watch?v=P18WJSADjl0) | 2 Geoguessr Pro Players Explain their ENTIRE Thought Process (feat. Radu) | BW, CA, CO, DE, GT, ID, JP, NZ, RO, RU, SZ, TR, UA |
+| [kqpnLUjf0R0](https://www.youtube.com/watch?v=kqpnLUjf0R0) | Geoguessr Pros Describe Their Thought Processes (World Record Attempts) | SZ |
+| [qworuwS-6Ho](https://www.youtube.com/watch?v=qworuwS-6Ho) | IMPROVE at Geoguessr Quickly with These Tips!! Pro Coaching | BR, ID, IT, MY, PH |
+| [KK9FvXKjdDc](https://www.youtube.com/watch?v=KK9FvXKjdDc) | Pro Geoguessr Player Coaches a Gold Division (tips and tricks) | BR, JP, NZ, PH, UY |
+| [sxX9nkvpGPg](https://www.youtube.com/watch?v=sxX9nkvpGPg) | Coaching a Gold Division Player Until He Gets 24,000 Points!! | CO, IT, PE, TR |
+| [5Cg_C-tHxPI](https://www.youtube.com/watch?v=5Cg_C-tHxPI) | Geoguessr Pro Coaches YOU! (Play Along) | CL, MX, NZ |
+| [UUQgNYM2wQ0](https://www.youtube.com/watch?v=UUQgNYM2wQ0) | Your Geoguessr Skills Will Improve By Watching This Video! (PLAY ALONG) | BR, LU, MX, NZ, PH, SZ, TR |
+| [1gGScSrpAx8](https://www.youtube.com/watch?v=1gGScSrpAx8) | IMPROVE Your Geoguessr Skills With This Video (Play Along) | LU |
+| [R7BYDW4wqLg](https://www.youtube.com/watch?v=R7BYDW4wqLg) | This Video Will IMPROVE Your Geoguessr Skills: In-Depth Round Analyses with Play Along! | CO, ID, MK, RU, ZA |
+| [3BNuPjWxcFg](https://www.youtube.com/watch?v=3BNuPjWxcFg) | IMPROVE Your Geoguessr Skills with This Video: In-depth Round Explanations | RU, US |
+| [VXVsmWCzhEk](https://www.youtube.com/watch?v=VXVsmWCzhEk) | Tips For Getting Insane Guesses on Geoguessr (Play Along) | AU, CH, NZ |
+| [y32OZU6MMRA](https://www.youtube.com/watch?v=y32OZU6MMRA) | My Best Ever Country Streak!! Explaining How I Did It! | AL, BO, BR, CA, CZ, MY, TR |
+| [6y3l7oEnF9Y](https://www.youtube.com/watch?v=6y3l7oEnF9Y) | Epic USA vs Canada 50/50 Map (feat. Chicago Geographer) | CA, US |
+| [oauieF1WDE4](https://www.youtube.com/watch?v=oauieF1WDE4) | Unbelievably Good South America Streak With an Expert (feat. Daiiono) | BR, EC, UY |
+| [mPHGHU_uyNM](https://www.youtube.com/watch?v=mPHGHU_uyNM) | THE WORLDS BEST RUSSIA PLAYER CHALLENGED ME TO A DUEL | RU |
+| [s7inyWaO0Tw](https://www.youtube.com/watch?v=s7inyWaO0Tw) | "You Can't Guess Indonesia" - Hardcore Geoguessr Duels | BO |
+| [DG7Oe6LqPvY](https://www.youtube.com/watch?v=DG7Oe6LqPvY) | zi8gzag and lennli explore georgia | GE |
+| [9zHLlzj5krs](https://www.youtube.com/watch?v=9zHLlzj5krs) | Geoguessr Pro Visits Armenia IRL | GE |
+| [AFTNudiAtWs](https://www.youtube.com/watch?v=AFTNudiAtWs) | Geoguessr: The Humble Stobie Pole and Where to Find it | AU |
+| [BAZoBU5DDgQ](https://www.youtube.com/watch?v=BAZoBU5DDgQ) | The Geoguessr Iceberg Explained | CA, JP, PL, RU, US |
+| [EpCohic4U1U](https://www.youtube.com/watch?v=EpCohic4U1U) | Kazakhstan BAIT MAPS Lennli VS zi8gzag (Impossible) | KZ |
+
+Also read, nothing new added from them: wCNzHACIDxU, oNCWEUOF2Qg, leZtMR3yf40, vThwV4guvxs, RdpTwo6YPuY.
+
+Most useful: "Professional botanist" (kiO8yFOE2wM, axDdsqqAUfI) for North American plants, LxWFy5o3dDg for European poles, qgKRCHGuvTI for Australia state by state, and the duel with a Russia expert (mPHGHU_uyNM).
+
+Said in a video but left out or corrected, because it does not hold up:
+
+- "Bamboo is not native to South America": it is; many species grow wild there.
+- Area code 41 for Brasília: 41 is Curitiba in Paraná, Brasília is 61.
+- Red roof tiles in "eastern Honshu": it is the west, around Hiroshima and Shimane.
+- Indonesia as the only Asian country with front plates on motorbikes: true for Southeast Asia, not for India.
+- Big palms only in western Uruguay: the palm groves of Rocha are in the east.
+- Stripe counts on Finnish and Swedish crossing signs: sources disagree, so not added.
+- Quebec's white-on-red chevrons were checked and are right.
+
+Pictures and links from this batch:
+
+- 122 more cropped frames in `knowledge/photos.json`, and 18 Street View pictures of the same kind of plants and details taken at the example locations. Every place was compared with the reveal; a slate roof offered as Luxembourg turned out to be in Belgium and was dropped.
+- 22 new example locations in `knowledge/seeds.json`, checked by eye in four directions.
+- The new videos also explain older tips: with those, 1,160 of the 1,505 tips now open the right moment in a video.

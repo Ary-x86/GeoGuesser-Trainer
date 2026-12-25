@@ -19,6 +19,7 @@ summary: Flat, dry savanna with left traffic, yellow edge lines and tall dark wo
 - **North**: Sandy roadsides; palms around Nata.
 - **West**: Soft, deep sand beside the road.
 - **Maun and the north**: Palm trees, rare elsewhere in the country.
+- **East and west (soil)**: Red soil in the east, paler and sandier ground in the west.
 ### Confusions
 - ZA: More varied terrain, walls and gates, green signs.
 - NA: White truck; even drier with German place names.
@@ -54,6 +55,8 @@ summary: West African, English-speaking, right-hand traffic. The black tape on t
 - [terrain|medium] Green and hilly around Kumasi; drier savanna near Accra.
 - [car|weak] Newer coverage: grey or white pickup with a small antenna.
 - [car|medium] The tape sits on the front-right of the rack; the only other place with tape is Réunion.
+### Regions
+- **West and southwest** [meta]: A white Google car; the rest of the country is usually silver.
 ### Confusions
 - NG: Police escort car; Brazil-like sectioned poles.
 - SN: Blue plates, French text.
@@ -78,6 +81,8 @@ summary: East Africa: left traffic, red dirt, the snorkel on the truck and yello
 - **Mombasa coast**: Palms, thatch roofs, hot and humid.
 - **Rift Valley**: Dry escarpments and acacia.
 - **A3 road** [meta]: Three smudges on the camera lens.
+- **Around Nairobi** [meta]: Masking tape on the left side of the Google car, not seen in the far west.
+- **South coast (soil)**: White soil and tall, thin palms, unlike the red ground around Nairobi.
 ### Confusions
 - UG: White truck without roof rack, very red unpaved roads.
 - TZ: Only Kilimanjaro and Gombe.
@@ -234,12 +239,19 @@ summary: Left traffic with yellow edge lines and white centre lines, walls with 
 - [signs|medium] Thin red signs with a white chevron are scattered along roads; Australia has none.
 - [car|weak|meta] The Gen 4 car with a bright blue tab at the back, otherwise a European car, also drives South Africa.
 - [car|medium|meta] The small camera is used here but not in the neighbouring countries.
+- [bollards|medium] Hardly any roadside bollards at all.
+- [signs|strong] Warning signs are European-style red triangles, and speed limits are plain round signs. Australia uses yellow diamonds and square plates.
+- [vehicles|medium] White minibus taxis everywhere, often with the national flag or its colours on the side.
+- [vegetation|weak] Eucalyptus grows widely, so it does not prove Australia.
 ### Regions
 - **Western Cape**: Mountains, fynbos, vineyards, Cape Dutch houses.
 - **KwaZulu-Natal**: Green rolling hills, sugar cane.
 - **Karoo**: Semi-desert scrub.
 - **KwaZulu-Natal (signs)**: Zulu next to English on signs.
 - **West of Johannesburg**: Very dry, golden grassland on a high plain.
+- **Plates through the blur**: Green tint: Northern Cape, North West, Free State or Eastern Cape. Blue tint: Gauteng (Johannesburg, Pretoria). Plain black on white: Cape Town.
+- **KwaZulu-Natal (poles)**: A trident pole top without the A-frame.
+- **Johannesburg and Pretoria**: Security-company plaques on the high garden walls.
 ### Confusions
 - AU: White lines, Australian bollards; similar vegetation.
 - BW: Flat and dry with less infrastructure.
@@ -257,8 +269,10 @@ summary: Small, hilly and golden-grassed with side-mounted insulators on wooden 
 - [vegetation|strong] Golden grass on rolling hills.
 - [poles|medium] Dark wooden poles, rarely with T-bars; insulators on side nibs.
 - [architecture|weak] Gated wealthy estates.
+- [signs|strong] Main roads are numbered MR, such as MR3; South Africa uses N and R.
 ### Regions
 - **MR8**: A long ridge runs along the east side of the road.
+- **Along the South African border**: Pine plantations and long grass on big hills.
 ### Confusions
 - ZA: Many T-bar poles and walls everywhere.
 - LS: Treeless table mountains.
@@ -281,6 +295,8 @@ summary: North African, French-influenced, with black plates and a follow car.
 ### Regions
 - **North (Tunis to Hammamet)** [meta]: Olive-green follow car.
 - **Sfax and Gabès**: Olive groves in wide, regular rows on dry ground.
+- **Sfax and Gabès (car)** [meta]: The follow car has a map in the front window.
+- **Djerba** [meta]: A Mercedes police car sometimes follows.
 ### Confusions
 - SN: Blue plates, no follow car.
 

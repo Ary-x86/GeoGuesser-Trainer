@@ -3052,5 +3052,1010 @@
     "match": "Saguaro, the tall cactus"
    }
   ]
+ },
+ {
+  "id": "tip-ar-yatay",
+  "country": "AR",
+  "title": "Palms at El Palmar, Entre Ríos",
+  "lat": -31.868826,
+  "lng": -58.245792,
+  "panoId": "MOn8cfu7QLnSJeP_XvkXNw",
+  "heading": 249,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Tall palms standing in open grassland: yatay palms, and that means Entre Ríos.",
+  "notes": [
+   "Yatay palms have a tall bare trunk and a small, ragged crown, and they stand scattered or in groups over pasture rather than in a jungle.",
+   "In Argentina they grow almost only here and in a corner of Santa Fe. Western Uruguay, across the river, has them too, so check for other clues.",
+   "The young palms by the road show the same grey-green, arching leaves at ground level."
+  ],
+  "lookFor": [
+   "Bare trunks with small crowns",
+   "Open green grassland",
+   "Pale dirt road"
+  ],
+  "shots": [
+   {
+    "heading": 249,
+    "pitch": -1,
+    "fov": 90,
+    "note": "A group of yatay palms above the grass"
+   },
+   {
+    "heading": 69,
+    "pitch": 0,
+    "fov": 90,
+    "note": "More palms along the horizon, a young one beside the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AR",
+    "match": "Tall yatay palms with arching"
+   }
+  ]
+ },
+ {
+  "id": "tip-au-boab",
+  "country": "AU",
+  "title": "Boab in Derby, Western Australia",
+  "lat": -17.304492,
+  "lng": 123.631768,
+  "panoId": "xmNa85ojLmcJNaiqyrtP-Q",
+  "heading": 35,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "A trunk like a bottle and a small crown: this is a boab, so you are in the far northwest.",
+  "notes": [
+   "Boabs are Australia's only baobabs. They are shorter than the African ones, and young trees like this one already have the thick, tapering trunk.",
+   "They grow in the Kimberley and the west of the Northern Territory and nowhere else in the country.",
+   "The deep orange dirt on the verges and even on the tarmac fits the tropical northwest."
+  ],
+  "lookFor": [
+   "Fat trunk that narrows upwards",
+   "Orange-red dirt",
+   "White dashed centre line, traffic on the left"
+  ],
+  "shots": [
+   {
+    "heading": 35,
+    "pitch": -2,
+    "fov": 90,
+    "note": "Young boab on the grass strip"
+   },
+   {
+    "heading": 125,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Wide street stained orange by the soil"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AU",
+    "match": "Boab trees: a fat"
+   }
+  ]
+ },
+ {
+  "id": "tip-au-bottle",
+  "country": "AU",
+  "title": "Bottle tree in Roma, Queensland",
+  "lat": -26.574398,
+  "lng": 148.790512,
+  "panoId": "EWOVwAJCU5NIUBl2jPhu6Q",
+  "heading": 275,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "This trunk swells in the middle: a Queensland bottle tree.",
+  "notes": [
+   "Do not confuse it with the boab: the bottle tree has a smooth dark trunk with a dense green crown and belongs to inland Queensland, not to the northwest.",
+   "Towns such as Roma plant them along the streets, so one tree in a car park already narrows the state.",
+   "The raised wooden house down the street, with its stairs and iron roof, is a Queensland style too."
+  ],
+  "lookFor": [
+   "Swollen, bottle-shaped trunk",
+   "Raised wooden houses",
+   "Wide street with cars parked at an angle"
+  ],
+  "shots": [
+   {
+    "heading": 275,
+    "pitch": -12,
+    "fov": 90,
+    "note": "Bottle tree in the car park"
+   },
+   {
+    "heading": 95,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Raised wooden Queensland house across the street"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AU",
+    "match": "Queensland bottle tree: a smooth"
+   },
+   {
+    "country": "AU",
+    "match": "Wooden houses raised on stilts"
+   }
+  ]
+ },
+ {
+  "id": "tip-bo-hex",
+  "country": "BO",
+  "title": "Hexagonal slabs in Santa Cruz",
+  "lat": -17.76587,
+  "lng": -63.192969,
+  "panoId": "WNKoz_xn0-pGgOXBBEdG8A",
+  "heading": 109,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "roads"
+  ],
+  "headline": "Look down: six-sided paving slabs, and everything around is flat and green.",
+  "notes": [
+   "Santa Cruz paves many side streets and junctions with hexagonal concrete slabs.",
+   "Most of Bolivia that you see in the game is high, dry and brown. This is the exception: tropical lowland with palms and no mountain in sight.",
+   "Together, the paving and the flat greenery separate Santa Cruz from La Paz, Cochabamba and Sucre."
+  ],
+  "lookFor": [
+   "Six-sided paving slabs",
+   "Palms and green verges",
+   "No mountains"
+  ],
+  "shots": [
+   {
+    "heading": 109,
+    "pitch": -31,
+    "fov": 90,
+    "note": "Hexagonal slabs at the junction"
+   },
+   {
+    "heading": 289,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Palms, garden walls and flat land"
+   }
+  ],
+  "tips": [
+   {
+    "country": "BO",
+    "match": "Streets paved with hexagonal slabs"
+   },
+   {
+    "country": "BO",
+    "match": "The only covered region that is really green"
+   }
+  ]
+ },
+ {
+  "id": "tip-br-roraima",
+  "country": "BR",
+  "title": "BR-174 near Pacaraima, Roraima",
+  "lat": 4.272591,
+  "lng": -61.058603,
+  "panoId": "jBaR6Ymj1F97wOvRKL-oeQ",
+  "heading": 186,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "landscape"
+  ],
+  "headline": "Open grassland with mountains behind it, in the far north of the Amazon: Roraima.",
+  "notes": [
+   "Most people expect rainforest this far north. Roraima's savannah is the surprise: grass, low bushes and hardly a tree.",
+   "The hills at the horizon are the edge of the Guiana Highlands, on the border with Venezuela.",
+   "The yellow centre line with white edge lines is standard Brazil, so the landscape has to do the regional work."
+  ],
+  "lookFor": [
+   "Grassland with a few low bushes",
+   "Hills along the horizon",
+   "Yellow centre line, white edges"
+  ],
+  "shots": [
+   {
+    "heading": 186,
+    "pitch": -13,
+    "fov": 90,
+    "note": "Grassland and distant hills"
+   },
+   {
+    "heading": 6,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Road and bushes, the same open country the other way"
+   }
+  ],
+  "tips": [
+   {
+    "country": "BR",
+    "match": "Flat, open grassland with pale green grass"
+   }
+  ]
+ },
+ {
+  "id": "tip-ch-ticino",
+  "country": "CH",
+  "title": "Palms in Muralto, by Locarno",
+  "lat": 46.173093,
+  "lng": 8.807105,
+  "panoId": "N77NsuZHGDGeIeDmIo1fdw",
+  "heading": 211,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "plants",
+   "architecture"
+  ],
+  "headline": "Palm trees and an orange Italian-looking house, but the road furniture is Swiss.",
+  "notes": [
+   "Ticino, the Italian-speaking south, is the one part of Switzerland with palms along the streets.",
+   "The yellow zebra crossing gives the country away: Switzerland paints them yellow, Italy white.",
+   "So the picture says Italy and the paint says Switzerland. That combination is Ticino."
+  ],
+  "lookFor": [
+   "Palms between the houses",
+   "Orange plaster with a flat tiled roof",
+   "Yellow zebra crossing"
+  ],
+  "shots": [
+   {
+    "heading": 211,
+    "pitch": 4,
+    "fov": 90,
+    "note": "Palms beside an orange apartment house"
+   },
+   {
+    "heading": 31,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Yellow Swiss zebra crossing at the roundabout"
+   }
+  ],
+  "tips": [
+   {
+    "country": "CH",
+    "match": "Palm trees and pink or red Italian-looking houses"
+   }
+  ]
+ },
+ {
+  "id": "tip-cl-route9",
+  "country": "CL",
+  "title": "Ruta 9 in Magallanes",
+  "lat": -52.598157,
+  "lng": -71.197729,
+  "panoId": "UF3d1rGhGJVc6_80Cpz8og",
+  "heading": 270,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "roads"
+  ],
+  "headline": "Every line is yellow, the road is concrete and the sky is grey: Route 9 in Chile's far south.",
+  "notes": [
+   "Chile normally paints everything white. On this road in the deep south the centre and the edges are both yellow.",
+   "Pale concrete slabs with dark joints run for a couple of hundred kilometres between Punta Arenas and Puerto Natales.",
+   "Low scrub, no trees to speak of and heavy cloud complete the picture."
+  ],
+  "lookFor": [
+   "Yellow centre and edge lines",
+   "Concrete slabs with dark joints",
+   "Windswept grass and low bushes"
+  ],
+  "shots": [
+   {
+    "heading": 270,
+    "pitch": -20,
+    "fov": 90,
+    "note": "All-yellow lines on pale concrete"
+   },
+   {
+    "heading": 90,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same road over bare, windy hills"
+   }
+  ],
+  "tips": [
+   {
+    "country": "CL",
+    "match": "All-yellow lines on a concrete road"
+   }
+  ]
+ },
+ {
+  "id": "tip-cz-prague",
+  "country": "CZ",
+  "title": "Budečská, Prague 2",
+  "lat": 50.075486,
+  "lng": 14.442002,
+  "panoId": "WZNCNjVs8qcSuvA8lHcmlA",
+  "heading": 244,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs"
+  ],
+  "headline": "The red street sign does not only name the street, it names the city and the district.",
+  "notes": [
+   "Prague's street signs are red with white letters: the street on top, then the quarter and 'Praha' with a number below.",
+   "The number is the district, so the sign puts you within a few kilometres.",
+   "Tall cream-coloured apartment houses with decorated fronts are typical for the inner districts."
+  ],
+  "lookFor": [
+   "Red sign with white letters",
+   "'Praha' and a number in the small line",
+   "Decorated apartment houses"
+  ],
+  "shots": [
+   {
+    "heading": 244,
+    "pitch": 6,
+    "fov": 30,
+    "note": "Red street sign: Budečská, Praha 2"
+   },
+   {
+    "heading": 244,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The corner house it hangs on"
+   }
+  ],
+  "tips": [
+   {
+    "country": "CZ",
+    "match": "Big red street signs with Praha"
+   }
+  ]
+ },
+ {
+  "id": "tip-de-slate",
+  "country": "DE",
+  "title": "Slate house in Steinach, Thuringia",
+  "lat": 50.432933,
+  "lng": 11.157485,
+  "panoId": "-cqzet3-FH0WnldvAwCjJQ",
+  "heading": 123,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "architecture"
+  ],
+  "headline": "This house wears its roof on its walls: slate from top to bottom.",
+  "notes": [
+   "In the hills across central Germany, from the Sauerland to the Ore Mountains, walls are covered in small dark slates against the weather.",
+   "The slate was quarried nearby, and in the Thuringian hills whole streets are dark grey.",
+   "North German brick or Bavarian white plaster with wooden balconies would send you elsewhere."
+  ],
+  "lookFor": [
+   "Dark slate on the walls",
+   "Steep gables",
+   "Wooded hills behind the town"
+  ],
+  "shots": [
+   {
+    "heading": 123,
+    "pitch": 2,
+    "fov": 90,
+    "note": "House covered in dark slate"
+   },
+   {
+    "heading": 33,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Brick and slate side by side in the same street"
+   }
+  ],
+  "tips": [
+   {
+    "country": "DE",
+    "match": "Houses covered in small dark grey slates"
+   }
+  ]
+ },
+ {
+  "id": "tip-fr-basque-house",
+  "country": "FR",
+  "title": "Red shutters in Ainhoa",
+  "lat": 43.306883,
+  "lng": -1.499708,
+  "panoId": "cFNpIDIhljOlvfpY1eCYGA",
+  "heading": 243,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "architecture"
+  ],
+  "headline": "White walls with dark red shutters and woodwork: a Basque house.",
+  "notes": [
+   "Basque villages keep to two colours: white plaster and red (sometimes green) for shutters, doors and beams.",
+   "Green, rounded hills at the foot of the Pyrenees fit the picture.",
+   "The same houses stand across the border in Spain, so use road signs and plates to pick the country."
+  ],
+  "lookFor": [
+   "Dark red shutters",
+   "White plaster",
+   "Low-pitched tiled roof"
+  ],
+  "shots": [
+   {
+    "heading": 243,
+    "pitch": 0,
+    "fov": 90,
+    "note": "White house with red shutters"
+   },
+   {
+    "heading": 63,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Lane towards the village"
+   }
+  ],
+  "tips": [
+   {
+    "country": "FR",
+    "match": "White houses with dark red beams and shutters"
+   }
+  ]
+ },
+ {
+  "id": "tip-hk-towers",
+  "country": "HK",
+  "title": "Towers in Tseung Kwan O",
+  "lat": 22.30888,
+  "lng": 114.263513,
+  "panoId": "8ftfAGw2mOi2kafLqDfV_g",
+  "heading": 116,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "architecture"
+  ],
+  "headline": "Row after row of towers with forty or more floors: Hong Kong.",
+  "notes": [
+   "Whole districts consist of slim residential towers that are taller than almost anywhere else in the world.",
+   "They usually stand right in front of steep green hills.",
+   "Traffic keeps left and the double yellow lines along the kerb are British, which rules out mainland China and Taiwan."
+  ],
+  "lookFor": [
+   "Slim towers in tight rows",
+   "Left-hand traffic",
+   "Double yellow lines at the kerb"
+  ],
+  "shots": [
+   {
+    "heading": 116,
+    "pitch": 13,
+    "fov": 90,
+    "note": "A row of residential towers"
+   },
+   {
+    "heading": 206,
+    "pitch": 0,
+    "fov": 90,
+    "note": "More towers behind the shopping centre"
+   }
+  ],
+  "tips": [
+   {
+    "country": "HK",
+    "match": "Residential towers taller than almost anywhere"
+   }
+  ]
+ },
+ {
+  "id": "tip-mx-cardon",
+  "country": "MX",
+  "title": "Cardón cactus at Cataviña",
+  "lat": 29.72984,
+  "lng": -114.72021,
+  "panoId": "yUG_-0LzC_X1GAXlwkfkIQ",
+  "heading": 41,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "A cactus this big with this many arms is a cardón, and that means Baja California.",
+  "notes": [
+   "The cardón branches low and grows many upright arms. The saguaro of Arizona and Sonora has fewer, and they start higher up.",
+   "It covers the Baja California peninsula and a strip of coastal Sonora. It does not grow in the United States.",
+   "Sandy ground, round boulders and a thin road with a yellow centre line fit the middle of the peninsula."
+  ],
+  "lookFor": [
+   "Many upright arms from low down",
+   "Pale sand and boulders",
+   "Yellow centre line"
+  ],
+  "shots": [
+   {
+    "heading": 41,
+    "pitch": 4,
+    "fov": 90,
+    "note": "Cardón with many arms beside a desert yard"
+   },
+   {
+    "heading": 221,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Single cardón across the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "MX",
+    "match": "Cardón: a giant cactus"
+   }
+  ]
+ },
+ {
+  "id": "tip-nz-norfolk",
+  "country": "NZ",
+  "title": "Marine Parade, Napier",
+  "lat": -39.497005,
+  "lng": 176.918843,
+  "panoId": "6MmJRwzVVGZtdpmkasOF5Q",
+  "heading": 32,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Perfectly even tiers of branches along a seafront: Norfolk pines.",
+  "notes": [
+   "Norfolk pines look almost artificial: a straight trunk with flat, regular layers of branches.",
+   "New Zealand and Australia plant them in rows along the sea, so they say 'coast' before they say which country.",
+   "Look for the second clue, such as bollards, road signs or plates, to choose between the two."
+  ],
+  "lookFor": [
+   "Flat, regular layers of branches",
+   "Trees planted in a row by the sea",
+   "Left-hand traffic, white lines"
+  ],
+  "shots": [
+   {
+    "heading": 32,
+    "pitch": 3,
+    "fov": 90,
+    "note": "Norfolk pines along the seafront"
+   },
+   {
+    "heading": 122,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same trees with the Pacific behind them"
+   }
+  ],
+  "tips": [
+   {
+    "country": "NZ",
+    "match": "Norfolk pines: tall and perfectly symmetrical"
+   }
+  ]
+ },
+ {
+  "id": "tip-nz-hedge",
+  "country": "NZ",
+  "title": "Windbreak at Barrhill, Canterbury",
+  "lat": -43.682659,
+  "lng": 171.839661,
+  "panoId": "SToEL7gtR7FW9Orxbi9RgQ",
+  "heading": 129,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants",
+   "landscape"
+  ],
+  "headline": "Flat land in New Zealand and a wall of conifers beside the field: the Canterbury Plains.",
+  "notes": [
+   "New Zealand is hilly nearly everywhere. A view this flat is a clue by itself.",
+   "Tall, tightly clipped rows of conifers protect the fields from the wind. They line fields all around Christchurch.",
+   "The mountains, if you see them, are a faint line to the west."
+  ],
+  "lookFor": [
+   "Dense, clipped row of conifers",
+   "Flat fields to the horizon",
+   "Wide grass verge with wire fences"
+  ],
+  "shots": [
+   {
+    "heading": 129,
+    "pitch": 2,
+    "fov": 90,
+    "note": "Clipped conifer windbreak"
+   },
+   {
+    "heading": 309,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Completely flat land on the other side"
+   }
+  ],
+  "tips": [
+   {
+    "country": "NZ",
+    "match": "Tall, dense hedges and long rows of trees"
+   },
+   {
+    "country": "NZ",
+    "match": "There is almost always a hill in view"
+   }
+  ]
+ },
+ {
+  "id": "tip-ru-kgd",
+  "country": "RU",
+  "title": "Tree-lined road in Kaliningrad",
+  "lat": 54.628827,
+  "lng": 20.748519,
+  "panoId": "m9-hP9pnUzGlIQKd3bRExQ",
+  "heading": 119,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "plants",
+   "roads"
+  ],
+  "headline": "Old trees stand right at the edge of the tarmac: a Prussian avenue, today in Russia.",
+  "notes": [
+   "The region belonged to Germany until 1945, and its old roads still run between rows of big broadleaf trees.",
+   "Northeastern Poland, once also Prussian, has such avenues as well. In the rest of Russia they are rare.",
+   "There is no birch forest or endless spruce here, which is what most of European Russia would show."
+  ],
+  "lookFor": [
+   "Trunks close to the tarmac on both sides",
+   "Broadleaf trees instead of birch",
+   "Narrow, patched road"
+  ],
+  "shots": [
+   {
+    "heading": 119,
+    "pitch": 8,
+    "fov": 90,
+    "note": "Avenue of old trees"
+   },
+   {
+    "heading": 29,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Village gardens beside the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "RU",
+    "match": "German-looking brick houses and old oaks"
+   }
+  ]
+ },
+ {
+  "id": "tip-sg-road",
+  "country": "SG",
+  "title": "Painted words in Geylang",
+  "lat": 1.312214,
+  "lng": 103.884033,
+  "panoId": "nyvUstuZw0SFaUVvJMH9EA",
+  "heading": 351,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "roads"
+  ],
+  "headline": "The road itself speaks English: AHEAD, with HUMP or SLOW nearby.",
+  "notes": [
+   "Singapore paints whole words on the road in tall white letters, above all in side streets with speed humps.",
+   "Next door in Malaysia the words on signs and roads are mostly Malay, in Indonesia Indonesian.",
+   "Colourful shophouses with shuttered windows and Chinese signs are the old-town look of Singapore."
+  ],
+  "lookFor": [
+   "White English words on the tarmac",
+   "Double yellow lines",
+   "Shophouses with shuttered windows"
+  ],
+  "shots": [
+   {
+    "heading": 351,
+    "pitch": -37,
+    "fov": 90,
+    "note": "AHEAD painted across the lane"
+   },
+   {
+    "heading": 261,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Shophouses with shutters and Chinese lettering"
+   }
+  ],
+  "tips": [
+   {
+    "country": "SG",
+    "match": "English words painted large on the road"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-joshua",
+  "country": "US",
+  "title": "Joshua tree in Yucca Valley",
+  "lat": 34.121976,
+  "lng": -116.439529,
+  "panoId": "XI3goGjMe25_Wm90EBOP4w",
+  "heading": 245,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Shaggy arms ending in spiky tufts: a Joshua tree, so this is the Mojave Desert.",
+  "notes": [
+   "Joshua trees are yuccas, not cacti. They branch like a tree and carry a bundle of stiff leaves at the end of each arm.",
+   "Their range is small: southeastern California, southern Nevada and slivers of Utah and Arizona.",
+   "Saguaros grow further south and east. Seeing both at once would mean western Arizona."
+  ],
+  "lookFor": [
+   "Branches ending in spiky tufts",
+   "Pale sand and low bushes",
+   "Wooden power poles"
+  ],
+  "shots": [
+   {
+    "heading": 245,
+    "pitch": 5,
+    "fov": 60,
+    "note": "Joshua tree behind the fence"
+   },
+   {
+    "heading": 335,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Bare desert hills around the town"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Joshua trees: spiky"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-spanishmoss",
+  "country": "US",
+  "title": "Forsyth Park, Savannah",
+  "lat": 32.068274,
+  "lng": -81.095951,
+  "panoId": "MES2tTyWFb6OTDNES33cUg",
+  "heading": 0,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Grey curtains hang from wide oaks: Spanish moss, and that means the humid Deep South.",
+  "notes": [
+   "Spanish moss needs warmth and damp air. It follows the coast from the Carolinas through Georgia and Florida to Louisiana and east Texas.",
+   "It hangs down in long strands. Ball moss, its relative in Texas and Florida, sits on the branches in round tufts.",
+   "The trees are southern live oaks: evergreen, low and very wide."
+  ],
+  "lookFor": [
+   "Long grey strands hanging down",
+   "Wide, low oak branches",
+   "Green lawn even in January"
+  ],
+  "shots": [
+   {
+    "heading": 0,
+    "pitch": 15,
+    "fov": 90,
+    "note": "Live oaks hung with Spanish moss"
+   },
+   {
+    "heading": 180,
+    "pitch": 10,
+    "fov": 90,
+    "note": "The same oaks along the park path"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Wide live oaks arching over the road"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-cypress",
+  "country": "US",
+  "title": "Cypress swamp at Lake Martin",
+  "lat": 30.221783,
+  "lng": -91.904225,
+  "panoId": "2zauCv2poNCwKw_i8yQ1JQ",
+  "heading": 204,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Trees standing in the water: bald cypress in a Louisiana swamp.",
+  "notes": [
+   "Bald cypress is a conifer that drops its needles in winter, so in January it looks dead. The trunk widens where it meets the water.",
+   "The swamps of southern Louisiana are full of it; it also grows along rivers from east Texas to the Carolinas.",
+   "Turn around: the oaks across the road carry Spanish moss. Both together are hard to beat for Louisiana."
+  ],
+  "lookFor": [
+   "Trunks that widen at the waterline",
+   "Bare conifers in winter",
+   "Spanish moss on the oaks behind"
+  ],
+  "shots": [
+   {
+    "heading": 204,
+    "pitch": -5,
+    "fov": 90,
+    "note": "Bald cypress in the water"
+   },
+   {
+    "heading": 24,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Live oaks with Spanish moss across the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Bald cypress: a swollen trunk"
+   }
+  ]
+ },
+ {
+  "id": "tip-co-waxpalm",
+  "country": "CO",
+  "title": "Wax palm in the Cocora valley",
+  "lat": 4.635952,
+  "lng": -75.490572,
+  "panoId": "v9X_40Ps2P-4xbMblVCasg",
+  "heading": 23,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "An absurdly tall, thin palm in cool green mountains: the wax palm.",
+  "notes": [
+   "The wax palm is the tallest palm in the world. Its trunk is thin and pale and the crown looks far too small.",
+   "It grows in the cloud forest zone of the Andes, best known around Salento, between Cali and Bogotá.",
+   "Palms next to cow pasture and conifers look wrong anywhere else, which makes the scene easy to remember."
+  ],
+  "lookFor": [
+   "Very tall, thin, pale trunk",
+   "Tiny crown",
+   "Steep green pasture"
+  ],
+  "shots": [
+   {
+    "heading": 23,
+    "pitch": 18,
+    "fov": 90,
+    "note": "Single wax palm above the valley"
+   },
+   {
+    "heading": 113,
+    "pitch": 0,
+    "fov": 90,
+    "note": "More wax palms on the slope ahead"
+   }
+  ],
+  "tips": [
+   {
+    "country": "CO",
+    "match": "Wax palms: extremely tall"
+   }
+  ]
+ },
+ {
+  "id": "tip-at-vienna",
+  "country": "AT",
+  "title": "Lange Gasse, Vienna",
+  "lat": 48.209438,
+  "lng": 16.352184,
+  "panoId": "-JKT1OuKvyQYoKrLfD84_g",
+  "heading": 302,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs"
+  ],
+  "headline": "The blue sign starts with '8.', and that is the district.",
+  "notes": [
+   "Street signs in Vienna begin with the number of the district: '8., Lange Gasse' is in the eighth, Josefstadt.",
+   "Districts 1 to 9 are the centre and higher numbers lie further out, so one sign places you well inside the city.",
+   "Other Austrian towns use blue signs too, but without the number."
+  ],
+  "lookFor": [
+   "Dark blue sign with a number first",
+   "Grand 19th-century façades",
+   "Tram tracks in the street"
+  ],
+  "shots": [
+   {
+    "heading": 302,
+    "pitch": 19,
+    "fov": 30,
+    "note": "Blue street sign: 8., Lange Gasse"
+   },
+   {
+    "heading": 212,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Junction with tram tracks and older low houses"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AT",
+    "match": "Blue street signs that begin with the district number"
+   }
+  ]
+ },
+ {
+  "id": "tip-mx-gulfpalm",
+  "country": "MX",
+  "title": "Sabal palms in Veracruz",
+  "lat": 18.613215,
+  "lng": -95.69513,
+  "panoId": "ZjfVpClSX8pNYf6tNU5myw",
+  "heading": 303,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "plants"
+  ],
+  "headline": "Fan palms scattered over wet green pasture: the Gulf side of Mexico.",
+  "notes": [
+   "Sabal mexicana has a real trunk and a round head of fan leaves. Ranchers leave the palms standing in the fields.",
+   "It follows the eastern lowlands from Tamaulipas to Yucatán. The Pacific side is mostly coconut palms and drier hills.",
+   "Banana plants and coconut palms across the road confirm the humid lowlands."
+  ],
+  "lookFor": [
+   "Fan-shaped leaves on a clear trunk",
+   "Flat, very green pasture",
+   "Broken yellow centre line without edge lines"
+  ],
+  "shots": [
+   {
+    "heading": 303,
+    "pitch": -17,
+    "fov": 90,
+    "note": "Sabal palm in the pasture"
+   },
+   {
+    "heading": 123,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Banana plants and coconut palms across the road"
+   }
+  ],
+  "tips": [
+   {
+    "country": "MX",
+    "match": "Fan palms (Sabal mexicana)"
+   }
+  ]
  }
 ]

@@ -32,7 +32,6 @@ def region(code, name, text, meta=False): add(code, "Regions", f"- **{name}**{' 
 def clue(code, cat, strength, text, meta=False): add(code, "Clues", f"- [{cat}|{strength}{'|meta' if meta else ''}] {text}")
 
 if __name__ == "__main__":
-    region("TH", "Amnat Charoen (northeast)", "Concrete fences with holes along the road.")
     region("ID", "Central Sulawesi", "Concrete bollards painted yellow, white and black.")
     region("ID", "Central Kalimantan", "Green pavement on bridges.")
     region("ID", "North Kalimantan", "Gen 4 coverage with a foggy blur on the camera.")

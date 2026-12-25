@@ -16,7 +16,7 @@ Street View spot you capture and explain it the way a strong player would.
 
 - **Reference maps.** The 20 maps from [zi8gzag's "Most Useful Maps 2026"](https://www.youtube.com/watch?v=44hfvarkGsk), turned into data: driving side, road-line colours, stop-sign words, pole materials, Gen 4 car type, chevrons, pedestrian signs, plate lengths and more. Each map has notes from the video and the original slide; the sign maps add reference drawings of the actual signs.
 - **Narrow it down.** Answer what you can see ("Cyrillic", "sun to the north", "yellow edge lines") and watch the world map fade country by country until a few remain.
-- **Country atlas.** 121 countries with signature clues, about 1,200 clues and regional tells, and look-alikes, gathered from about 80 videos by zi8gzag, Rainbolt, GeoRaptor, GeoDucky, GeoPeter and others. More than half of the tips have a link that opens the video at the second where they are explained.
+- **Country atlas.** 121 countries with signature clues, about 1,500 clues and regional tells, and look-alikes, gathered from about 130 videos by zi8gzag, Rainbolt, GeoRaptor, GeoDucky, GeoPeter and others. About three in four tips have a link that opens the video at the second where they are explained.
 - **Tip examples.** Easy tips such as "no power poles: the Netherlands buries its lines", "holes all the way down the pole: Hungary" or "ARRÊT: Québec" come with a real Street View spot picked to show exactly that.
 - **Meta or real world?** Every tip is tagged. Tips that depend on Google's camera or car (blur, antennas, camera generations) are marked *meta*, and one setting hides them everywhere if you only want clues that exist in the real world.
 - **Guides.** Twelve short reads: the round checklist, the sun, driving side, scripts, road lines, bollards, plates, poles, car and camera metas, landscapes, and a study routine.
@@ -25,7 +25,7 @@ Street View spot you capture and explain it the way a strong player would.
 
 - **Train.** GeoGuessr-style rounds on live Street View (move, no-move, NMPZ) or on frames you captured. Score out of 5,000, then a debrief for that exact spot. Weak-spot mode serves the countries you miss.
 - **Clue drills.** Quick multiple choice from the knowledge base or from clues cropped out of your own frames.
-- **Photo trainer.** Real Street View pictures of utility poles from over 90 countries, stop signs from ALTO and PARE to ARRÊT, قف and 止まれ, 15 writing systems from Thai to Georgian, and roads where the power lines are buried. The country atlas and the pole, power-line, stop-sign and script maps show them too. Two more sets cover plants and landscape (sagebrush, babassu palms, araucaria…) and road details (bollards, signs, road surfaces). Most are cropped from the moment in a video where a strong player explains them, with a link to hear it. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
+- **Photo trainer.** Real Street View pictures of utility poles from over 90 countries, stop signs from ALTO and PARE to ARRÊT, قف and 止まれ, 16 writing systems from Thai to Georgian, and roads where the power lines are buried. The country atlas and the pole, power-line, stop-sign and script maps show them too. Two more sets cover plants and landscape (sagebrush, Joshua trees, wax palms, larches, araucaria…) and road details (bollards, signs, road surfaces). Most are cropped from the moment in a video where a strong player explains them, with a link to hear it. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
 
 **Build**
 
@@ -73,7 +73,7 @@ music falls back to a small synthwave generator built into the app.
 The photo trainer's pictures are Street View images, so they are not in the repo either:
 `knowledge/photos.json` only records where each one was taken. Open **Photo trainer** and press
 **Download photos** once you have a Google key. It fetches each picture at 640×400 and stores it
-as a small WebP (about 30 KB each, a few MB in all) in `data/photos/`, well inside the free
+as a small WebP (about 40 KB each, under 20 MB for all 429) in `data/photos/`, well inside the free
 allowance.
 
 Most plant and road-detail pictures are single cropped video frames instead. The repo stores the
