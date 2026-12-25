@@ -37,6 +37,10 @@ Only then start moving, and move toward the thing most likely to give text: a ju
 - Use **road direction and terrain** with the compass: a coast to the west, mountains to the north.
 - Learn **regional metas** in the atlas (e.g. Stobie poles = South Australia, white-bottomed holy poles = Romania).
 - **Area codes and phone numbers** on shop signs often pin a region.
+- **Match the hill shading.** Zoom the map halfway in: bumpy shading is hilly, smooth shading is flat. Rule out every part that doesn't match what you see.
+- **Read the map colours.** Light green is grassland with some trees, dark green is forest, beige is dry and white is bare desert (or snow, if grey surrounds it).
+- **Big city, small country?** If one city dominates (Bishkek, Doha, Ulaanbaatar), guess that city.
+- **Ignore addresses on lorries.** They travel. Shop signs don't.
 - When unsure, **hedge**: guess between two candidate regions rather than at one extreme.
 
 ## No-move and NMPZ

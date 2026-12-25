@@ -14,6 +14,9 @@ summary: Flat, wet and crowded. Bengali script, left traffic, rickshaws and CNG 
 - [vehicles|strong] Green CNG auto-rickshaws and colourful cycle rickshaws.
 - [poles|medium] Concrete poles with tiny holes running to the ground; some hollowed sectioned poles.
 - [terrain|medium] Completely flat, rice paddies and water everywhere.
+- [car|medium|meta] The Gen 4 blur has the normal, narrow shape. India's Gen 4 blur is far wider.
+### Regions
+- **Northwest**: Planted eucalyptus is most common in the northwest.
 ### Confusions
 - IN: Hindi (Devanagari) letters are more angular; Indian coverage is mostly trekker.
 - LK: Sinhala script is round with no top line.
@@ -102,6 +105,18 @@ summary: Huge and varied: left traffic, many scripts, auto-rickshaws and crowded
 - [infrastructure|medium] Black-and-yellow striped kerbs and road dividers.
 - [road_lines|medium] White centre lines (Cambodia: yellow).
 - [car|medium|meta] Much low-quality 'crap cam' coverage (zoom in to check); with crap cam and nothing else, India is the default guess.
+- [car|strong|meta] The Gen 4 small-camera blur is wide at the top and narrow at the bottom, a bit like a skull. Bangladesh has a normal blur.
+- [vegetation|weak] Sugar cane is everywhere in India and far less common in Bangladesh.
+### Regions
+- **Bengaluru and Tamil Nadu**: Yellow water tanks on the roofs.
+- **Punjab**: Pole top shaped like a crown.
+- **Gujarat**: Concrete poles with openings that go right through. If the dents don't go through, think Telangana or Andhra Pradesh.
+- **Telangana**: A flat metal plate on top of the utility pole.
+- **Madhya Pradesh and Chhattisgarh**: Triangular pole support leans Madhya Pradesh; trapezoid support leans Chhattisgarh.
+- **Maharashtra, Gujarat, Telangana and Rajasthan**: Cotton fields.
+- **South and east coast**: Palmyra palms: round heads of fan leaves on thick dark trunks, often along fields.
+- **Rajasthan**: Very dry land with dry-stone walls and date palms. Lush green country argues against it.
+- **North (taxis)**: Green-and-yellow taxis and auto-rickshaws are more common in the north.
 ### Confusions
 - BD: Bengali script, green CNGs.
 - LK: Sinhala script, Sri Lankan dotted poles.
@@ -123,6 +138,9 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - [architecture|medium] Many mosques, tiled roofs; Bali has ornate Hindu gates.
 - [sun|weak] Sun can be north or south; Java and southern islands sit just south of the equator.
 - [other|weak] Kalimantan (Indonesian Borneo) is only sparsely covered.
+- [signs|medium] On signs, Kabupaten (Kab.) is the regency and Kecamatan (Kec.) the district: search for those. Desa only means village.
+- [script|medium] Compass words in place names: Utara north, Selatan south, Timur east, Barat west. Jawa Timur is East Java.
+- [poles|medium] Poles painted in the red and white of the flag.
 ### Regions
 - **Bali**: Hindu temples, stone gates and offerings.
 - **Lesser Sunda Islands**: Long metal frames at the top of poles; drier landscape.
@@ -130,6 +148,8 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - **Central Sulawesi**: Concrete bollards painted yellow, white and black.
 - **Central Kalimantan**: Green pavement on bridges.
 - **North Kalimantan** [meta]: Gen 4 coverage with a foggy blur on the camera.
+- **Buton (Southeast Sulawesi)**: Korean Hangul on Indonesian signs: the Cia-Cia language is written with it.
+- **Sumatra (plantations)**: Oil palms everywhere, sometimes with coverage inside the plantations.
 ### Confusions
 - MY: Malaysia also uses "Jalan" but has black plates with white letters and a black pole sticker on the peninsula.
 - PH: Right traffic, English signs.
@@ -151,6 +171,8 @@ summary: Hebrew script on trilingual signs with yellow plates and kerbs painted 
 - [infrastructure|medium] Kerbs painted red-white or blue-white.
 - [poles|medium] Metal mesh poles.
 - [terrain|weak] Dry hills with stone buildings.
+### Regions
+- **West Bank settlements**: Rows of identical houses with red tiled roofs on rocky hills.
 ### Confusions
 - PS: Palestinian territories show more Arabic and white or green plates.
 - JO: Arabic only, white plates.
@@ -172,8 +194,17 @@ summary: Left traffic, dense poles and wires, kana and kanji. The striped pole s
 - [road_lines|medium] White centre lines (yellow = no overtaking).
 - [bollards|weak] Orange circles on guardrails.
 - [car|weak] Low camera in some Gen 3 coverage.
+- [infrastructure|strong] Hillsides beside roads held up by concrete walls in a diagonal block or grid pattern.
+- [bollards|medium] Thin white bollards with a round orange or yellow reflector.
 ### Regions
 - **Hokkaido and heavy-snow areas**: Downward-pointing arrow signs (yabane) above the road mark its edge under snow.
+- **South (guardrails)**: Yellow rings or sleeves on the guardrail posts.
+- **Tohoku**: Bollards with an octagonal top.
+- **Hokuriku**: White guardrails made of three horizontal bars.
+- **Akita**: Unusually thick bollards.
+- **Shikoku**: Bollards with a black section.
+- **Kyushu**: Tall grass with white plumes and few conifers.
+- **Shizuoka**: Tea grown in rounded, clipped rows.
 ### Confusions
 - TW: Right traffic, diagonal orange stripes.
 - KR: Right traffic, Hangul.
@@ -194,6 +225,7 @@ summary: Desert and limestone towns with blocky houses.
 - [road_lines|medium] Yellow edge lines with white centre.
 - [terrain|weak] Dry rocky hills.
 - [car|medium] The black car has no antenna.
+- [vehicles|medium] Taxis are green and yellow.
 ### Confusions
 - IL: Hebrew; yellow plates.
 - AE: Wealthier, flat sand desert.
@@ -211,6 +243,8 @@ summary: Vast steppe with Cyrillic. Kazakh letters and the white truck set it ap
 - [car|medium] Coverage from a white pickup truck.
 - [terrain|medium] Flat, empty steppe for hundreds of kilometres.
 - [plates|medium] Plates with a flag on the left and region number on the right.
+### Regions
+- **Centre (Karaganda, Astana)**: Grass steppe to the horizon with low dotted hills.
 ### Confusions
 - RU: Russian Cyrillic; trees more common.
 - KG: Mountains; the Google car with roof bars is visible.
@@ -301,8 +335,14 @@ summary: Left traffic, palm-oil plantations, Malay text and black plates.
 - [road_lines|medium] Yellow edge lines on many roads.
 - [vegetation|medium] Endless oil-palm plantations.
 - [script|medium] Malay: "Jalan", "Kampung", "Selamat Datang".
+- [vegetation|medium] Forked fern (Dicranopteris): light green, star-like fronds carpeting roadside banks. Very common here and in Indonesia, less so in the Philippines.
+- [poles|medium] Thin poles with a single line or insulator; Thai poles usually carry three insulators.
+- [vehicles|medium] Proton and Perodua cars.
+- [signs|medium] Signposts striped black and white, with yellow around the sign.
 ### Regions
 - **Borneo (Sabah, Sarawak)**: Thinner concrete poles, no black sticker.
+- **Ipoh**: Steep limestone cliffs jutting out of flat land.
+- **Borneo (road lines)**: Single white centre lines are more common in Sabah and Sarawak.
 ### Confusions
 - ID: Indonesian plates are black too (newer ones white); signs abbreviate "Jl."; much less palm-oil monoculture on Java.
 - SG: Dense city, yellow rear plates.
@@ -322,6 +362,8 @@ summary: Empty grassland with gers and dirt tracks.
 - [script|medium] Mongolian Cyrillic with ө and ү.
 - [car|medium] Several cars: colourful side mirrors with roof bars, camping gear, or a snorkel.
 - [car|strong] Main car carries a tent/roof bag and a spare tyre on the back.
+- [car|strong|meta] The Google car shows red wing mirrors.
+- [other|medium] A large built-up city can only really be Ulaanbaatar.
 ### Regions
 - **Dalanzadgad** [meta]: The only Mongolian city with sunset coverage.
 ### Confusions
@@ -339,6 +381,8 @@ summary: Stone towns on dry hills with mostly Arabic signage.
 ### Clues
 - [plates|medium] White or green Palestinian plates mixed with yellow Israeli ones.
 - [script|medium] Arabic-dominant signage.
+### Regions
+- **West Bank**: Very rocky hills with terraces, and narrow roads.
 ### Confusions
 - IL: Hebrew-dominant, yellow plates.
 
@@ -356,6 +400,16 @@ summary: Tropical, right traffic, English everywhere, jeepneys and tricycles.
 - [poles|medium] Round concrete poles with hardware off to the side.
 - [plates|medium] White plates with green characters on older cars.
 - [architecture|weak] Basketball hoops by the road.
+- [vegetation|medium] Coconut palms are nearly always in view. If there are none at all, think again about Indonesia.
+- [architecture|medium] Corrugated iron roofs; real tiled roofs point to Indonesia.
+- [infrastructure|weak] Guardrails striped black and white.
+- [road_lines|medium] Concrete slab roads with tar in the joints, plus traffic on the right: the Philippines or Vietnam.
+- [script|medium] Occidental means west and Oriental east: Negros and Mindoro are both split this way.
+- [signs|medium] Addresses starting with Brgy. (barangay, a neighbourhood).
+### Regions
+- **Negros**: Sugar cane fields: most of the country's cane grows on this island.
+- **North (tricycles)**: Tricycles with two roofs at very different heights.
+- **Centre and south (tricycles)**: Tricycles with level roofs, or a single roof in the south.
 ### Confusions
 - ID: Left traffic.
 - TH: Left traffic, Thai script.
@@ -401,6 +455,8 @@ summary: Hangul script is decisive.
 - [script] Hangul: syllable blocks made of circles, lines and boxes.
 ### Clues
 - [poles|medium] Yellow-black stripes not reaching the ground; spike on top.
+### Regions
+- **Jeju**: Low black lava-stone walls along roads and fields.
 ### Confusions
 - JP: Left traffic.
 
@@ -420,6 +476,9 @@ summary: Tropical island, left traffic, round Sinhala script and three distincti
 - [car|weak] Red, white and blue car blur.
 - [infrastructure|weak] White bus stops and Buddhist statues.
 - [car|medium] New coverage uses a low camera with a big blur and no car visible.
+- [infrastructure|weak] Narrow lanes with grass growing down the middle.
+### Regions
+- **Kandy and the hill country**: Tea plantations on steep green slopes.
 ### Confusions
 - IN: Devanagari; much more crowded.
 - TH: Thai dots run the full pole length.
@@ -438,6 +497,9 @@ summary: Right traffic, traditional Chinese, scooters and striped poles.
 - [script|strong] Traditional Chinese characters.
 - [vehicles|medium] Scooters everywhere.
 - [architecture|medium] Tiled concrete buildings with metal roofs on top.
+- [terrain|strong] Mountains to the west mean the east coast; the west coast is a flat plain.
+- [signs|strong] Phone area codes: 02 Taipei, 04 Taichung, 05 Chiayi and Yunlin, 06 Tainan, 07 Kaohsiung.
+- [script|weak] Indigenous mountain villages use Latin letters beside Chinese.
 ### Confusions
 - JP: Left traffic, kana.
 - HK: Left traffic.
@@ -459,6 +521,7 @@ summary: Left traffic, Thai script and the dotted square pole.
 - [road_lines|medium] Yellow centre lines; concrete slab roads common.
 ### Regions
 - **Amnat Charoen (northeast)**: Concrete fences with holes along the road.
+- **Isaan (northeast)**: Flat rice fields with single trees scattered across them, usually without fences.
 ### Confusions
 - LA: Right traffic, rounder script.
 - KH: Right traffic, Khmer script.
@@ -478,6 +541,16 @@ summary: Large country between Europe and Asia: Turkish ğ, ı, ş, metal poles 
 - [poles|medium] Many metal poles, including flat 2D lattice "A" poles.
 - [architecture|medium] Mosques with pencil minarets; apartment blocks.
 - [signs|strong] Intersection warning signs are yellow and black with upward-pointing arrows, almost North American; with Turkish text that is nearly always Turkey.
+- [architecture|strong] Red tiled roofs point to the west, sheet-metal roofs to the east.
+- [architecture|medium] Solar water heaters and tanks on the roofs.
+- [signs|medium] Town signs lack the thick red border that Greek ones have.
+- [vegetation|medium] Rows of tall, narrow poplars in dry valleys.
+### Regions
+- **South, near Syria**: Completely flat roofs, with dark, almost black stone walls and rock piles.
+- **Black Sea coast (north)**: By far the greenest part of the country.
+- **Konya and Adana**: The main flat areas in an otherwise mountainous country.
+- **Northeast**: Chevrons with a yellow border.
+- **East and southeast**: Grey mud-brick or stone houses with flat roofs.
 ### Confusions
 - GR: Greek script.
 
@@ -493,6 +566,7 @@ summary: Flat desert, highways and glass towers.
 - [terrain|medium] Sand dunes and highways; very clean.
 - [plates|medium] White plates with emirate name and coloured codes.
 - [poles|weak] Wooden poles near towns, giant lattice pylons.
+- [terrain|medium|meta] Sand dunes filmed with the older Gen 3 camera mean the UAE; Oman and Namibia have Gen 4 dunes.
 ### Confusions
 - QA: Smaller; Qatari plates differ.
 - JO: Limestone towns and hills.
@@ -509,6 +583,15 @@ summary: Vietnamese Latin script stacked with diacritics.
 - [script|strong] Vietnamese uses stacked diacritics (ơ, ư, đ, ằ, ệ).
 - [architecture|medium] Narrow tube houses, tall and colourful.
 - [vehicles|medium] Scooters in huge numbers.
+- [signs|strong] Signposts striped red and white.
+- [road_lines|medium] Very short centre dashes.
+- [infrastructure|medium] Unpaved roads are extremely rare; even small lanes are concrete.
+- [people|medium] National and Communist Party flags line the streets.
+### Regions
+- **North**: Concrete poles with holes through them.
+- **South**: Pairs of round poles side by side.
+- **South (land)**: Flat, with many palms, rubber plantations and red soil, much like Cambodia.
+- **North (houses)**: Fancier, more decorated houses.
 ### Confusions
 - KH: Khmer script.
 
@@ -524,6 +607,8 @@ summary: Rugged mountains and low white houses; the only Gulf state with yellow 
 - [plates|strong] Yellow private plates.
 - [architecture|medium] Low white houses, no skyscrapers.
 - [terrain|medium] Bare rocky mountains.
+### Regions
+- **North coast**: Very high bare mountains rise just behind the coast.
 ### Confusions
 - AE: White plates, skyscrapers.
 
@@ -553,6 +638,11 @@ summary: Himalayan trekker coverage only.
 ### Clues
 - [terrain|strong] Himalayan trails, prayer flags, stone villages.
 - [car|medium|meta] Nepal is entirely low-quality camera coverage.
+- [poles|medium] Concrete poles with a metal trident-shaped fitting on top.
+- [road_lines|strong] Yellow edge lines, sometimes with yellow dashes; India rarely has either.
+### Regions
+- **Terai (south)**: Completely flat farmland means the strip along the Indian border.
+- **Terai (houses)**: Tin-roofed houses with a small triangular gable, as in Bangladesh.
 ### Confusions
 - BT: Car coverage, painted architecture.
 

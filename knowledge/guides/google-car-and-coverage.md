@@ -32,4 +32,6 @@ The car that took the photos is part of the picture. Look straight down every ro
 | Roof rack in nearly every frame | Guatemala, Costa Rica (truck) |
 | Sky rift (tears in sky) | Albania, Montenegro |
 
+**Front or back?** The back of the car often shows a brake light and is squarer; the front is the bonnet. Knowing which way it drove tells you which side of the road it was on.
+
 Car metas change when new coverage arrives. Treat them as strong but date-sensitive.

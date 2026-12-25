@@ -462,3 +462,92 @@ Learning order: coverage map first (don't guess Belarus, China, Egypt, Venezuela
 ## [0p5Eb4OSZCs] WIRED — "Rainbolt breaks down his GeoGuessr strategy"
 
 Method: driving side, then poles (material, type: ladder, holey, A-frame, hook; stickers), bollards, plate colour and length, then soil and vegetation, then pinpoint by road angle and signs. Specific tips added: Victoria concrete poles, Alberta black-white bollards, Hokkaido arrow signs, Kyrgyzstan north/south cars (meta), dead flies on an eastern North Macedonian road (meta), plate lengths in Mexico/Ecuador/Brazil, white-painted pole bottoms in Guatemala, easy pinpointing in Denmark. Baltics, Indonesia and Russia are the hardest for him.
+
+## zi8gzag (@zi8gzag) — 77 videos, mostly 2025 and 2026
+
+Read from YouTube's automatic captions with timestamps, one video at a time. Two passes: first every
+teachable remark with its time, who said it (host, guest or the weaker player) and whether it still
+holds away from that one spot; then a comparison with what the atlas already had. About 1,900 remarks
+came out, 1,015 were new enough to review by hand, and about 320 went into the country files. Dropped:
+one-location facts, guesses the round then proved wrong, unclear "that kind of pole" remarks, and
+claims that contradicted a better source (Northern Ireland does have palm trees; grainy roads as a
+Northern Ireland tell was argued both ways). Most of it is a strong player's experience rather than
+something looked up, so shaky or single-mention tips are marked weak.
+
+What he teaches beyond single clues:
+
+- Name the plant, then ask where its range ends. Two overlapping ranges beat one perfect clue.
+- Compare hill shading and climate colours on the map with what you see before you pick a spot.
+- Say what the place is *not*: no front plate, no birch, no coconut palm.
+- The reasoning after the reveal is worth more than the guess itself.
+
+| Video | Title | Used for |
+|---|---|---|
+| [SVlov-zYk8A](https://www.youtube.com/watch?v=SVlov-zYk8A) | We Explained EVERY Round on Geoguessr | AE, AU, DE, FI, IE, IL, IN, JP, KH, KZ, MY, NO, PH, PL, PS, SE, SI, TH, VN |
+| [GNFQ7VEI9NY](https://www.youtube.com/watch?v=GNFQ7VEI9NY) | Geoguessr Pro Explains his ENTIRE Thought Process | AT, BD, CA, ES, FI, IN, ME, PH, SE, TR, UY |
+| [HoNChTSXueQ](https://www.youtube.com/watch?v=HoNChTSXueQ) | Geoguessr Pro Reveals the Best tips for Guessing Australia | AU |
+| [4xjwNoACxqA](https://www.youtube.com/watch?v=4xjwNoACxqA) | 1 Tip For Every US State on Geoguessr  | US |
+| [s22z2UJCBuo](https://www.youtube.com/watch?v=s22z2UJCBuo) | Can I Beat a Professional Botanist at Geoguessr? | US |
+| [UcmIVa-cEi8](https://www.youtube.com/watch?v=UcmIVa-cEi8) | Can I Beat a Professional Botanist on Geoguessr? | US |
+| [ZBlLwLwm5a4](https://www.youtube.com/watch?v=ZBlLwLwm5a4) | Professional Botanist VS Impossible Geoguessr Maps | FR, GB, NZ, US |
+| [VETVByi3PZk](https://www.youtube.com/watch?v=VETVByi3PZk) | Can I Beat a Farmer at his OWN Country on Geoguessr? | GB |
+| [vVzhQII0hsA](https://www.youtube.com/watch?v=vVzhQII0hsA) | Can I Beat a Professional Geologist at Geoguessr? | MX, TR, US |
+| [phtqYHn1TS0](https://www.youtube.com/watch?v=phtqYHn1TS0) | Can I Beat a Professional Architect at Geoguessr? | CZ |
+| [5A8qCCuGWs8](https://www.youtube.com/watch?v=5A8qCCuGWs8) | Can I Beat a Professional Volcanologist at Geoguessr? | ID, RU, US |
+| [04IR11Gur9E](https://www.youtube.com/watch?v=04IR11Gur9E) | Can I Beat a Professional Volcanologist at Geoguessr? | IS, PH |
+| [lM7m094UrZ0](https://www.youtube.com/watch?v=lM7m094UrZ0) | Can I Beat a Professional Linguist at Geoguessr? | CL, FR, RU, TW |
+| [M-8QIxcEqrc](https://www.youtube.com/watch?v=M-8QIxcEqrc) | Can I Beat a Professional Linguist on Geoguessr (Rematch) | AR, CA, DE, FI, ID, PE, SK, US, VN |
+| [hnZde_kxYMg](https://www.youtube.com/watch?v=hnZde_kxYMg) | Can I Beat a Professional Urban Planner at his OWN City? | AU |
+| [cuvN0NHo8eg](https://www.youtube.com/watch?v=cuvN0NHo8eg) | Stop Making these Mistakes to Become a Pro | CO, MN, NG, US |
+| [XS9U2Ycemko](https://www.youtube.com/watch?v=XS9U2Ycemko) | The Greatest Duel I've EVER Played (24 rounds) | BR, MX, NG, PA, ZA |
+| [jjRs9BQetzM](https://www.youtube.com/watch?v=jjRs9BQetzM) | The Video Ends when I MISS the Country | BD, BR, CA, CO, JO, JP, KH, LK, ME, NA, RO, SK, TN, US, UY, VN, ZA |
+| [FbAkMSShRdM](https://www.youtube.com/watch?v=FbAkMSShRdM) | My First EVER Perfect 25,000 on the World Map | BR, TW |
+| [xDyqHShTUrs](https://www.youtube.com/watch?v=xDyqHShTUrs) | Playing Geoguessr until I get a PERFECT Score | ES |
+| [UO8Buqt3FtE](https://www.youtube.com/watch?v=UO8Buqt3FtE) | Can I Get a PERFECT 25k on NMPZ? | BR, EE, FR |
+| [pXkRlts_9R0](https://www.youtube.com/watch?v=pXkRlts_9R0) | If I Guess the Wrong Country the Video ENDS | AE, AR, BD, CA, CR, CZ, ME, MN, MX, NO, NP, PA, TR, VN, ZA |
+| [kYYVjORJOOw](https://www.youtube.com/watch?v=kYYVjORJOOw) | Can I Beat Graf at Poland on Geoguessr? | PL |
+| [GW_kuRW5zkQ](https://www.youtube.com/watch?v=GW_kuRW5zkQ) | Can I Beat a Frenchman at the France Map? | FR |
+| [p9x-RwNP9yc](https://www.youtube.com/watch?v=p9x-RwNP9yc) | Can I Beat a Brit at the United Kingdom Map? (feat. Geopold) | GB |
+| [_aCVALBeRZE](https://www.youtube.com/watch?v=_aCVALBeRZE) | Geoguessr Pro vs Brazilian on the Brazil Map | BR |
+| [E1pF8HvHeS4](https://www.youtube.com/watch?v=E1pF8HvHeS4) | Can I Beat a Georgian on the GEORGIA Map on Geoguessr | GE |
+| [yMbakRGNX0g](https://www.youtube.com/watch?v=yMbakRGNX0g) | Can I Beat an INDIAN at his OWN Country? | IN |
+| [R2kwnQ7hOWY](https://www.youtube.com/watch?v=R2kwnQ7hOWY) | Geoguessr Pro Attempts to beat ohnePixel at GERMANY | DE |
+| [soqguW8TBgY](https://www.youtube.com/watch?v=soqguW8TBgY) | World’s Best Geoguessr Player VS Real Russian | RU |
+| [hL2JFaOFoqY](https://www.youtube.com/watch?v=hL2JFaOFoqY) | Google Just Added Georgia to Geoguessr | GE |
+| [dCjb1DWcZ4Y](https://www.youtube.com/watch?v=dCjb1DWcZ4Y) | Google Just Added Kosovo to Geoguessr | XK |
+| [cp0DKcvskGM](https://www.youtube.com/watch?v=cp0DKcvskGM) | Google Just Added Paraguay to Geoguessr! | PY |
+| [sibrbHlcoxY](https://www.youtube.com/watch?v=sibrbHlcoxY) | Google just added Bosnia to Geoguessr! | CY |
+| [aEe_WKAk36k](https://www.youtube.com/watch?v=aEe_WKAk36k) | Google Just Added COSTA RICA to Geoguessr | CR |
+| [ZT2wNzVHfqI](https://www.youtube.com/watch?v=ZT2wNzVHfqI) | Google Just Added NEPAL to Geoguessr | NP |
+| [O2Wh8BmXihM](https://www.youtube.com/watch?v=O2Wh8BmXihM) | Google Just added Vietnam to Geoguessr! | VN |
+| [7zel36gC_Fk](https://www.youtube.com/watch?v=7zel36gC_Fk) | Google Just Added Namibia to Geoguessr | NA |
+| [e08tNrMhdxI](https://www.youtube.com/watch?v=e08tNrMhdxI) | Cyprus Just Got Added to Geoguessr!! | AT, CY |
+| [ZYyJqsIT2To](https://www.youtube.com/watch?v=ZYyJqsIT2To) | Google Just Added OMAN to Geoguessr!! | OM |
+| [zdcyb6UxIUs](https://www.youtube.com/watch?v=zdcyb6UxIUs) | Can I Beat the #1 Player in the WORLD on NMPZ? | CA, PH, SI |
+| [2u0d2_tl7E0](https://www.youtube.com/watch?v=2u0d2_tl7E0) | Can I Beat the BEST PLAYER in the World? | BR, ES, IN, IT, LK, MX, PT, US |
+| [BakRyUaMFFE](https://www.youtube.com/watch?v=BakRyUaMFFE) | I Coached Jynxzi and Ohne on Geoguessr | NZ |
+| [HsU7sF9hzxs](https://www.youtube.com/watch?v=HsU7sF9hzxs) | Geoguessr Pro Coaches FaZe Rain on Geoguessr | CO, ES, HR, ME, MX, NZ, PE, PH, RO, RS, SE, TR, TW, UA, US |
+| [DZ4W6b1ocgY](https://www.youtube.com/watch?v=DZ4W6b1ocgY) | I Coached Zerkaa on Geoguessr | AR, BW, GB, ID, RU, TR, UY |
+| [TJFgSXSUbEQ](https://www.youtube.com/watch?v=TJFgSXSUbEQ) | I Explored the Southern Balkans with Lennli | MK, XK |
+| [ykyo5ozbUaU](https://www.youtube.com/watch?v=ykyo5ozbUaU) | I Explored Georgia with Radu | JP |
+| [WxjBqSM5sI8](https://www.youtube.com/watch?v=WxjBqSM5sI8) | zi8gzag explores brazil for the first time | BR |
+| [rJ2_-rMURUQ](https://www.youtube.com/watch?v=rJ2_-rMURUQ) | Can 2 NMPZ players beat a No Move Player? | BR, CA, ES, IN, MX, RU, VN |
+| [qathOhVNMpo](https://www.youtube.com/watch?v=qathOhVNMpo) | Geoguessr 1v1 BUT I can Only Guess the Leaves | RU |
+| [HaLdccPhe0A](https://www.youtube.com/watch?v=HaLdccPhe0A) | Geoguessr BUT I Can't See the Road | LT, VN |
+| [4wCs48m92X0](https://www.youtube.com/watch?v=4wCs48m92X0) | I Tricked Pros by Blocking every Clue | IN, MX, MY, VN |
+| [wem4PycR7gE](https://www.youtube.com/watch?v=wem4PycR7gE) | Geoguessr 1v1 But All the Language is Fake | AU, FR |
+| [Hs01BOT7xhc](https://www.youtube.com/watch?v=Hs01BOT7xhc) | Can I Beat Language Simp on a LANGUAGES Map? | IT, KR, ZA |
+| [vvTRQlk_JnI](https://www.youtube.com/watch?v=vvTRQlk_JnI) | I Tried the HARDEST Map on Geoguessr | CA, MY, TR |
+| [MNXouHxgjnA](https://www.youtube.com/watch?v=MNXouHxgjnA) | Jack Created an IMPOSSIBLE Map for Me | UY |
+| [WHLJQWf_P6E](https://www.youtube.com/watch?v=WHLJQWf_P6E) | Geoguessr’s HARDEST 50-50 Map | LK |
+| [1boEtaNz-zk](https://www.youtube.com/watch?v=1boEtaNz-zk) | Geoguessr Pros Visit Bosnia to Learn Geoguessr Clues | BA, ME |
+| [40g2YSWXeYQ](https://www.youtube.com/watch?v=40g2YSWXeYQ) | the statistically hardest geoguessr map of all time | CL, PE |
+| [qXwaAFK7Nv0](https://www.youtube.com/watch?v=qXwaAFK7Nv0) | Geoguessr 1v1 BUT it has ALL 196 Countries | PY, RO, VN |
+| [SI5P_oBqk7U](https://www.youtube.com/watch?v=SI5P_oBqk7U) | Geoguessr 1v1 BUT I can Only Guess France | MY |
+| [hMkGyQdFVI8](https://www.youtube.com/watch?v=hMkGyQdFVI8) | Geoguessr 1v1 But I Know the Longitude (and he knows the latitude) | TR |
+| [D8v_eb8cg_8](https://www.youtube.com/watch?v=D8v_eb8cg_8) | Can I Still Compete in Geoguessr 2 Years Later? | ES |
+| [OO4bNyq5Dqg](https://www.youtube.com/watch?v=OO4bNyq5Dqg) | Geoguessr But I 1v1 EVERY Rank | FR, GR, MX, NZ, PH, TH, TN |
+| [xIenN7UrDhE](https://www.youtube.com/watch?v=xIenN7UrDhE) | Geoguessr 1v1 BUT I Can Only See through a FLASHLIGHT | CA, JP |
+| [8tG290gT55M](https://www.youtube.com/watch?v=8tG290gT55M) | Geoguessr Pro vs Trucker | US |
+
+Also read, nothing new added from them: EPXBvg3h-Os, UXaSKnq-g4k, eAeUrspFKPY, WvOkFi6UTOs, wAKijelZiag, qN-gRXM5Djo, 9OnwUvBk1J8, JQhKMh55Y4I, 0badk6D0YkY, NTNLyfwK1gw, THmooSTEiMg.

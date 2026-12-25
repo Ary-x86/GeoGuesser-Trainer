@@ -14,8 +14,11 @@ summary: Flat, dry savanna with left traffic, yellow edge lines and tall dark wo
 - [road_lines|medium] Yellow edge lines with white centre (southern Africa pattern).
 - [bollards|medium] Black-and-yellow posts.
 - [car|weak] 2012 Gen 3 coverage.
+- [car|medium|meta] Usually a white car, less common in South Africa.
 ### Regions
 - **North**: Sandy roadsides; palms around Nata.
+- **West**: Soft, deep sand beside the road.
+- **Maun and the north**: Palm trees, rare elsewhere in the country.
 ### Confusions
 - ZA: More varied terrain, walls and gates, green signs.
 - NA: White truck; even drier with German place names.
@@ -141,6 +144,11 @@ summary: Desert, gravel roads and German place names, covered by a white truck.
 - [terrain|strong] Extremely dry desert, gravel roads, red dunes.
 - [script|medium] German and Afrikaans place names.
 - [road_lines|medium] Yellow edge lines (southern Africa).
+- [plates|strong] Bright yellow plates front and back.
+- [terrain|weak] Very flat land with very red soil in places.
+- [poles|medium] Uses the same poles as South Africa's Western Cape.
+### Regions
+- **North, towards Botswana**: Flat and very sandy.
 ### Confusions
 - BW: Flatter, bushier, Gen 3 car.
 - ZA: Greener, more built up.
@@ -161,8 +169,10 @@ summary: West Africa's giant: the police escort car follows the Google car in ma
 - [people|medium] Islamic dress more common in the north (Kano); Kano is greener than you expect.
 - [car|medium] The follow car is a Toyota Hilux police pickup with red-blue lights, seen behind the Google car.
 - [car|weak] Some 2023 coverage uses the low-quality 'crap cam'.
+- [car|medium|meta] The police follow car is often missing in newer, low-quality coverage, so its absence proves nothing.
 ### Regions
 - **Between Benin City and Enugu**: Strongly red soil.
+- **South**: Palm trees are common; without any, guess further north.
 ### Confusions
 - GH: Black tape on the car, no escort.
 - BR: Same poles but Portuguese and South America.
@@ -201,6 +211,7 @@ summary: French-speaking West Africa with fully blue plates and French road furn
 - [poles|medium] French sectioned poles with a lat-pull-down bar on top.
 - [terrain|weak] Sandy and dry in the north, greener in the south (Casamance).
 - [car|medium] A red 'sky rift' (the 'red snake') appears on one western road.
+- [climate|weak] The dry north turns completely green after the rains, so green grass does not rule Senegal out.
 ### Confusions
 - TN: Black plates and follow car.
 - GH: English, white plates.
@@ -222,10 +233,13 @@ summary: Left traffic with yellow edge lines and white centre lines, walls with 
 - [landmarks|weak] Coal power stations in Mpumalanga.
 - [signs|medium] Thin red signs with a white chevron are scattered along roads; Australia has none.
 - [car|weak|meta] The Gen 4 car with a bright blue tab at the back, otherwise a European car, also drives South Africa.
+- [car|medium|meta] The small camera is used here but not in the neighbouring countries.
 ### Regions
 - **Western Cape**: Mountains, fynbos, vineyards, Cape Dutch houses.
 - **KwaZulu-Natal**: Green rolling hills, sugar cane.
 - **Karoo**: Semi-desert scrub.
+- **KwaZulu-Natal (signs)**: Zulu next to English on signs.
+- **West of Johannesburg**: Very dry, golden grassland on a high plain.
 ### Confusions
 - AU: White lines, Australian bollards; similar vegetation.
 - BW: Flat and dry with less infrastructure.
@@ -264,6 +278,9 @@ summary: North African, French-influenced, with black plates and a follow car.
 - [poles|medium] Flimsy metal poles with French lat-pull-down tops.
 - [road_lines|medium] Long French-style outer dashes.
 - [terrain|medium] Dry hills, olive groves; mountains near Gabès.
+### Regions
+- **North (Tunis to Hammamet)** [meta]: Olive-green follow car.
+- **Sfax and Gabès**: Olive groves in wide, regular rows on dry ground.
 ### Confusions
 - SN: Blue plates, no follow car.
 

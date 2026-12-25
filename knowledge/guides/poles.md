@@ -25,6 +25,10 @@ Poles are everywhere, rarely change, and often differ between neighbours. They a
 ## Other concrete
 
 - **Mexico**: octagonal (rarely Colombia, Ecuador, Philippines).
+- Round poles anywhere can have one or two flat sides. Check the other sides before you call Mexico.
+- **Paraguay**: a Brazilian shaft with a stick or star poking out of the top.
+- **Nepal**: a metal trident on a concrete shaft.
+- **Florida**: massive concrete poles in a country that otherwise uses wood.
 - **Chile**: squared, hollow at the bottom with no ribs (also New Zealand, Philippines).
 - **Malaysia (peninsula)**: black sticker with white numbers.
 - **Taiwan**: orange/black diagonal stripes to the ground. **Japan**: yellow/black vertical stripes. **South Korea**: thicker yellow stripes that stop above the ground, spike on top.

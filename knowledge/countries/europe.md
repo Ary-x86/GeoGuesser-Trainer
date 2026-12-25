@@ -72,6 +72,10 @@ summary: Alpine German-speaking country. Learn the bollard reflector colour and 
 - [car|medium|meta] Austria has Gen 3 coverage; Germany doesn't, and Switzerland is low-cam, so Gen 3 with German and mountains points to Austria.
 - [poles|medium] Round wooden poles.
 - [architecture|medium] Light walls with dark wooden accents: the Alpine look.
+- [car|weak|meta] Newer Austrian coverage also uses the low camera, so camera height no longer separates it from Switzerland and Liechtenstein.
+- [signs|strong] Town entry signs are white with a blue border; Germany's are yellow.
+### Regions
+- **East**: Small hills or flat land mean the east; the west is almost all high mountains.
 ### Confusions
 - DE: German bollard has a triangular top with two pins and white/orange reflector, no black cap.
 - SI: Same bollard with brighter red reflector, and no German text.
@@ -96,6 +100,10 @@ summary: Newest Balkan addition. Small-cam coverage with a huge car blur, mosque
 - [poles|medium] Round concrete poles with insulators on top or on a top bar, across the whole country.
 - [car|weak|meta] Unlike North Macedonia, the Google car usually has an antenna at the front.
 - [signs|weak] Roadside distance markers with a plus sign in the middle.
+- [bollards|medium] Several bollard styles are mixed in one area: Montenegrin, Italian and Croatian types.
+### Regions
+- **Banja Luka and Republika Srpska**: Many Serbian plates and Cyrillic signs, so it can pass for Serbia.
+- **Mostar and the south**: Drier climate with bare, rocky mountains; double white centre lines are common.
 ### Confusions
 - RS: Serbia's Gen 3 car has no antenna and normal camera height.
 - HR: Croatian plates show the checkerboard shield.
@@ -188,6 +196,7 @@ summary: Long Adriatic coast with karst and stone walls, plus flat Slavonia inla
 - [signs|medium] Pedestrian crossing sign shows a person with a belt and five stripes (only Croatia, Bosnia and Portugal draw the belt).
 - [architecture|medium] Navy-blue house-number plates, and houses almost all cream or white with red roofs.
 - [other|weak] The domain is .hr (Croatia, from Hrvatska), not Hungary (.hu).
+- [infrastructure|medium] Blue-painted fire hydrants.
 ### Confusions
 - HU: Hungarian bollard looks the same but is taller with a longer white section.
 - SI: Slovenia lacks ć and đ; Slovenian bollard has a black cap.
@@ -212,6 +221,9 @@ summary: Rolling farmland and forest. Shares a bollard with Slovakia; language l
 - [road_lines|medium] Thick solid edge lines on small roads.
 - [poles|medium] Cylindrical concrete pole with a single top crossbar, upward insulators and triangular braces.
 - [signs|strong] Black rectangular bridge plates with a white border and a six-digit number on nearly every bridge.
+- [signs|medium] Small arrow on top of the signpost, never seen in Slovakia.
+- [signs|weak] Signposts with a black tip are more common than in Slovakia.
+- [architecture|weak] Slate roofs laid in a diamond pattern, a Central European look.
 ### Confusions
 - SK: Slovak uses ä, ľ, ĺ, ŕ, ô; signs use a bolder font; landscape more mountainous.
 - PL: Polish bollards are red and white only.
@@ -271,6 +283,7 @@ summary: Flat Baltic forest country. Round bollards, Finnish-looking words with 
 - [infrastructure|medium] Blue-and-white dashed vertical markers on poles (also Finland and Sweden, but only Estonia among the Baltics).
 - [architecture|medium] Plain single-colour walls, light houses with dark roofs, often wood or stone; gables sometimes in a different colour.
 - [car|weak|meta] The small-antenna car seen in Latvia and Lithuania does not appear in Estonia.
+- [script|medium] "Pood" on a building means shop.
 ### Confusions
 - LV: Latvian bollards are flat; poles with alternating hooks.
 - LT: Lithuanian bollards have a triangular top.
@@ -319,9 +332,12 @@ summary: Endless forest and lakes. Finnish words with double letters, snow poles
 - [car|medium|meta] Gen 2 coverage (big circle at the bottom, halo at the top) is common, much more than in Sweden, and often autumn.
 - [infrastructure|medium] Snow poles have a small white section near the top; Sweden's and Norway's sit in the middle.
 - [signs|medium] Chevrons are yellow arrows on black (also Norway); Sweden's are yellow on blue.
+- [terrain|medium] Smooth exposed bedrock beside the road separates Finland from the flat, rock-free Baltics.
+- [architecture|weak] Low red-brick houses lean to Finland; red wooden houses lean to Sweden.
 ### Regions
 - **Åland**: Swedish-speaking islands with Swedish-style red asphalt.
 - **Lapland (north)**: Stunted, thin trees where only conifers keep their needles.
+- **Lapland (signs)**: Sámi beside Finnish on signs.
 ### Confusions
 - EE: Estonian has õ and uses "tee".
 - SE: Swedish å, red asphalt, short dashes.
@@ -354,6 +370,18 @@ summary: Huge and varied. French bollards, plates with two blue strips and Frenc
 - [road_lines|strong] On small roads, pairs of tiny offset rectangles mark the edges; unique to France.
 - [architecture|medium] Navy house-number plates with a decorative outline and white digits (also common in Croatia).
 - [road_lines|medium] Dashed lines that are long, thin and closely spaced: the classic French rhythm (the UK's gaps are slightly larger).
+- [poles|medium] A small cone on top of the pole.
+- [signs|strong] The first two digits of phone numbers give the zone: 01 Paris, 02 northwest, 03 northeast, 04 southeast, 05 southwest.
+- [architecture|medium] Wooden shutters on the outside of the windows; also Italy, Croatia and coastal Spain.
+### Regions
+- **Dijon and Burgundy**: Pinkish-red road surface.
+- **Hauts-de-France**: Red brick houses, as across the border in Belgium.
+- **Normandy**: Timber-framed houses with dark roofs.
+- **Mediterranean south**: Olive trees, vineyards and umbrella-shaped pines on dry, rocky ground.
+- **Landes (southwest)**: Endless planted pines on pale sandy soil. It can pass for Florida, so check the road.
+- **Basque Country**: Signs in French and Basque (many x, k and tz).
+- **Limoges area**: Houses built from rough, uneven stone.
+- **Corsica**: Large, steep mountains right beside the sea.
 ### Confusions
 - BE: Belgian plates have red text and no right-hand strip.
 - LU: Yellow plates.
@@ -384,9 +412,12 @@ summary: Forests, farmland and orderly towns. The German bollard, yellow town si
 - [signs|medium] Chevrons are red arrows on white.
 - [signs|weak] Pedestrian sign with a belted figure, like Luxembourg, but German ones show four corner bolts.
 - [bollards|weak] Some German bollards use an orange-yellow reflector; don't send Spain on that alone.
+- [bollards|strong] At junctions the bollard reflector is orange. Sweden uses a very similar bollard but without the orange one.
 ### Regions
 - **Around Berlin and the southwest**: B-type guardrails dominate.
 - **Northwest and west of Frankfurt**: A-type guardrails dominate.
+- **Lusatia (Cottbus, Bautzen)**: Bilingual German and Sorbian signs; Sorbian looks Slavic (ć, ž, ř).
+- **Berlin**: Green-painted, old-fashioned street lamps; some eastern cities have them too.
 ### Confusions
 - LU: Luxembourg bollard has three pins and plates are yellow.
 - AT: Black-cap bollard with dark red reflector, Alpine.
@@ -408,6 +439,8 @@ summary: Greek script is decisive. Dry hills, olive trees, tall wooden poles and
 - [landmarks|medium] Small roadside shrines (kandylakia) like tiny chapels on posts.
 - [vegetation|medium] Olive groves, cypress, dry scrub.
 - [road_lines|strong] Almost every paved road has all-white lines with a faded double white centre line; people miss this constantly.
+### Regions
+- **Aegean islands**: White, flat-roofed houses on dry, treeless hills.
 ### Confusions
 - CY: Cyprus also uses Greek but drives on the left.
 - BG: Cyrillic, not Greek.
@@ -452,6 +485,8 @@ summary: Treeless volcanic landscape with yellow bollards: one of the easiest co
 - [car|medium] White car with a long ribbed antenna; a white 'ghost' of the car shows in the blur.
 - [bollards|strong] Bollards with a bright yellow base and a trapezoid grey reflector on almost every road.
 - [car|weak|meta] Truck blur at the bottom of the image, like the Faroes.
+### Regions
+- **Around Reykjavik** [meta]: The red Google car is normally only seen here.
 ### Confusions
 - FO: Faroe Islands are greener and steeper, no yellow bollards.
 - NO: Norway has trees and yellow centre lines.
@@ -478,6 +513,7 @@ summary: Left-hand traffic in Europe with yellow edge lines, bilingual signs and
 - [road_lines|medium] Narrow lanes with grass growing down the middle.
 - [architecture|medium] Less red brick than the UK: white and grey houses, more black roofs.
 - [infrastructure|weak] Metal gates with rounded corners.
+- [architecture|medium] Bungalows set back behind a lawn and long driveway, with a gate between pale walls.
 ### Regions
 - **West coast and the north**: Mountainous and barer than the flat centre.
 ### Confusions
@@ -509,6 +545,8 @@ summary: Plates with two blue strips, shutters, terracotta and black-tipped boll
 - [infrastructure|weak] Guardrail ends usually have two points (sometimes three).
 ### Regions
 - **Southeast (Puglia, around Bari)**: Flat and dry with olive-type trees everywhere.
+- **North (Po valley)**: Wooden shutters on most windows; the plain is often hazy.
+- **South Tyrol**: Italian and German together on signs.
 ### Confusions
 - SM: Same bollard, but bollards everywhere and hilly; small white plates.
 - AL: Same bollard; Albanian text, sky rifts.
@@ -580,6 +618,7 @@ summary: Flat Baltic country. "g." for street, triangular bollards and red-borde
 - [signs|medium] Warning and yield signs have a thick white outline and a very large white inner triangle.
 - [infrastructure|medium] Orange reflectors on guardrails.
 - [script|strong] Street names end in 'g.' (gatvė), unique to Lithuania.
+- [road_lines|medium] Long dashed edge or centre lines that can look French.
 ### Confusions
 - LV: Flat bollards, "iela".
 - PL: Red-and-white bollards, ł.
@@ -664,6 +703,9 @@ summary: Steep mountains to the sea, narrow roads, rusty guardrails and occasion
 - [bollards|medium] Black-cap bollard with red reflector, like Slovenia/Austria.
 - [infrastructure|medium] Red trapezoid reflectors on A-type guardrails (B-type guardrails also occur).
 - [terrain|medium] High, heavily forested mountains with bare rock faces, and exposed rock and rock walls right by the road.
+- [car|medium|meta] Two antennas exist: the longer one with four or five bumps comes with sky rifts, the short one comes without. Albania follows the same rule.
+- [poles|medium] Concrete poles with many flat sides.
+- [plates|strong] One blue strip on the left; Albanian plates have two.
 ### Confusions
 - AL: Albanian text with ë; wider roads.
 - RS: Serbia uses Cyrillic more and its car lacks an antenna.
@@ -715,9 +757,11 @@ summary: Few covered roads; the Gen 3 car never has an antenna.
 - [signs|medium] Signs are bilingual: Macedonian Cyrillic plus Latin transliteration, often with the lettering on the left.
 - [infrastructure|medium] A-type guardrails (open, rounded profile) often with red reflectors.
 - [bollards|weak] Croatian-looking bollards appear; with Cyrillic text that points here (Montenegro can look similar).
+- [plates|medium] Older plates have a red border, often with a blue strip stuck on afterwards.
 ### Regions
 - **Kičevo southward (E65)** [meta]: A big green truck follows the antenna-less car.
 - **Eastern highways** [meta]: Dead flies smeared on the camera lens.
+- **North of Kičevo**: Albanian flags everywhere: the area is mostly ethnic Albanian.
 ### Confusions
 - RS: Also no antenna, but flat guardrails and letters Ђ, Ћ.
 - BG: Car has an antenna; blue signs.
@@ -746,8 +790,11 @@ summary: Fjords and mountains with yellow dashed centre lines, unusual in Europe
 - [signs|medium] Sign posts with a round metal sleeve that stops halfway up, fixed with three bolts; bus-stop signs are unique.
 - [signs|weak] Many signs have four bolts top and bottom, closer together than Hungary's.
 - [signs|medium] Chevrons are yellow arrows on black.
+- [poles|medium] Wooden poles with a metal cap on top, as in the rest of the Nordics.
+- [terrain|medium] Real hills are normal in Norway, possible in Sweden and uncommon in Finland.
 ### Regions
 - **Far north**: Almost treeless, low tundra vegetation.
+- **North**: Short, crooked birches and pink fireweed.
 ### Confusions
 - SE: Swedish centre lines are white.
 - FI: Finnish yellow lines are solid and the language differs.
@@ -771,6 +818,13 @@ summary: Flat plains with holy poles, red-and-white bollards and Polish letters.
 - [road_lines|medium] Double white centre lines are common; in the EU otherwise mostly Greece and Denmark.
 - [poles|medium] Holed concrete poles whose holes stop before the bottom, unlike Hungary, Romania and Belgium.
 - [script|medium] Polish: lots of z and y, and long consonant clusters such as 'prz'.
+- [road_lines|weak] Concrete slab roads turn up, a former Eastern Bloc habit less often seen in Czechia or Slovakia.
+- [signs|medium] Grey backs on road signs.
+### Regions
+- **South and west**: Real red roof tiles and German-looking houses are more common here and in old Prussian areas than around Warsaw or the east.
+- **Centre**: Flat-roofed, box-shaped houses.
+- **East**: Old wooden houses in a Russian style.
+- **Kraków, Katowice and Zakopane**: Real hills only occur in the deep south.
 ### Confusions
 - HU/RO: Holes reach the ground.
 - CZ: Orange-reflector bollards, Czech letters.
@@ -808,6 +862,7 @@ summary: Atlantic Iberia: eucalyptus, terracotta, tiny bollards and a yellow str
 - [architecture|medium] Bright white houses with red roofs.
 ### Regions
 - **Azores**: Volcanic islands, mostly Gen 2, rock walls, dark red or black soil, big mountains.
+- **Alentejo**: Cork oaks and umbrella-shaped stone pines scattered over dry grass.
 ### Confusions
 - ES: Spanish shark bollard, ñ, E plates.
 - BR: Portuguese too, but red soil and Mercosur plates.
@@ -830,6 +885,9 @@ summary: Holy poles with white-painted bottoms, Romanian ș/ț, and village life
 - [infrastructure|strong] Kilometre-marker boxes beside the road in white, blue or red; unique to Romania.
 - [road_lines|medium] Dashed outer edge lines are common (elsewhere mainly Sweden and France), and lines are noticeably thicker than in Bulgaria.
 - [poles|medium] Very thick concrete poles with holes running all the way down, often with a yellow sticker.
+- [infrastructure|medium] Tall hand-built haystacks around a pole, all over the countryside.
+- [vegetation|weak] Huge sunflower fields.
+- [signs|medium] Backs of signs are black; Bulgaria's are not.
 ### Regions
 - **Constanța county**: Black-and-white striped concrete poles.
 ### Confusions
@@ -856,6 +914,9 @@ summary: Vast. Russian Cyrillic, long white plates with no EU strip, and bollard
 - [road_lines|medium] Double white centre lines are most common, but all-yellow, yellow-edge and yellow-centre lines all occur.
 - [car|strong|meta] Black-backed Google car with a long antenna, in dark flat Gen 3 imagery: almost only Russia (rarely Spain and Italy).
 - [other|medium] Coverage in the north and east is only a few roads and towns; don't guess empty Siberia unless you know the road.
+- [infrastructure|strong] Heating or gas pipes running above ground beside houses and arching over driveways; also in neighbouring ex-Soviet countries.
+- [infrastructure|medium] Guardrails striped black and white; Ukraine has them too.
+- [signs|medium] Petrol stations hint at the region: Tatneft in Tatarstan, Bashneft in Bashkortostan.
 ### Regions
 - **Moscow region**: Taller trees than elsewhere in Russia.
 - **Siberia / Far East**: Kite-shaped bollards on poles.
@@ -865,6 +926,14 @@ summary: Vast. Russian Cyrillic, long white plates with no EU strip, and bollard
 - **Around Surgut**: Sandy roadsides.
 - **Sakhalin**: Giant cabbage-like roadside plants (also in Hokkaido).
 - **Southwest, next to Kazakhstan**: Dry steppe with dark agricultural fields, mostly winter coverage.
+- **Tatarstan and Bashkortostan**: Signs with ә, ө, ү or һ next to Russian: Tatar or Bashkir.
+- **Saratov**: Pale, very sandy soil.
+- **Pskov**: Distinctly brown soil.
+- **South**: Only broadleaf trees, with no birch or pine.
+- **Urals**: Hills covered in birch.
+- **Vladivostok and Primorye**: Few birches, larch and lush Asian-looking broadleaf forest over brown soil.
+- **Far East (cars)**: Most cars are Japanese imports with the steering wheel on the right, while traffic drives on the right.
+- **Dagestan**: Many old Ladas and mosques in a dry mountain landscape.
 ### Confusions
 - UA: і, ї, є; red Google car.
 - BG: EU plates; ъ heavy.
@@ -907,6 +976,7 @@ summary: Flat north, hilly south. The antenna-less car plus flat guardrails solv
 - [signs|medium] Yellow town-name signs, not seen elsewhere in Europe.
 - [plates|medium] Older plates have no blue strip; with Cyrillic and a European look that means Serbia. Newer plates have a blue strip without EU stars.
 - [architecture|weak] Mortar between the corner roof tiles, as in Bulgaria; the bollard tells them apart.
+- [terrain|medium] Flat in the north (Vojvodina), hilly in the south.
 ### Regions
 - **Čačak**: The only big city covered in autumn.
 ### Confusions
@@ -929,6 +999,9 @@ summary: Mountainous twin of Czechia, sharing its bollards.
 - [terrain|medium] More mountainous than Czechia; hills near the Czech border become real mountains.
 - [poles|medium] Plain cylindrical concrete poles everywhere, often two standing side by side (wooden pairs too).
 - [signs|medium] Town-entry signs have more white space and smaller, bolder text than Czech ones.
+### Regions
+- **West**: Yellow circles painted on the utility poles.
+- **East**: Cyrillic (Rusyn or Ukrainian, with і) next to Slovak on village signs.
 ### Confusions
 - CZ: ř and ů; flatter.
 - HU: Hungarian bollards also appear in southern Slovakia.
@@ -951,6 +1024,8 @@ summary: Densely forested Alpine country.
 - [architecture|medium] Alpine houses: white and pastel walls, imitation tile roofs.
 - [road_lines|weak] Yellow markings for bus stops and special lanes are common.
 - [infrastructure|strong] Kilometre markers with a yellow rectangle top left, a large number top right and the distance bottom right.
+- [signs|strong] House numbers are green in Ljubljana and red in most of the rest of the country.
+- [infrastructure|weak] Roads cracked along the outer edge, less common in Austria.
 ### Confusions
 - AT: German text, darker reflector.
 - HR: ć and đ; checkerboard plates.
@@ -981,10 +1056,15 @@ summary: Dry interior, green north. The "shark" bollard and E plates are everywh
 - [signs|weak] No-hunting signs split diagonally into black and white.
 - [infrastructure|weak] Guardrails with yellow or orange reflectors.
 - [script|medium] Street names begin with 'Calle'; the domain is .es.
+- [poles|medium] Metal lattice poles, more common than in Portugal.
 ### Regions
 - **Extremadura**: Bollards with a green top.
 - **Canary Islands**: Volcanic, very mountainous, black soil in the north, palms and planted-looking vegetation.
 - **Balearic Islands (Mallorca, Ibiza)**: Dry island landscape with mountains and stone walls.
+- **Basque Country**: Big cut stones on the corners of houses.
+- **Galicia and the north coast**: Green hills with planted eucalyptus and grey roofs.
+- **Andalusia**: Olive trees in dotted grids over whole hillsides.
+- **Canary Islands**: Dark volcanic ground with the white, blue and yellow island flag on signs.
 ### Confusions
 - PT: Portuguese ã/õ; yellow strip on plates.
 - AD: Mountains and Catalan with Spanish infrastructure.
@@ -1016,8 +1096,11 @@ summary: Forest, lakes and red houses with very short outer road dashes.
 - [signs|weak] White 'M' passing-place signs on small roads (also Norway, in a different font).
 - [script|strong] Street names ending in -vägen or -gatan (abbreviated v. or g.).
 - [car|medium|meta] Older coverage shows a red Google car; a white car with the EU tab and small antenna appears in Sweden and Turkey.
+- [terrain|medium] Bare rock showing through forest and road cuttings; the Baltics have none.
 ### Regions
 - **Åland (Finnish islands)**: Pink roads and almost all Gen 2 coverage.
+- **South**: German-looking bollards beside red wooden houses.
+- **South (Skåne, Öland, Gotland)**: Dry stone walls along the fields, south of Stockholm.
 ### Confusions
 - NO: Yellow centre lines.
 - FI: Finnish words; white band high on snow poles.
@@ -1061,6 +1144,7 @@ summary: Wide plains, rough roads and the red Google car.
 - [infrastructure|weak] Poor road quality.
 - [infrastructure|medium] Poor roads everywhere: tar patches and cracks.
 - [terrain|medium|meta] Flat and dark, gloomy-looking Gen 3 imagery (driven around 2019), often with smudges on the camera.
+- [car|medium|meta] Usually a red car. A white or grey car with a short antenna is a rare Ukrainian one; a white car with a long antenna is Russian.
 ### Confusions
 - RU: ы and э; no red car.
 
@@ -1091,8 +1175,18 @@ summary: Left-hand traffic with white front and yellow rear plates.
 - [road_lines|weak] Cat's eyes (reflective studs) between the lane lines.
 - [signs|weak] Chevrons are white arrows on black.
 - [infrastructure|medium] No pedestrian crossing signs; crossings are marked by black-and-white posts with a yellow globe (Belisha beacons).
+- [vegetation|medium] Gorse: dense, spiny bushes with bright yellow flowers, along Europe's Atlantic side (Britain, Ireland, Brittany, northern Spain).
+- [road_lines|strong] Solid white edge lines rule out the Republic of Ireland, which paints them yellow.
+- [signs|medium] In England, A-road numbers start with the sector: A2xx southeast, A3xx southwest, A1xx east, A5xx northwest, A6xx north; A7xx to A9xx are Scotland. Northern Ireland has its own numbering.
+- [vegetation|weak] Bright yellow oilseed rape fields lean to England.
 ### Regions
 - **Scotland**: Mountainous, rougher shrubland, Gaelic on signs.
+- **Scotland (single-track roads)**: "Passing place" signs, most common in the Highlands.
+- **Scotland (landscape)**: If Britain looks like Norway, with conifers and bare hills, it is Scotland.
+- **Wales**: Stone walls and sheep pasture with few trees; "Araf" (slow) painted on the road.
+- **Northern Ireland**: Long insulators on the poles, houses set far back from the road, and rolling hills with UK plates and white lines.
+- **East Anglia**: Very flat, drained fields with ditches and few trees.
+- **Birmingham**: Yellow stickers on the poles.
 ### Confusions
 - IE: White plates both ends, yellow edge lines.
 - MT: Mediterranean stone architecture.
@@ -1114,6 +1208,9 @@ summary: Looks like Greece but drives on the left.
 - [poles|medium] Red-tinted, California-like wooden poles with yellow or white stickers, especially in the northwest forest.
 - [bollards|medium] Bollards with a red square at the top, more often than in Greece.
 - [plates|medium] Yellow rear plates, white front plates, and red plates on rental cars.
+- [signs|strong] Chevrons are red and white; Greece uses black and white.
+- [road_lines|medium] A single white centre line, where Greece often has a double one.
+- [bollards|medium] Australian-looking bollards, but clearly thicker.
 ### Regions
 - **Troodos (northwest forest)**: Pine forest that looks like California; driving on the left gives it away.
 ### Confusions
@@ -1135,6 +1232,9 @@ summary: Small Balkan country with Albanian-language signs. Its two-word street 
 - [infrastructure|medium] A-type guardrails with red trapezoid reflectors, as in Montenegro.
 - [terrain|medium] Forested mountains with exposed rock and reddish dirt by the road, like Montenegro and Serbia.
 - [climate|weak] Coverage was not all driven in summer: autumn colours are common.
+- [people|strong] Albanian, US and NATO flags, and even statues of American presidents.
+- [script|medium] "Sh.p.k." (limited company) on shop signs is Albanian and rules out Serbia.
+- [people|weak] Swiss and German flags or plates: a large diaspora comes home for the summer.
 ### Confusions
 - AL: Albania has the Italian bollard, more red-brown dry dirt and a coastline; no "Ulica" on street signs.
 - RS: Serbia writes in Cyrillic and has its own bollard with the reflector on one side.
@@ -1156,6 +1256,15 @@ summary: Caucasus country with its own alphabet. If you can read the script as G
 - [road_lines|medium] Mostly all-white road lines with double white centre lines, like Russia; outer yellow lines are uncommon.
 - [poles|medium] Square concrete poles are common.
 - [vegetation|weak] Heavily forested roads and autumn coverage help separate it from Turkey.
+- [terrain|strong] Place yourself by the mountains: the tall, stark Greater Caucasus lies to the north, with only smaller hills in the centre and south.
+- [plates|weak] Plates carry no regional code, so they never give the region.
+- [vehicles|medium] White Ford Transit and Mercedes Sprinter vans are everywhere, often with a black bonnet cover.
+- [other|strong] Never guess Abkhazia or South Ossetia: there is no coverage.
+### Regions
+- **South**: Dry, brown, lower hills; it can look like Armenia.
+- **West**: Palm trees and very green lowland, from Kutaisi to the Black Sea coast.
+- **Batumi and Poti**: At Batumi the mountains rise right behind the town; at Poti the land to the east is flat.
+- **Adjara (Batumi)**: The regional flag, blue and white stripes with the Georgian cross in the corner, hangs beside the national one.
 ### Confusions
 - TR: Turkey looks similar but writes in Latin script, has yellow-black intersection signs and different plates.
 - RU: Russia shares double white centre lines but writes in Cyrillic and has the black-backed long-antenna car.

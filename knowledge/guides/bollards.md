@@ -32,6 +32,8 @@ Bollards (delineator posts) are small, but in Europe they often decide the count
 | Switzerland | German style or a rounded bowling-pin |
 | Russia | Lots of them at junctions; "kite on a stick" in Siberia |
 
+The Australian-style post also turns up in Turkey and Uruguay, and now and then in the Netherlands and Romania. In North America, bollards point to a state: a diamond reflector is Montana or South Dakota, three round reflectors are Colorado or New Mexico, green posts are Idaho or Colorado.
+
 ## Elsewhere
 
 | Country | Bollard |
