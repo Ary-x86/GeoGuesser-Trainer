@@ -551,3 +551,10 @@ What he teaches beyond single clues:
 | [8tG290gT55M](https://www.youtube.com/watch?v=8tG290gT55M) | Geoguessr Pro vs Trucker | US |
 
 Also read, nothing new added from them: EPXBvg3h-Os, UXaSKnq-g4k, eAeUrspFKPY, WvOkFi6UTOs, wAKijelZiag, qN-gRXM5Djo, 9OnwUvBk1J8, JQhKMh55Y4I, 0badk6D0YkY, NTNLyfwK1gw, THmooSTEiMg.
+
+How the tips were checked:
+
+- Tips come from the explanation after a round, or from what zi8gzag says while guessing, not from the weaker player in a duel.
+- Where a tip has a picture, the place revealed at the end of the round was compared with the country of the tip. Tips that turned out to describe another place were moved or removed.
+- 125 pictures in `knowledge/photos.json` are cropped frames from these videos.
+- 24 starter locations (`tip-…` in `knowledge/seeds.json`) show one of these tips on Street View. The Florida pole and the Georgia reflectors are the exact spots from "1 Tip For Every US State on Geoguessr"; the others are places where the same thing is clearly visible.

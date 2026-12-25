@@ -51,3 +51,16 @@ Front matter `title`, `summary`, `order`, then Markdown.
 
 Starter locations. Each becomes a case file (source `seed`) with teaching notes. Use
 "Build starter cases" on the home page to grab Street View frames for them and analyse.
+
+A tip example (id `tip-…`, tag `tip-example`) also has `panoId`, `shots` (the camera angles that show
+the feature) and `tips`: `{ "country", "match" }`, where `match` is a unique piece of that country's
+clue or region text. The country page then links that tip to the case.
+
+## photos.json
+
+The photo trainer's picture list. Only the source is stored, never the image. A picture is either a
+Street View panorama (`panoId`, `heading`, `pitch`, `fov`) or a video frame:
+
+- `video`: `{ "id": YouTube id, "t": second, "box": [x, y, width, height] }`, box as fractions of the frame
+- `clue`: a unique piece of that country's clue or region text, so the picture shows up beside it
+- `also`: countries where the same thing is common, never offered as a wrong answer

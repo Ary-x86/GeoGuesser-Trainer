@@ -98,7 +98,7 @@ summary: Enormous. Portuguese, red soil and sectioned concrete poles.
 - **Northeast (sertão)**: Very dry and hot, distinctive fences.
 - **Mato Grosso do Sul**: Very red, almost pink soil.
 - **Rio de Janeiro and Espírito Santo**: Steep hills with huge faces of smooth bare rock.
-- **Maranhão, Piauí and Tocantins**: Babassu palms: big palms with long, upright feathery leaves, standing in large numbers.
+- **Maranhão, Piauí and Tocantins**: Babassu palms: big palms with long, upright feathery leaves, standing in large numbers. They reach into Pará and Ceará too, so look for a second clue.
 - **South (araucaria)**: Araucaria: a bare trunk with a flat, candelabra-shaped crown on top. Paraná, Santa Catarina and Rio Grande do Sul.
 - **Tocantins**: Very long grass along the road, with a single support beam on the poles.
 - **Santa Catarina**: Unusually fat concrete poles.
@@ -191,6 +191,7 @@ summary: Green mountains, yellow plates on every car and the Colombian cross.
 - [car|weak] Short antenna, sometimes none.
 - [signs|strong] Signposts painted bright white; Mexico leaves them unpainted.
 - [poles|medium] Round poles, sometimes with one flat side, which can look octagonal. Check the other sides before calling Mexico.
+- [vegetation|weak] Oil palm plantations; in Latin America also in Ecuador, Guatemala and southern Mexico.
 ### Regions
 - **Antioquia**: Poles painted with black and yellow bands around Medellín.
 ### Confusions
@@ -453,6 +454,8 @@ summary: Huge and varied. Yellow centre lines, mph and SPEED LIMIT signs.
 - **Arizona**: Purple and yellow at the bottom with a pale cyan sky, visible through the blur.
 - **Texas (plates)**: Front plates are required, unlike most southern states; plain black on white.
 - **Alaska (plants)**: Pink fireweed along the roads; common all around the Arctic Circle.
+- **Rocky Mountains (Utah, Colorado)**: Quaking aspen: pale, birch-like trunks in open groves at altitude. Birch needs the damp north and east.
+- **Mississippi Delta**: Cotton fields with white bolls in autumn, near the river.
 ### Confusions
 - CA: MAXIMUM signs, km/h.
 - MX: ALTO signs, octagonal poles.

@@ -1844,5 +1844,2842 @@
   "fov": 34,
   "date": "2025-03",
   "note": "PARE at a Montevideo corner, Uruguay."
+ },
+ {
+  "id": "detail-at-1",
+  "set": "detail",
+  "country": "AT",
+  "region": "Oberalm, Salzburg",
+  "panoId": "pMf_EcRNiRFFA-SB7q9SZg",
+  "lat": 47.718711,
+  "lng": 13.12677,
+  "heading": 278,
+  "pitch": 3,
+  "fov": 24,
+  "date": "2026-09",
+  "clue": "Town entry signs are white with a blue border",
+  "note": "White town sign with a blue border."
+ },
+ {
+  "id": "detail-au-1",
+  "set": "detail",
+  "country": "AU",
+  "region": "Melbourne",
+  "panoId": "PcK9W8oZc1epQzlUwkw5Lw",
+  "lat": -37.766025,
+  "lng": 144.903265,
+  "heading": 68,
+  "pitch": 3,
+  "fov": 65,
+  "date": "2021-04",
+  "clue": "Sports grounds with four tall posts",
+  "note": "Four goal posts in a row on a football oval."
+ },
+ {
+  "id": "detail-au-2",
+  "set": "detail",
+  "country": "AU",
+  "region": "Adelaide",
+  "panoId": "72_iUd8NSdm99b9HVVIp9w",
+  "lat": -34.923054,
+  "lng": 138.579507,
+  "heading": 90,
+  "pitch": 14,
+  "fov": 45,
+  "date": "2025-12",
+  "clue": "Stobie poles are two rusty steel beams",
+  "note": "Two steel beams with concrete between them."
+ },
+ {
+  "id": "detail-de-1",
+  "set": "detail",
+  "country": "DE",
+  "region": "Panschwitz-Kuckau, Saxony",
+  "panoId": "_sBU7JHsvmjNRe5mWhG33Q",
+  "lat": 51.241106,
+  "lng": 14.205419,
+  "heading": 224,
+  "pitch": -1,
+  "fov": 22,
+  "date": "2022-06",
+  "clue": "Bilingual German and Sorbian signs",
+  "note": "Panschwitz-Kuckau in German, Pančicy-Kukow in Sorbian."
+ },
+ {
+  "id": "plant-es-1",
+  "set": "vegetation",
+  "country": "ES",
+  "region": "Torredelcampo, Jaén",
+  "panoId": "d2O4Y0D5l6gu7vch6bIROw",
+  "lat": 37.781493,
+  "lng": -3.857243,
+  "heading": 172,
+  "pitch": -4,
+  "fov": 90,
+  "date": "2026-02",
+  "clue": "Olive trees in dotted grids",
+  "note": "Olive trees in a grid over the hillsides."
+ },
+ {
+  "id": "detail-us-1",
+  "set": "detail",
+  "country": "US",
+  "region": "North Lauderdale, Florida",
+  "panoId": "cVhbWlWUuJCXLeoqBvRNJg",
+  "lat": 26.212071,
+  "lng": -80.236558,
+  "heading": 310,
+  "pitch": 15,
+  "fov": 90,
+  "date": "2026-11",
+  "clue": "Massive concrete utility poles",
+  "note": "Tall concrete pole where other states use wood."
+ },
+ {
+  "id": "detail-us-2",
+  "set": "detail",
+  "country": "US",
+  "region": "Sylvania, Georgia",
+  "panoId": "4JxZ_SfFDcO0DD2SsG2rQA",
+  "lat": 32.539147,
+  "lng": -81.574517,
+  "heading": 172,
+  "pitch": -40,
+  "fov": 30,
+  "date": "2024-12",
+  "clue": "Raised 3D reflectors on both sides",
+  "note": "Raised reflectors beside the yellow line."
+ },
+ {
+  "id": "plant-fr-1",
+  "set": "vegetation",
+  "country": "FR",
+  "region": "Labouheyre, Landes",
+  "panoId": "XlNMn25QJKbIzGfh6nEfUg",
+  "lat": 44.195622,
+  "lng": -0.899131,
+  "heading": 180,
+  "pitch": -2,
+  "fov": 90,
+  "date": "2026-05",
+  "clue": "Endless planted pines on pale sandy soil",
+  "note": "Planted pines on both sides of a dead straight road."
+ },
+ {
+  "id": "detail-fr-1",
+  "set": "detail",
+  "country": "FR",
+  "region": "Bayonne, Basque Country",
+  "panoId": "Kz8LGWbSN_q_x95Ydu_SXw",
+  "lat": 43.480783,
+  "lng": -1.460474,
+  "heading": 187,
+  "pitch": 5,
+  "fov": 43,
+  "date": "2025-11",
+  "clue": "Signs in French and Basque",
+  "note": "Bayonne and Baiona, St Pierre-d'Irube and Hiriburu."
+ },
+ {
+  "id": "detail-hr-1",
+  "set": "detail",
+  "country": "HR",
+  "region": "Zagreb",
+  "panoId": "W3JTMW3s-v5JlYeUWdh0YQ",
+  "lat": 45.803796,
+  "lng": 15.964881,
+  "heading": 60,
+  "pitch": -15,
+  "fov": 37,
+  "date": "2011-10",
+  "clue": "Blue-painted fire hydrants",
+  "note": "Blue fire hydrant beside the pavement."
+ },
+ {
+  "id": "detail-id-1",
+  "set": "detail",
+  "country": "ID",
+  "region": "Bau-Bau, Southeast Sulawesi",
+  "panoId": "TnSO9EqxMm3BpNEhADD9Jw",
+  "lat": -5.487272,
+  "lng": 122.700405,
+  "heading": 82,
+  "pitch": 2,
+  "fov": 30,
+  "date": "2024-07",
+  "clue": "Korean Hangul on Indonesian signs",
+  "note": "Hangul on the Karya Baru market sign."
+ },
+ {
+  "id": "plant-jp-1",
+  "set": "vegetation",
+  "country": "JP",
+  "region": "Kakegawa, Shizuoka",
+  "panoId": "m7RlJaVlTAm_zNeb31Zgaw",
+  "lat": 34.815531,
+  "lng": 138.096348,
+  "heading": 303,
+  "pitch": -13,
+  "fov": 90,
+  "date": "2026-01",
+  "clue": "Tea grown in rounded, clipped rows",
+  "note": "Clipped, rounded rows of tea."
+ },
+ {
+  "id": "detail-kr-1",
+  "set": "detail",
+  "country": "KR",
+  "region": "Jeju",
+  "panoId": "yDeSrDni3lHn4BGvuyClVQ",
+  "lat": 33.557477,
+  "lng": 126.812701,
+  "heading": 323,
+  "pitch": -17,
+  "fov": 85,
+  "date": "2015-07",
+  "clue": "Low black lava-stone walls",
+  "note": "Wall of dark lava stones around a house."
+ },
+ {
+  "id": "plant-lk-1",
+  "set": "vegetation",
+  "country": "LK",
+  "region": "Nanu Oya, hill country",
+  "panoId": "sGw8fM1NQDq9bvIo8AdMKA",
+  "lat": 6.99903,
+  "lng": 80.741518,
+  "heading": 194,
+  "pitch": -3,
+  "fov": 90,
+  "date": "2022-01",
+  "clue": "Tea plantations on steep green slopes",
+  "note": "Tea covering the hills behind the road."
+ },
+ {
+  "id": "plant-my-1",
+  "set": "vegetation",
+  "country": "MY",
+  "region": "Kuala Selangor",
+  "panoId": "o33erdsqaIJLcaVLXELFsA",
+  "lat": 3.225275,
+  "lng": 101.359678,
+  "heading": 3,
+  "pitch": 10,
+  "fov": 90,
+  "date": "2024-04",
+  "clue": "Endless oil-palm plantations",
+  "note": "Oil palms planted in rows."
+ },
+ {
+  "id": "detail-us-3",
+  "set": "detail",
+  "country": "US",
+  "region": "Midland, Texas",
+  "panoId": "biw5pE11VnA3NfTWnEXr6Q",
+  "lat": 31.929977,
+  "lng": -102.178988,
+  "heading": 143,
+  "pitch": 1,
+  "fov": 23,
+  "date": "2024-03",
+  "clue": "Oil pumpjacks nodding",
+  "note": "Oil pumpjack in flat, dry scrub."
+ },
+ {
+  "id": "detail-us-4",
+  "set": "detail",
+  "country": "US",
+  "region": "Ridgeland, South Carolina",
+  "panoId": "8cB9bngRyeVxjxz3dghT6w",
+  "lat": 32.482009,
+  "lng": -80.983882,
+  "heading": 279,
+  "pitch": -14,
+  "fov": 32,
+  "date": "2013-06",
+  "clue": "Black direction signs mounted on top of stop signs",
+  "note": "Black S-27-67 sign above a stop sign."
+ },
+ {
+  "id": "plant-us-1",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Austin, Nevada",
+  "panoId": "fDeMODZP2MhBrh1Ri3GMjQ",
+  "lat": 39.490679,
+  "lng": -117.069696,
+  "heading": 180,
+  "pitch": -10,
+  "fov": 60,
+  "date": "2024-09",
+  "clue": "Sagebrush: low grey-green",
+  "note": "Blue-grey sagebrush on a dry slope."
+ },
+ {
+  "id": "plant-us-2",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Charlton County, Georgia",
+  "panoId": "BPt_w3hFgt52M0DNYtG-AA",
+  "lat": 30.948996,
+  "lng": -82.108655,
+  "heading": 87,
+  "pitch": -8,
+  "fov": 30,
+  "date": "2026-12",
+  "clue": "Palmetto: knee-high fan-shaped",
+  "note": "Saw palmetto under planted pines."
+ },
+ {
+  "id": "plant-vn-1",
+  "set": "vegetation",
+  "country": "VN",
+  "region": "Đồng Nai",
+  "panoId": "cHis_f4E_JBemUKy4ZMbGw",
+  "lat": 11.720122,
+  "lng": 106.879983,
+  "heading": 170,
+  "pitch": 3,
+  "fov": 90,
+  "date": "2019-08",
+  "clue": "Flat, with many palms, rubber plantations",
+  "note": "Rubber trees in rows on red soil."
+ },
+ {
+  "id": "plant-br-1",
+  "set": "vegetation",
+  "country": "BR",
+  "region": "Urubici, Santa Catarina",
+  "panoId": "evWeNsi4UQ-9J60sMo33Tg",
+  "lat": -28.020702,
+  "lng": -49.594723,
+  "heading": 286,
+  "pitch": 22,
+  "fov": 35,
+  "date": "2025-06",
+  "clue": "Araucaria: a bare trunk",
+  "note": "Araucaria crowns rising above the forest."
+ },
+ {
+  "id": "plant-ar-1",
+  "set": "vegetation",
+  "country": "AR",
+  "region": "Gaiman, Chubut",
+  "panoId": "3SEaSdjLSEPlqM8RumG8vA",
+  "lat": -43.307491,
+  "lng": -65.602276,
+  "heading": 90,
+  "pitch": -14,
+  "fov": 60,
+  "date": "2024-09",
+  "clue": "Tiny dark bushes and yellow grass",
+  "note": "Dry steppe with a thin wire fence."
+ },
+ {
+  "id": "detail-fi-1",
+  "set": "detail",
+  "country": "FI",
+  "region": "Utsjoki, Lapland",
+  "panoId": "GuP2SyJM44QXKjeq-rolRw",
+  "lat": 69.909746,
+  "lng": 27.027141,
+  "heading": 220,
+  "pitch": 2,
+  "fov": 20,
+  "date": "2025-08",
+  "clue": "Sámi beside Finnish on signs",
+  "note": "Direction sign with Finnish and Sámi names."
+ },
+ {
+  "id": "plant-mx-1",
+  "set": "vegetation",
+  "country": "MX",
+  "region": "Benjamín Hill, Sonora",
+  "panoId": "UmBzYThril-ibVhYCbxhGw",
+  "lat": 30.316147,
+  "lng": -111.098252,
+  "heading": 241,
+  "pitch": -2,
+  "fov": 22,
+  "date": "2026-07",
+  "clue": "Saguaro, the tall cactus",
+  "note": "Saguaro with two short arms."
+ },
+ {
+  "id": "detail-us-5",
+  "set": "detail",
+  "country": "US",
+  "region": "Montana or South Dakota",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 555,
+   "box": [
+    0.36,
+    0.16,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Roadside reflectors",
+  "note": "White diamond reflector on roadside post."
+ },
+ {
+  "id": "detail-us-6",
+  "set": "detail",
+  "country": "US",
+  "region": "Nevada",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 646.5,
+   "box": [
+    0.14,
+    0.2,
+    0.71,
+    0.789
+   ]
+  },
+  "clue": "Thick bollards with",
+  "note": "Thick dark bollard with white rectangle inside black rectangle."
+ },
+ {
+  "id": "detail-us-7",
+  "set": "detail",
+  "country": "US",
+  "region": "Idaho",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 630,
+   "box": [
+    0.3,
+    0.16,
+    0.68,
+    0.756
+   ]
+  },
+  "clue": "Green bollards; use",
+  "note": "Green roadside post with grey top beside dirt track."
+ },
+ {
+  "id": "detail-us-8",
+  "set": "detail",
+  "country": "US",
+  "region": "Washington",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 674,
+   "box": [
+    0.26,
+    0.28,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Brown bollards with",
+  "note": "Brown roadside post with two white reflectors."
+ },
+ {
+  "id": "plant-us-3",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Near Reno, Nevada",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 892,
+   "box": [
+    0.18,
+    0.2,
+    0.65,
+    0.722
+   ]
+  },
+  "clue": "Russian olive: small",
+  "note": "Large silver-leaved Russian olive tree in center."
+ },
+ {
+  "id": "plant-us-4",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Las Vegas, Nevada",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 1608,
+   "box": [
+    0.2,
+    0.4,
+    0.53,
+    0.589
+   ]
+  },
+  "clue": "Palo verde: a desert",
+  "also": [
+   "MX"
+  ],
+  "note": "Palo verde tree with green trunk and branches."
+ },
+ {
+  "id": "plant-us-5",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Wisconsin",
+  "video": {
+   "id": "UcmIVa-cEi8",
+   "t": 994.5,
+   "box": [
+    0.28,
+    0.22,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "Eastern white pine mixed",
+  "also": [
+   "CA"
+  ],
+  "note": "Pointed spruce and balsam fir behind white pine."
+ },
+ {
+  "id": "plant-us-6",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Southern Georgia",
+  "video": {
+   "id": "2u0d2_tl7E0",
+   "t": 1530,
+   "box": [
+    0.35,
+    0.35,
+    0.42,
+    0.467
+   ]
+  },
+  "clue": "Palmetto: knee-high",
+  "note": "Fan-shaped palmetto leaves at ground level."
+ },
+ {
+  "id": "plant-us-7",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Olympic Peninsula, Washington",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 591.5,
+   "box": [
+    0.42,
+    0.2,
+    0.46,
+    0.511
+   ]
+  },
+  "clue": "Dense, lush forest",
+  "also": [
+   "CA"
+  ],
+  "note": "Dense green forest with sword ferns and mossy branches."
+ },
+ {
+  "id": "plant-us-8",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Vermont",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 704,
+   "box": [
+    0.16,
+    0.28,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Striped maple: a small",
+  "also": [
+   "CA"
+  ],
+  "note": "Large green three-pointed maple leaves on leafy shrub."
+ },
+ {
+  "id": "plant-us-9",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Southeastern Missouri",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 1664,
+   "box": [
+    0.25,
+    0.25,
+    0.55,
+    0.611
+   ]
+  },
+  "clue": "Flooded rice fields",
+  "note": "Flat, bright green rice field in the American Midwest."
+ },
+ {
+  "id": "detail-us-9",
+  "set": "detail",
+  "country": "US",
+  "region": "Southern New England",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 187,
+   "box": [
+    0.14,
+    0,
+    0.86,
+    0.956
+   ]
+  },
+  "clue": "Dry stone walls running",
+  "also": [
+   "GB",
+   "IE"
+  ],
+  "note": "Dry stone wall beside road and woods."
+ },
+ {
+  "id": "detail-us-10",
+  "set": "detail",
+  "country": "US",
+  "region": "North Lauderdale, Florida",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 22.5,
+   "box": [
+    0.22,
+    0.16,
+    0.74,
+    0.822
+   ]
+  },
+  "clue": "Massive concrete utility",
+  "note": "Tall concrete utility pole with streetlight arm."
+ },
+ {
+  "id": "detail-us-11",
+  "set": "detail",
+  "country": "US",
+  "region": "Wisconsin",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 401.5,
+   "box": [
+    0.28,
+    0.24,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "High-voltage warning",
+  "note": "High voltage warning sign on wooden utility pole."
+ },
+ {
+  "id": "detail-us-12",
+  "set": "detail",
+  "country": "US",
+  "region": "California",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 652.5,
+   "box": [
+    0.5,
+    0.55,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "A black line painted",
+  "note": "Double yellow centre lines with black line painted between them."
+ },
+ {
+  "id": "detail-us-13",
+  "set": "detail",
+  "country": "US",
+  "region": "Sylvania, Georgia",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 37.5,
+   "box": [
+    0.32,
+    0.4,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Raised 3D reflectors",
+  "note": "Small raised reflector beside yellow center line."
+ },
+ {
+  "id": "detail-us-14",
+  "set": "detail",
+  "country": "US",
+  "region": "Kentucky",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 276,
+   "box": [
+    0.2,
+    0.5,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Rumble strips on country",
+  "note": "Rumble strip pressed right up against the grass."
+ },
+ {
+  "id": "detail-us-15",
+  "set": "detail",
+  "country": "US",
+  "region": "Iowa",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 1085,
+   "box": [
+    0.28,
+    0.44,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Pale concrete roads",
+  "also": [
+   "CA"
+  ],
+  "note": "Pale concrete slab road with dark tar seams."
+ },
+ {
+  "id": "detail-us-16",
+  "set": "detail",
+  "country": "US",
+  "region": "Near Sioux Falls, South Dakota",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 532.5,
+   "box": [
+    0.25,
+    0.12,
+    0.6,
+    0.667
+   ]
+  },
+  "clue": "Pinkish-red road surface",
+  "note": "Pinkish-red paved road surface with lane markings."
+ },
+ {
+  "id": "detail-us-17",
+  "set": "detail",
+  "country": "US",
+  "region": "Virginia",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 78,
+   "box": [
+    0.22,
+    0.16,
+    0.65,
+    0.722
+   ]
+  },
+  "clue": "Extra thick yellow",
+  "also": [
+   "CA"
+  ],
+  "note": "Two thick yellow centre lines on asphalt road."
+ },
+ {
+  "id": "detail-us-18",
+  "set": "detail",
+  "country": "US",
+  "region": "Oregon",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 662.5,
+   "box": [
+    0.22,
+    0.16,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Speed signs often read",
+  "note": "White speed sign reading SPEED 55."
+ },
+ {
+  "id": "detail-us-19",
+  "set": "detail",
+  "country": "US",
+  "region": "Ridgeland, South Carolina",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 47.5,
+   "box": [
+    0.3,
+    0.1,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "Black direction signs",
+  "note": "Black direction sign S-27-66 mounted above red STOP sign."
+ },
+ {
+  "id": "detail-us-20",
+  "set": "detail",
+  "country": "US",
+  "region": "Graham, North Carolina",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 61.5,
+   "box": [
+    0.26,
+    0.26,
+    0.53,
+    0.589
+   ]
+  },
+  "clue": "White number plates",
+  "note": "White number tags on stop sign post."
+ },
+ {
+  "id": "detail-us-21",
+  "set": "detail",
+  "country": "US",
+  "region": "South Burlington, Vermont",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 215.5,
+   "box": [
+    0.32,
+    0.34,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Green plaques with",
+  "note": "Green plaque with numbers on stop sign post."
+ },
+ {
+  "id": "detail-us-22",
+  "set": "detail",
+  "country": "US",
+  "region": "Minnesota",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 417,
+   "box": [
+    0.38,
+    0.26,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Yellow rectangular",
+  "note": "Yellow rectangular marker with black triangle on post."
+ },
+ {
+  "id": "detail-us-23",
+  "set": "detail",
+  "country": "US",
+  "region": "Lansing, Michigan",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 346,
+   "box": [
+    0.26,
+    0.1,
+    0.53,
+    0.589
+   ]
+  },
+  "clue": "Stop signs and other",
+  "note": "Red STOP sign mounted on two metal posts."
+ },
+ {
+  "id": "detail-us-24",
+  "set": "detail",
+  "country": "US",
+  "region": "West Virginia",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 87,
+   "box": [
+    0.4,
+    0.44,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "County road numbers",
+  "note": "White circle with 5 over 3 on green road sign."
+ },
+ {
+  "id": "detail-us-25",
+  "set": "detail",
+  "country": "US",
+  "region": "Missouri",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 448.5,
+   "box": [
+    0.3,
+    0.2,
+    0.42,
+    0.467
+   ]
+  },
+  "clue": "About half the states",
+  "note": "Missouri state highway shield with number 3 on post."
+ },
+ {
+  "id": "detail-us-26",
+  "set": "detail",
+  "country": "US",
+  "region": "Oklahoma",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 498.5,
+   "box": [
+    0.32,
+    0.42,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Patches of red soil",
+  "note": "Red soil patch in green grass field."
+ },
+ {
+  "id": "plant-us-10",
+  "set": "vegetation",
+  "country": "US",
+  "region": "North Dakota",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 540,
+   "box": [
+    0.25,
+    0.12,
+    0.6,
+    0.667
+   ]
+  },
+  "clue": "Many small roadside",
+  "also": [
+   "CA"
+  ],
+  "note": "Large pond beside dirt road in flat fields."
+ },
+ {
+  "id": "detail-us-27",
+  "set": "detail",
+  "country": "US",
+  "region": "Tahlequah, Oklahoma",
+  "video": {
+   "id": "M-8QIxcEqrc",
+   "t": 660.5,
+   "box": [
+    0.3,
+    0.26,
+    0.23,
+    0.256
+   ]
+  },
+  "clue": "Cherokee syllabary",
+  "note": "Cherokee syllabary above STOP on red stop sign."
+ },
+ {
+  "id": "detail-ca-1",
+  "set": "detail",
+  "country": "CA",
+  "region": "Iqaluit, Nunavut",
+  "video": {
+   "id": "M-8QIxcEqrc",
+   "t": 1655.5,
+   "box": [
+    0.32,
+    0.2,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "Inuktitut syllabics",
+  "note": "Inuktitut syllabic text on museum sign above French and English."
+ },
+ {
+  "id": "plant-ca-1",
+  "set": "vegetation",
+  "country": "CA",
+  "region": "Prince Edward Island",
+  "video": {
+   "id": "vvTRQlk_JnI",
+   "t": 1045,
+   "box": [
+    0.3,
+    0.12,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Pinkish-red soil by",
+  "note": "Pinkish-purple dirt road surface with shadows."
+ },
+ {
+  "id": "plant-ca-2",
+  "set": "vegetation",
+  "country": "CA",
+  "region": "Quebec",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 269,
+   "box": [
+    0.22,
+    0.06,
+    0.554,
+    0.615
+   ]
+  },
+  "clue": "Ferns under the trees",
+  "also": [
+   "US"
+  ],
+  "note": "Dense green ferns covering the roadside under trees."
+ },
+ {
+  "id": "detail-ca-2",
+  "set": "detail",
+  "country": "CA",
+  "region": "Quebec",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 252,
+   "box": [
+    0.22,
+    0.4,
+    0.53,
+    0.589
+   ]
+  },
+  "clue": "A single unbroken yellow",
+  "also": [
+   "US",
+   "MX"
+  ],
+  "note": "Single solid yellow centre line on road."
+ },
+ {
+  "id": "detail-au-3",
+  "set": "detail",
+  "country": "AU",
+  "region": "Melbourne",
+  "video": {
+   "id": "hnZde_kxYMg",
+   "t": 629.5,
+   "box": [
+    0,
+    0.46,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Sports grounds with",
+  "note": "Four white Australian rules football goalposts on grass at left."
+ },
+ {
+  "id": "plant-au-1",
+  "set": "vegetation",
+  "country": "AU",
+  "region": "Canberra",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 550,
+   "box": [
+    0.4,
+    0.26,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Old eucalyptus with",
+  "note": "Wide-canopied pale eucalyptus tree beside road."
+ },
+ {
+  "id": "detail-au-4",
+  "set": "detail",
+  "country": "AU",
+  "region": "Adelaide",
+  "video": {
+   "id": "HoNChTSXueQ",
+   "t": 222,
+   "box": [
+    0.22,
+    0.14,
+    0.77,
+    0.856
+   ]
+  },
+  "clue": "White plastic poles",
+  "note": "White plastic pole with red cap."
+ },
+ {
+  "id": "detail-au-5",
+  "set": "detail",
+  "country": "AU",
+  "region": "Melbourne",
+  "video": {
+   "id": "hnZde_kxYMg",
+   "t": 1977,
+   "box": [
+    0.34,
+    0.64,
+    0.32,
+    0.356
+   ]
+  },
+  "clue": "Dark bluestone gutters",
+  "note": "Bluestone cobbled laneway between red brick walls."
+ },
+ {
+  "id": "plant-au-2",
+  "set": "vegetation",
+  "country": "AU",
+  "region": "Adelaide",
+  "video": {
+   "id": "HoNChTSXueQ",
+   "t": 264.5,
+   "box": [
+    0.22,
+    0.1,
+    0.77,
+    0.856
+   ]
+  },
+  "clue": "Bunya pines: tall",
+  "note": "Dome-shaped crown of a bunya pine against the night sky."
+ },
+ {
+  "id": "detail-nz-1",
+  "set": "detail",
+  "country": "NZ",
+  "region": "North Island",
+  "video": {
+   "id": "HsU7sF9hzxs",
+   "t": 398.5,
+   "box": [
+    0.35,
+    0.3,
+    0.45,
+    0.5
+   ]
+  },
+  "clue": "Fences with far too",
+  "note": "Many wooden posts packed close together."
+ },
+ {
+  "id": "plant-br-2",
+  "set": "vegetation",
+  "country": "BR",
+  "region": "Mato Grosso do Sul",
+  "video": {
+   "id": "rJ2_-rMURUQ",
+   "t": 405.5,
+   "box": [
+    0.27,
+    0.24,
+    0.49,
+    0.544
+   ]
+  },
+  "clue": "Very red, almost pink",
+  "also": [
+   "PY",
+   "AR"
+  ],
+  "note": "Reddish-pink dirt road surface in foreground."
+ },
+ {
+  "id": "plant-br-3",
+  "set": "vegetation",
+  "country": "BR",
+  "region": "Serra dos Órgãos, Rio de Janeiro",
+  "video": {
+   "id": "WxjBqSM5sI8",
+   "t": 998,
+   "box": [
+    0.52,
+    0.42,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Steep hills with huge",
+  "note": "Steep mountain with large smooth bare rock face."
+ },
+ {
+  "id": "plant-br-4",
+  "set": "vegetation",
+  "country": "BR",
+  "region": "Ceará",
+  "video": {
+   "id": "2u0d2_tl7E0",
+   "t": 1121.5,
+   "box": [
+    0.36,
+    0.08,
+    0.42,
+    0.467
+   ]
+  },
+  "clue": "Babassu palms: big",
+  "note": "Many tall babassu palms along roadside."
+ },
+ {
+  "id": "detail-br-1",
+  "set": "detail",
+  "country": "BR",
+  "region": "Santa Catarina",
+  "video": {
+   "id": "_aCVALBeRZE",
+   "t": 1021.5,
+   "box": [
+    0.26,
+    0.1,
+    0.74,
+    0.822
+   ]
+  },
+  "clue": "Unusually fat concrete",
+  "note": "Fat concrete utility pole in front of wooden house."
+ },
+ {
+  "id": "detail-br-2",
+  "set": "detail",
+  "country": "BR",
+  "video": {
+   "id": "jjRs9BQetzM",
+   "t": 596,
+   "box": [
+    0.28,
+    0.2,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Roof tiles with a duck-bill",
+  "also": [
+   "PY",
+   "AR",
+   "UY"
+  ],
+  "note": "Reddish duck-bill shaped roof tiles on house."
+ },
+ {
+  "id": "detail-at-2",
+  "set": "detail",
+  "country": "AT",
+  "region": "Eugendorf, Salzburg",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 1372,
+   "box": [
+    0.34,
+    0.26,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Town entry signs are",
+  "note": "White town entry sign with blue border reading Eugendorf."
+ },
+ {
+  "id": "plant-ba-1",
+  "set": "vegetation",
+  "country": "BA",
+  "region": "Mostar",
+  "video": {
+   "id": "1boEtaNz-zk",
+   "t": 602,
+   "box": [
+    0.1,
+    0,
+    0.89,
+    0.989
+   ]
+  },
+  "clue": "Drier climate with",
+  "also": [
+   "HR",
+   "ME",
+   "AL",
+   "MK"
+  ],
+  "note": "Dry barren rocky mountains behind town."
+ },
+ {
+  "id": "plant-bd-1",
+  "set": "vegetation",
+  "country": "BD",
+  "region": "West of Dhaka",
+  "video": {
+   "id": "jjRs9BQetzM",
+   "t": 272,
+   "box": [
+    0.38,
+    0.12,
+    0.527,
+    0.586
+   ]
+  },
+  "clue": "Planted eucalyptus",
+  "also": [
+   "IN"
+  ],
+  "note": "Tall planted eucalyptus trees beside road and field."
+ },
+ {
+  "id": "detail-in-1",
+  "set": "detail",
+  "country": "IN",
+  "region": "Punjab",
+  "video": {
+   "id": "4wCs48m92X0",
+   "t": 1152,
+   "box": [
+    0.48,
+    0.3,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Pole top shaped like",
+  "also": [
+   "PK"
+  ],
+  "note": "Utility pole with crown-shaped top beside road."
+ },
+ {
+  "id": "plant-in-1",
+  "set": "vegetation",
+  "country": "IN",
+  "region": "Uttar Pradesh",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 402,
+   "box": [
+    0.5,
+    0.22,
+    0.45,
+    0.5
+   ]
+  },
+  "clue": "Sugar cane is everywhere",
+  "also": [
+   "PK",
+   "BD"
+  ],
+  "note": "Dense green sugar cane field beside road."
+ },
+ {
+  "id": "detail-ar-1",
+  "set": "detail",
+  "country": "AR",
+  "region": "Córdoba",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 1328,
+   "box": [
+    0.28,
+    0.08,
+    0.36,
+    0.4
+   ]
+  },
+  "clue": "Thick concrete poles",
+  "note": "Thick crossbars on alternating sides of a concrete pole."
+ },
+ {
+  "id": "detail-ar-2",
+  "set": "detail",
+  "country": "AR",
+  "region": "Gaiman, Chubut",
+  "video": {
+   "id": "M-8QIxcEqrc",
+   "t": 807.5,
+   "box": [
+    0.66,
+    0.34,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Welsh words on signs",
+  "note": "Welsh text Croeso i'r Gaiman on roadside billboard."
+ },
+ {
+  "id": "plant-ar-2",
+  "set": "vegetation",
+  "country": "AR",
+  "region": "Misiones",
+  "video": {
+   "id": "pXkRlts_9R0",
+   "t": 103,
+   "box": [
+    0.25,
+    0.3,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Very red soil with",
+  "also": [
+   "BR",
+   "PY"
+  ],
+  "note": "Reddish-brown dirt road and soil beside green vegetation."
+ },
+ {
+  "id": "detail-co-1",
+  "set": "detail",
+  "country": "CO",
+  "video": {
+   "id": "cuvN0NHo8eg",
+   "t": 551,
+   "box": [
+    0.22,
+    0.18,
+    0.572,
+    0.636
+   ]
+  },
+  "clue": "Round poles, sometimes",
+  "also": [
+   "EC"
+  ],
+  "note": "Round pole with one flat side, easily mistaken for Mexico's octagonal pole."
+ },
+ {
+  "id": "detail-cr-1",
+  "set": "detail",
+  "country": "CR",
+  "video": {
+   "id": "pXkRlts_9R0",
+   "t": 1306.5,
+   "box": [
+    0.22,
+    0.06,
+    0.496,
+    0.551
+   ]
+  },
+  "clue": "Very tall concrete",
+  "also": [
+   "PA"
+  ],
+  "note": "Tall concrete utility pole beside road."
+ },
+ {
+  "id": "detail-cy-1",
+  "set": "detail",
+  "country": "CY",
+  "video": {
+   "id": "e08tNrMhdxI",
+   "t": 108.5,
+   "box": [
+    0.2,
+    0.3,
+    0.53,
+    0.589
+   ]
+  },
+  "clue": "Australian-looking",
+  "also": [
+   "AU",
+   "TR"
+  ],
+  "note": "Thick white bollard with a red reflector, on a road that drives on the left."
+ },
+ {
+  "id": "detail-de-2",
+  "set": "detail",
+  "country": "DE",
+  "region": "Kolkwitz, near Cottbus",
+  "video": {
+   "id": "M-8QIxcEqrc",
+   "t": 2321.5,
+   "box": [
+    0.28,
+    0.16,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Bilingual German and",
+  "note": "Bilingual German-Sorbian yellow road sign: Cottbus/Chosebuz, Kolkwitz/Gołkojce."
+ },
+ {
+  "id": "plant-fr-2",
+  "set": "vegetation",
+  "country": "FR",
+  "region": "Southwest",
+  "video": {
+   "id": "ZBlLwLwm5a4",
+   "t": 1251.5,
+   "box": [
+    0.3,
+    0.2,
+    0.55,
+    0.611
+   ]
+  },
+  "clue": "Gorse, a spiny bush",
+  "also": [
+   "GB",
+   "IE",
+   "ES"
+  ],
+  "note": "Dense gorse bushes covered in bright yellow flowers."
+ },
+ {
+  "id": "detail-gb-1",
+  "set": "detail",
+  "country": "GB",
+  "region": "Wales",
+  "video": {
+   "id": "VETVByi3PZk",
+   "t": 329,
+   "box": [
+    0.24,
+    0.34,
+    0.59,
+    0.656
+   ]
+  },
+  "clue": "Solid white edge lines",
+  "also": [
+   "IM",
+   "JE"
+  ],
+  "note": "Solid white edge line along right side of road."
+ },
+ {
+  "id": "plant-gb-1",
+  "set": "vegetation",
+  "country": "GB",
+  "region": "Scotland",
+  "video": {
+   "id": "VETVByi3PZk",
+   "t": 299,
+   "box": [
+    0.2,
+    0.06,
+    0.576,
+    0.64
+   ]
+  },
+  "clue": "If Britain looks like",
+  "also": [
+   "NO",
+   "IE"
+  ],
+  "note": "Conifer plantation, heather and open hills: Norway with British roads."
+ },
+ {
+  "id": "plant-gb-2",
+  "set": "vegetation",
+  "country": "GB",
+  "region": "Cambridgeshire",
+  "video": {
+   "id": "p9x-RwNP9yc",
+   "t": 161.5,
+   "box": [
+    0.36,
+    0.2,
+    0.403,
+    0.448
+   ]
+  },
+  "clue": "Very flat, drained",
+  "also": [
+   "NL",
+   "BE"
+  ],
+  "note": "Very flat dark fields stretching to horizon beside straight road."
+ },
+ {
+  "id": "plant-ge-1",
+  "set": "vegetation",
+  "country": "GE",
+  "region": "Near Batumi",
+  "video": {
+   "id": "E1pF8HvHeS4",
+   "t": 55.5,
+   "box": [
+    0.5,
+    0.16,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Palm trees and very",
+  "also": [
+   "TR"
+  ],
+  "note": "Palm trees and green lowland vegetation."
+ },
+ {
+  "id": "detail-ge-1",
+  "set": "detail",
+  "country": "GE",
+  "region": "Near Batumi",
+  "video": {
+   "id": "E1pF8HvHeS4",
+   "t": 1502.5,
+   "box": [
+    0.21,
+    0.29,
+    0.572,
+    0.636
+   ]
+  },
+  "clue": "White Ford Transit",
+  "note": "Ford Transit with the typical black bonnet cover."
+ },
+ {
+  "id": "detail-hr-2",
+  "set": "detail",
+  "country": "HR",
+  "video": {
+   "id": "HsU7sF9hzxs",
+   "t": 885.5,
+   "box": [
+    0.26,
+    0.26,
+    0.35,
+    0.389
+   ]
+  },
+  "clue": "Blue-painted fire hydrants",
+  "note": "Blue fire hydrant in front of black car."
+ },
+ {
+  "id": "detail-id-2",
+  "set": "detail",
+  "country": "ID",
+  "region": "Bau-Bau, Buton",
+  "video": {
+   "id": "M-8QIxcEqrc",
+   "t": 1297.5,
+   "box": [
+    0.14,
+    0.2,
+    0.71,
+    0.789
+   ]
+  },
+  "clue": "Korean Hangul on Indonesian",
+  "note": "Large white sign with Korean Hangul text above market stalls."
+ },
+ {
+  "id": "detail-id-3",
+  "set": "detail",
+  "country": "ID",
+  "region": "Kamal, Madura",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 1555.5,
+   "box": [
+    0.28,
+    0.38,
+    0.327,
+    0.363
+   ]
+  },
+  "clue": "On signs, Kabupaten",
+  "note": "Kecamatan (district) and Kabupaten (regency) on a village map sign."
+ },
+ {
+  "id": "plant-id-1",
+  "set": "vegetation",
+  "country": "ID",
+  "region": "Sumatra",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 1112.5,
+   "box": [
+    0.32,
+    0.18,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "Oil palms everywhere",
+  "also": [
+   "MY",
+   "TH"
+  ],
+  "note": "Oil palm trees on hillside behind roadside house."
+ },
+ {
+  "id": "plant-id-2",
+  "set": "vegetation",
+  "country": "ID",
+  "region": "Sumatra",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 1794.5,
+   "box": [
+    0.09,
+    0.6,
+    0.28,
+    0.311
+   ]
+  },
+  "clue": "Forked fern (Dicranopteris)",
+  "also": [
+   "MY",
+   "PH",
+   "TH"
+  ],
+  "note": "Light green fern fronds on left roadside bank."
+ },
+ {
+  "id": "plant-ph-1",
+  "set": "vegetation",
+  "country": "PH",
+  "region": "South",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 1633.5,
+   "box": [
+    0.22,
+    0.14,
+    0.62,
+    0.689
+   ]
+  },
+  "clue": "Coconut palms are nearly",
+  "also": [
+   "ID",
+   "VN",
+   "MY"
+  ],
+  "note": "Tall coconut palms behind roadside trees and shed."
+ },
+ {
+  "id": "detail-ph-1",
+  "set": "detail",
+  "country": "PH",
+  "region": "Camarines Sur",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 478.5,
+   "box": [
+    0.3,
+    0.4,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Corrugated iron roofs",
+  "also": [
+   "ID"
+  ],
+  "note": "Large green corrugated iron roof in foreground."
+ },
+ {
+  "id": "detail-ph-2",
+  "set": "detail",
+  "country": "PH",
+  "region": "Near Mayon volcano",
+  "video": {
+   "id": "04IR11Gur9E",
+   "t": 1158.5,
+   "box": [
+    0.46,
+    0.54,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Guardrails striped",
+  "note": "Black and white striped guardrail end post."
+ },
+ {
+  "id": "detail-ph-3",
+  "set": "detail",
+  "country": "PH",
+  "region": "South",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 1504,
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Concrete slab roads",
+  "also": [
+   "VN",
+   "TH"
+  ],
+  "note": "Concrete slab road with tar joints and white dashes."
+ },
+ {
+  "id": "detail-jp-1",
+  "set": "detail",
+  "country": "JP",
+  "region": "Shodo Island",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 664,
+   "box": [
+    0.4,
+    0.26,
+    0.472,
+    0.524
+   ]
+  },
+  "clue": "Hillsides beside roads",
+  "note": "Concrete wall in a diagonal block pattern holding up the slope."
+ },
+ {
+  "id": "detail-jp-2",
+  "set": "detail",
+  "country": "JP",
+  "region": "Shodo Island",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 673,
+   "box": [
+    0.56,
+    0.56,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Thin white bollards",
+  "note": "Thin white bollard with round orange reflector beside road."
+ },
+ {
+  "id": "detail-jp-3",
+  "set": "detail",
+  "country": "JP",
+  "region": "Yamagata area",
+  "video": {
+   "id": "jjRs9BQetzM",
+   "t": 523.5,
+   "box": [
+    0.32,
+    0.38,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Bollards with an octagonal",
+  "note": "White bollard with octagonal top beside shed."
+ },
+ {
+  "id": "plant-kz-1",
+  "set": "vegetation",
+  "country": "KZ",
+  "region": "Near Aktobe",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 1120,
+   "box": [
+    0.44,
+    0.12,
+    0.56,
+    0.622
+   ]
+  },
+  "clue": "Grass steppe to the",
+  "also": [
+   "MN",
+   "RU"
+  ],
+  "note": "Grass steppe to the horizon under a huge sky."
+ },
+ {
+  "id": "detail-me-1",
+  "set": "detail",
+  "country": "ME",
+  "region": "Durmitor",
+  "video": {
+   "id": "1boEtaNz-zk",
+   "t": 1439,
+   "box": [
+    0.02,
+    0,
+    0.89,
+    0.989
+   ]
+  },
+  "clue": "Concrete poles with",
+  "also": [
+   "BA",
+   "RS"
+  ],
+  "note": "Concrete pole with flat sides and pitted surface."
+ },
+ {
+  "id": "plant-mx-2",
+  "set": "vegetation",
+  "country": "MX",
+  "region": "San Luis Potosí",
+  "video": {
+   "id": "OO4bNyq5Dqg",
+   "t": 1070.5,
+   "box": [
+    0.3,
+    0.3,
+    0.4,
+    0.444
+   ]
+  },
+  "clue": "Tree yuccas together",
+  "note": "Tree yucca with prickly pear cactus."
+ },
+ {
+  "id": "plant-na-1",
+  "set": "vegetation",
+  "country": "NA",
+  "video": {
+   "id": "7zel36gC_Fk",
+   "t": 1107.5,
+   "box": [
+    0.2,
+    0.25,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Very flat land with",
+  "also": [
+   "BW",
+   "ZA"
+  ],
+  "note": "Flat desert plain with reddish soil and sparse scrub."
+ },
+ {
+  "id": "detail-np-1",
+  "set": "detail",
+  "country": "NP",
+  "region": "Kathmandu valley",
+  "video": {
+   "id": "ZT2wNzVHfqI",
+   "t": 350,
+   "box": [
+    0.22,
+    0.34,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Concrete poles with",
+  "note": "Concrete pole with trident-shaped metal fitting on top."
+ },
+ {
+  "id": "detail-np-2",
+  "set": "detail",
+  "country": "NP",
+  "region": "Kathmandu",
+  "video": {
+   "id": "ZT2wNzVHfqI",
+   "t": 692,
+   "box": [
+    0.46,
+    0.46,
+    0.47,
+    0.522
+   ]
+  },
+  "clue": "Yellow edge lines",
+  "note": "Yellow edge line along right side of road."
+ },
+ {
+  "id": "detail-np-3",
+  "set": "detail",
+  "country": "NP",
+  "video": {
+   "id": "ZT2wNzVHfqI",
+   "t": 226,
+   "box": [
+    0.34,
+    0.24,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Tin-roofed houses with",
+  "also": [
+   "BD",
+   "IN"
+  ],
+  "note": "Tin roof with a small triangular gable."
+ },
+ {
+  "id": "detail-pl-1",
+  "set": "detail",
+  "country": "PL",
+  "video": {
+   "id": "kYYVjORJOOw",
+   "t": 1289,
+   "box": [
+    0.44,
+    0.34,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Old wooden houses in",
+  "also": [
+   "LT",
+   "LV",
+   "BY",
+   "UA",
+   "RU"
+  ],
+  "note": "Old wooden house by the road."
+ },
+ {
+  "id": "detail-pl-2",
+  "set": "detail",
+  "country": "PL",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 853,
+   "box": [
+    0.3,
+    0.44,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Concrete slab roads",
+  "also": [
+   "RU",
+   "UA"
+  ],
+  "note": "Concrete slabs with a grid of holes."
+ },
+ {
+  "id": "detail-py-1",
+  "set": "detail",
+  "country": "PY",
+  "video": {
+   "id": "cp0DKcvskGM",
+   "t": 493,
+   "box": [
+    0.54,
+    0.2,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "The shaft looks Brazilian",
+  "note": "Star-shaped pieces hang from the crossbar at the top of the pole."
+ },
+ {
+  "id": "detail-ru-1",
+  "set": "detail",
+  "country": "RU",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 2775,
+   "box": [
+    0.1,
+    0.42,
+    0.39,
+    0.433
+   ]
+  },
+  "clue": "Guardrails striped",
+  "also": [
+   "UA",
+   "KZ",
+   "BY"
+  ],
+  "note": "Black and white striped guardrail along left roadside."
+ },
+ {
+  "id": "detail-ru-2",
+  "set": "detail",
+  "country": "RU",
+  "region": "Almetyevsk, Tatarstan",
+  "video": {
+   "id": "lM7m094UrZ0",
+   "t": 607,
+   "box": [
+    0.28,
+    0.18,
+    0.38,
+    0.422
+   ]
+  },
+  "clue": "Signs with ә, ө, ү",
+  "note": "Tatar text over a park gate: look for ә and һ."
+ },
+ {
+  "id": "detail-ru-3",
+  "set": "detail",
+  "country": "RU",
+  "region": "Orenburg Oblast",
+  "video": {
+   "id": "soqguW8TBgY",
+   "t": 1231.5,
+   "box": [
+    0.3,
+    0.32,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Petrol stations hint",
+  "note": "Bashneft petrol station canopy sign."
+ },
+ {
+  "id": "plant-ru-1",
+  "set": "vegetation",
+  "country": "RU",
+  "region": "Near Surgut",
+  "video": {
+   "id": "soqguW8TBgY",
+   "t": 2297,
+   "box": [
+    0.4,
+    0.5,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Sandy roadsides",
+  "note": "Pale sandy gravel shoulder beside road."
+ },
+ {
+  "id": "plant-ru-2",
+  "set": "vegetation",
+  "country": "RU",
+  "region": "Chechnya",
+  "video": {
+   "id": "rJ2_-rMURUQ",
+   "t": 293.5,
+   "box": [
+    0.32,
+    0.1,
+    0.517,
+    0.574
+   ]
+  },
+  "clue": "Only broadleaf trees",
+  "also": [
+   "UA"
+  ],
+  "note": "Broadleaf trees only, no birch or pine."
+ },
+ {
+  "id": "detail-tr-1",
+  "set": "detail",
+  "country": "TR",
+  "region": "Near Gaziantep",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 2526.5,
+   "box": [
+    0.62,
+    0.42,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Solar water heaters",
+  "also": [
+   "GR",
+   "CY",
+   "JO"
+  ],
+  "note": "Solar water heater with its tank on the roof."
+ },
+ {
+  "id": "plant-tr-1",
+  "set": "vegetation",
+  "country": "TR",
+  "region": "Konya",
+  "video": {
+   "id": "vVzhQII0hsA",
+   "t": 322.5,
+   "box": [
+    0.33,
+    0.13,
+    0.511,
+    0.568
+   ]
+  },
+  "clue": "The main flat areas",
+  "note": "Flat fields to the horizon, rare in Turkey."
+ },
+ {
+  "id": "detail-tr-2",
+  "set": "detail",
+  "country": "TR",
+  "region": "Istanbul area",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 1102,
+   "box": [
+    0.7,
+    0.3,
+    0.3,
+    0.333
+   ]
+  },
+  "clue": "Red-and-white chevrons",
+  "note": "Red chevron sign with yellow border at right edge."
+ },
+ {
+  "id": "plant-tr-2",
+  "set": "vegetation",
+  "country": "TR",
+  "region": "Iğdır",
+  "video": {
+   "id": "vvTRQlk_JnI",
+   "t": 979,
+   "box": [
+    0.44,
+    0.32,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Rows of tall, narrow",
+  "also": [
+   "KG",
+   "GE",
+   "AM"
+  ],
+  "note": "Row of tall narrow poplars along dirt road in distance."
+ },
+ {
+  "id": "plant-tw-1",
+  "set": "vegetation",
+  "country": "TW",
+  "region": "East coast",
+  "video": {
+   "id": "HsU7sF9hzxs",
+   "t": 2350,
+   "box": [
+    0.26,
+    0.24,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Mountains to the west",
+  "also": [
+   "JP"
+  ],
+  "note": "Mountain ridge to the west: the road is on the east coast."
+ },
+ {
+  "id": "plant-kh-1",
+  "set": "vegetation",
+  "country": "KH",
+  "video": {
+   "id": "jjRs9BQetzM",
+   "t": 2207.5,
+   "box": [
+    0.28,
+    0.15,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Red-orange dirt roads",
+  "also": [
+   "LA",
+   "VN",
+   "TH"
+  ],
+  "note": "Very red dirt road with gravel and stones."
+ },
+ {
+  "id": "detail-vn-1",
+  "set": "detail",
+  "country": "VN",
+  "region": "South of Hanoi",
+  "video": {
+   "id": "O2Wh8BmXihM",
+   "t": 200,
+   "box": [
+    0.2,
+    0,
+    0.77,
+    0.856
+   ]
+  },
+  "clue": "Concrete poles with",
+  "also": [
+   "TH",
+   "KH"
+  ],
+  "note": "White concrete pole with rectangular holes."
+ },
+ {
+  "id": "plant-vn-2",
+  "set": "vegetation",
+  "country": "VN",
+  "region": "Near the Cambodian border",
+  "video": {
+   "id": "O2Wh8BmXihM",
+   "t": 465,
+   "box": [
+    0.18,
+    0.1,
+    0.624,
+    0.693
+   ]
+  },
+  "clue": "Flat, with many palms",
+  "also": [
+   "KH",
+   "LA",
+   "TH",
+   "MY",
+   "ID"
+  ],
+  "note": "Dense rubber tree plantation with rows of slender trunks."
+ },
+ {
+  "id": "detail-vn-2",
+  "set": "detail",
+  "country": "VN",
+  "region": "Near the Cambodian border",
+  "video": {
+   "id": "O2Wh8BmXihM",
+   "t": 244,
+   "box": [
+    0.18,
+    0.24,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "National and Communist",
+  "note": "Red flag with yellow hammer and sickle on pole."
+ },
+ {
+  "id": "detail-tn-1",
+  "set": "detail",
+  "country": "TN",
+  "region": "Tunis area",
+  "video": {
+   "id": "OO4bNyq5Dqg",
+   "t": 328.5,
+   "box": [
+    0.3,
+    0.38,
+    0.32,
+    0.356
+   ]
+  },
+  "clue": "Olive-green follow",
+  "note": "The olive-green car that follows the Google car."
+ },
+ {
+  "id": "detail-uy-1",
+  "set": "detail",
+  "country": "UY",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 2452,
+   "box": [
+    0.06,
+    0,
+    0.89,
+    0.989
+   ]
+  },
+  "clue": "Thick wooden signposts",
+  "note": "White painted wooden signpost with dark sign."
+ },
+ {
+  "id": "plant-uy-1",
+  "set": "vegetation",
+  "country": "UY",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 984.5,
+   "box": [
+    0.32,
+    0.2,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Rolling grassland with",
+  "also": [
+   "AR",
+   "BR"
+  ],
+  "note": "Rolling grassland with low green bushes beside road."
+ },
+ {
+  "id": "detail-xk-1",
+  "set": "detail",
+  "country": "XK",
+  "video": {
+   "id": "dCjb1DWcZ4Y",
+   "t": 694.5,
+   "box": [
+    0.4,
+    0.6,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "\"Sh.p.k.\" (limited",
+  "also": [
+   "AL"
+  ],
+  "note": "White car hood text 'sh.p.k.' above QENDRA E RE."
+ },
+ {
+  "id": "detail-es-1",
+  "set": "detail",
+  "country": "ES",
+  "region": "Pyrenees",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 780,
+   "box": [
+    0.22,
+    0.06,
+    0.47,
+    0.522
+   ]
+  },
+  "clue": "Metal lattice poles",
+  "also": [
+   "PT",
+   "FR",
+   "IT"
+  ],
+  "note": "Tall metal lattice electricity pylon against green hillside."
+ },
+ {
+  "id": "plant-pt-1",
+  "set": "vegetation",
+  "country": "PT",
+  "region": "Alentejo",
+  "video": {
+   "id": "2u0d2_tl7E0",
+   "t": 1213.5,
+   "box": [
+    0.12,
+    0.1,
+    0.71,
+    0.789
+   ]
+  },
+  "clue": "Cork oaks and umbrella-shaped",
+  "also": [
+   "ES"
+  ],
+  "note": "Umbrella-shaped stone pines and cork oaks over dry grass."
+ },
+ {
+  "id": "detail-gr-1",
+  "set": "detail",
+  "country": "GR",
+  "video": {
+   "id": "OO4bNyq5Dqg",
+   "t": 1206,
+   "box": [
+    0.5,
+    0.2,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "White, flat-roofed",
+  "also": [
+   "CY",
+   "ES",
+   "TN"
+  ],
+  "note": "White flat-roofed house with blue shutters."
+ },
+ {
+  "id": "plant-ae-1",
+  "set": "vegetation",
+  "country": "AE",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 1633,
+   "box": [
+    0.33,
+    0.1,
+    0.48,
+    0.533
+   ]
+  },
+  "clue": "Sand dunes filmed with",
+  "also": [
+   "OM",
+   "QA",
+   "JO"
+  ],
+  "note": "Sandy desert dunes and dirt track under blue sky."
+ },
+ {
+  "id": "plant-ps-1",
+  "set": "vegetation",
+  "country": "PS",
+  "region": "West Bank",
+  "video": {
+   "id": "SVlov-zYk8A",
+   "t": 2550,
+   "box": [
+    0.44,
+    0.12,
+    0.56,
+    0.622
+   ]
+  },
+  "clue": "Very rocky hills with",
+  "also": [
+   "IL",
+   "JO"
+  ],
+  "note": "Rocky hillside with terraces and stone walls on right."
+ },
+ {
+  "id": "detail-rs-1",
+  "set": "detail",
+  "country": "RS",
+  "video": {
+   "id": "HsU7sF9hzxs",
+   "t": 2249,
+   "box": [
+    0.26,
+    0.34,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Reflector offset",
+  "note": "Reflector pushed to one side of the post."
+ },
+ {
+  "id": "plant-us-11",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Oroville, Washington",
+  "video": {
+   "id": "jjRs9BQetzM",
+   "t": 2594,
+   "box": [
+    0.26,
+    0.2,
+    0.5,
+    0.556
+   ]
+  },
+  "clue": "Sagebrush: low grey-green",
+  "note": "Dense low blue-grey sagebrush covering open hillside."
+ },
+ {
+  "id": "plant-us-12",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Near Reno, Nevada",
+  "video": {
+   "id": "s22z2UJCBuo",
+   "t": 927,
+   "box": [
+    0.2,
+    0.22,
+    0.539,
+    0.599
+   ]
+  },
+  "clue": "Sagebrush: low grey-green",
+  "note": "Dense low sagebrush field with scattered trees and buildings behind."
+ },
+ {
+  "id": "plant-us-13",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Indiana",
+  "video": {
+   "id": "ZBlLwLwm5a4",
+   "t": 870.5,
+   "box": [
+    0.22,
+    0.08,
+    0.71,
+    0.789
+   ]
+  },
+  "clue": "Eastern white pine: tall",
+  "note": "Tall eastern white pine with layered branches beside road."
+ },
+ {
+  "id": "plant-us-14",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Near the Mexican border, Texas",
+  "video": {
+   "id": "zdcyb6UxIUs",
+   "t": 1766,
+   "box": [
+    0.52,
+    0.22,
+    0.47,
+    0.522
+   ]
+  },
+  "clue": "Live oaks: low",
+  "note": "Wide, dark live oak beside a dirt road."
+ },
+ {
+  "id": "plant-mx-3",
+  "set": "vegetation",
+  "country": "MX",
+  "region": "Sonora",
+  "video": {
+   "id": "4wCs48m92X0",
+   "t": 1454,
+   "box": [
+    0.74,
+    0.36,
+    0.26,
+    0.289
+   ]
+  },
+  "clue": "Saguaro, the tall cactus",
+  "note": "Tall saguaro cactus with arms on desert roadside."
+ },
+ {
+  "id": "plant-us-15",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Utah",
+  "video": {
+   "id": "ZBlLwLwm5a4",
+   "t": 649,
+   "box": [
+    0.3,
+    0.03,
+    0.6,
+    0.667
+   ]
+  },
+  "clue": "Quaking aspen",
+  "also": [
+   "CA"
+  ],
+  "note": "Quaking aspen: birch-like trunks, but this is Utah."
+ },
+ {
+  "id": "plant-ru-3",
+  "set": "vegetation",
+  "country": "RU",
+  "region": "North",
+  "video": {
+   "id": "DZ4W6b1ocgY",
+   "t": 2676.5,
+   "box": [
+    0.26,
+    0.2,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Birch, spruce and orange-trunked",
+  "also": [
+   "FI",
+   "EE",
+   "LV",
+   "SE"
+  ],
+  "note": "Orange Scots pine trunk between birches and spruces."
+ },
+ {
+  "id": "plant-lt-1",
+  "set": "vegetation",
+  "country": "LT",
+  "video": {
+   "id": "ZBlLwLwm5a4",
+   "t": 1292.5,
+   "box": [
+    0.25,
+    0.2,
+    0.55,
+    0.611
+   ]
+  },
+  "clue": "Stands of Scots pine",
+  "also": [
+   "LV",
+   "EE",
+   "PL",
+   "SE",
+   "FI"
+  ],
+  "note": "Scots pine with orange-red trunk and green needles."
+ },
+ {
+  "id": "plant-es-2",
+  "set": "vegetation",
+  "country": "ES",
+  "region": "Andalusia",
+  "video": {
+   "id": "pXkRlts_9R0",
+   "t": 125.5,
+   "box": [
+    0.22,
+    0.2,
+    0.55,
+    0.611
+   ]
+  },
+  "clue": "Olive trees in dotted",
+  "also": [
+   "PT",
+   "GR",
+   "IT",
+   "TN"
+  ],
+  "note": "Dense rows of olive trees across dry field."
+ },
+ {
+  "id": "plant-ph-2",
+  "set": "vegetation",
+  "country": "PH",
+  "region": "South",
+  "video": {
+   "id": "GNFQ7VEI9NY",
+   "t": 1592.5,
+   "box": [
+    0.38,
+    0.1,
+    0.42,
+    0.467
+   ]
+  },
+  "clue": "Coconut palms are nearly",
+  "also": [
+   "ID",
+   "VN",
+   "MY"
+  ],
+  "note": "Tall coconut palm with visible coconuts against sky."
+ },
+ {
+  "id": "plant-us-16",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Kansas",
+  "video": {
+   "id": "rJ2_-rMURUQ",
+   "t": 626.5,
+   "box": [
+    0.58,
+    0.22,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Eastern red cedar",
+  "note": "Dark pointed cedar trees on right roadside."
+ },
+ {
+  "id": "plant-us-17",
+  "set": "vegetation",
+  "country": "US",
+  "region": "Mississippi Delta",
+  "video": {
+   "id": "4xjwNoACxqA",
+   "t": 335,
+   "box": [
+    0.22,
+    0.1,
+    0.6,
+    0.667
+   ]
+  },
+  "clue": "Cotton fields with",
+  "note": "Cotton field with white buds across the middle of the view."
+ },
+ {
+  "id": "plant-co-1",
+  "set": "vegetation",
+  "country": "CO",
+  "video": {
+   "id": "HsU7sF9hzxs",
+   "t": 1248,
+   "box": [
+    0.36,
+    0.18,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Oil palm plantations",
+  "also": [
+   "EC",
+   "GT",
+   "MX"
+  ],
+  "note": "Oil palm trees in background behind green field."
+ },
+ {
+  "id": "plant-id-3",
+  "set": "vegetation",
+  "country": "ID",
+  "region": "Jambi, Sumatra",
+  "video": {
+   "id": "XS9U2Ycemko",
+   "t": 454,
+   "box": [
+    0.58,
+    0.24,
+    0.41,
+    0.456
+   ]
+  },
+  "clue": "Oil palms everywhere",
+  "also": [
+   "MY",
+   "TH"
+  ],
+  "note": "Large oil palm trees in the right-side plantation."
+ },
+ {
+  "id": "plant-fr-3",
+  "set": "vegetation",
+  "country": "FR",
+  "region": "South",
+  "video": {
+   "id": "qathOhVNMpo",
+   "t": 541,
+   "box": [
+    0.34,
+    0.46,
+    0.44,
+    0.489
+   ]
+  },
+  "clue": "Olive trees, vineyards",
+  "also": [
+   "IT",
+   "ES",
+   "PT",
+   "GR"
+  ],
+  "note": "Stone pines with umbrella-shaped canopies in the background."
  }
 ]

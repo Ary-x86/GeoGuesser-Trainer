@@ -47,7 +47,7 @@ knowledge.get("/countries/:code", (req, res) => {
     })(),
   }));
   const caseOfSeed = db.prepare("SELECT id, title FROM cases WHERE seed_id = ?");
-  const withExamples = (list: KClue[]) =>
+  const withExamples = <T extends { examples?: string[] }>(list: T[]) =>
     list.map(({ examples, ...k }) => ({
       ...k,
       examples: (examples || []).flatMap((sid) => {
@@ -59,6 +59,7 @@ knowledge.get("/countries/:code", (req, res) => {
     ...c,
     signature: withExamples(c.signature),
     clues: withExamples(c.clues),
+    regions: withExamples(c.regions),
     flag: flagOf(c.code),
     confusions: c.confusions.map((x) => ({ ...x, name: getCountry(x.code)?.name || x.code, flag: flagOf(x.code) })),
     cases,

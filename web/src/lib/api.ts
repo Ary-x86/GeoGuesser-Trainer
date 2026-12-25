@@ -71,7 +71,7 @@ export const api = {
   drill: (continent?: string) => req<any>(`/drill/question${continent ? `?continent=${encodeURIComponent(continent)}` : ""}`),
   imageDrill: () => req<any>("/drill/image"),
   photos: () => req<PhotoLibrary>("/photos"),
-  fetchPhotos: () => req<{ fetched: number; failed: string[]; total: number; missing: number }>("/photos/fetch", { method: "POST" }),
+  fetchPhotos: () => req<{ fetched: number; failed: string[]; total: number; missing: number; note?: string }>("/photos/fetch", { method: "POST" }),
   photoDrill: (set: string, continent?: string) =>
     req<PhotoQuestion>(`/drill/photo?set=${encodeURIComponent(set)}${continent ? `&continent=${encodeURIComponent(continent)}` : ""}`),
   drillAnswer: (b: { kind: string; id: string; answer: string; picked: string | null }) => req<{ ok: boolean }>("/drill/answer", { method: "POST", body: json(b) }),

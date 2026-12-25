@@ -382,6 +382,7 @@ summary: Huge and varied. French bollards, plates with two blue strips and Frenc
 - **Basque Country**: Signs in French and Basque (many x, k and tz).
 - **Limoges area**: Houses built from rough, uneven stone.
 - **Corsica**: Large, steep mountains right beside the sea.
+- **Atlantic side (Brittany to the southwest)**: Gorse, a spiny bush with bright yellow flowers, on heath and among pines.
 ### Confusions
 - BE: Belgian plates have red text and no right-hand strip.
 - LU: Yellow plates.
@@ -619,6 +620,7 @@ summary: Flat Baltic country. "g." for street, triangular bollards and red-borde
 - [infrastructure|medium] Orange reflectors on guardrails.
 - [script|strong] Street names end in 'g.' (gatvė), unique to Lithuania.
 - [road_lines|medium] Long dashed edge or centre lines that can look French.
+- [vegetation|weak] Stands of Scots pine with orange-red bark, as in the rest of the Baltics and Poland.
 ### Confusions
 - LV: Flat bollards, "iela".
 - PL: Red-and-white bollards, ł.
@@ -927,13 +929,13 @@ summary: Vast. Russian Cyrillic, long white plates with no EU strip, and bollard
 - **Sakhalin**: Giant cabbage-like roadside plants (also in Hokkaido).
 - **Southwest, next to Kazakhstan**: Dry steppe with dark agricultural fields, mostly winter coverage.
 - **Tatarstan and Bashkortostan**: Signs with ә, ө, ү or һ next to Russian: Tatar or Bashkir.
-- **Saratov**: Pale, very sandy soil.
 - **Pskov**: Distinctly brown soil.
 - **South**: Only broadleaf trees, with no birch or pine.
 - **Urals**: Hills covered in birch.
 - **Vladivostok and Primorye**: Few birches, larch and lush Asian-looking broadleaf forest over brown soil.
 - **Far East (cars)**: Most cars are Japanese imports with the steering wheel on the right, while traffic drives on the right.
 - **Dagestan**: Many old Ladas and mosques in a dry mountain landscape.
+- **North (Karelia to Komi)**: Birch, spruce and orange-trunked Scots pine mixed in one forest; Finland and Estonia look alike.
 ### Confusions
 - UA: і, ї, є; red Google car.
 - BG: EU plates; ъ heavy.

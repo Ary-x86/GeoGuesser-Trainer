@@ -157,7 +157,7 @@ export interface CountryDetail {
   summary: string;
   signature: KClue[];
   clues: KClue[];
-  regions: { name: string; text: string; kind?: ClueKind }[];
+  regions: { name: string; text: string; kind?: ClueKind; examples?: KClue["examples"] }[];
   confusions: { code: string; text: string; name: string; flag: string }[];
   cases: { id: string; title: string; region: string | null; analysisStatus: string; thumb: string | null }[];
 }
@@ -244,7 +244,7 @@ export interface UsageDto {
   notes: string[];
 }
 
-export type PhotoSet = "poles" | "power" | "stop" | "script";
+export type PhotoSet = "poles" | "power" | "stop" | "script" | "vegetation" | "detail";
 export interface PhotoItem {
   id: string;
   set: PhotoSet;
@@ -254,11 +254,16 @@ export interface PhotoItem {
   continent: string;
   region?: string;
   sub?: string;
-  lat: number;
-  lng: number;
-  heading: number;
-  pitch: number;
-  fov: number;
+  /** Street View position; missing for video frames. */
+  lat?: number;
+  lng?: number;
+  heading?: number;
+  pitch?: number;
+  fov?: number;
+  video?: { id: string; t: number };
+  /** Piece of the clue text this picture shows. */
+  clue?: string;
+  also?: string[];
   date?: string | null;
   note?: string;
   script?: string;
@@ -278,13 +283,14 @@ export interface PhotoQuestion {
   kind: "photo";
   id: string;
   set: PhotoSet;
-  qtype: "pole-country" | "power-fact" | "power-country" | "stop-region" | "stop-country" | "script-name" | "script-where";
+  qtype: "pole-country" | "power-fact" | "power-country" | "stop-region" | "stop-country" | "script-name" | "script-where" | "plant-country" | "detail-country";
   image: string | null;
   revealImage?: string | null;
   place: string;
   country: { code: string; name: string; flag: string };
   note: string | null;
   pano: { lat: number; lng: number; heading: number; pitch: number } | null;
+  video?: { id: string; t: number } | null;
   prompt: string;
   options: { code: string; name: string; flag?: string; detail?: string }[];
   answer: string;

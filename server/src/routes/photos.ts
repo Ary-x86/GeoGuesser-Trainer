@@ -44,18 +44,20 @@ function pickPhoto(pool: PhotoSpec[]) {
 }
 
 /** Three wrong countries: look-alikes first, then pictured countries nearby, then anywhere nearby. */
-function countryDistractors(code: string, set: PhotoSet | null, n = 3) {
+function countryDistractors(code: string, set: PhotoSet | null, n = 3, never: string[] = []) {
   const target = getCountry(code);
+  const skip = new Set([code, ...never]);
   const out = new Set<string>();
   const pictured = new Set(availablePhotos().filter((p) => !set || p.set === set).map((p) => p.country));
-  for (const x of shuffle(target?.confusions || [])) if (out.size < 2 && getCountry(x.code) && x.code !== code) out.add(x.code);
-  const near = shuffle(getCountries().filter((c) => c.code !== code && c.continent === target?.continent));
+  for (const x of shuffle(target?.confusions || [])) if (out.size < 2 && getCountry(x.code) && !skip.has(x.code)) out.add(x.code);
+  const near = shuffle(getCountries().filter((c) => !skip.has(c.code) && c.continent === target?.continent));
   for (const c of near) if (out.size < n && pictured.has(c.code)) out.add(c.code);
   for (const c of near) if (out.size < n) out.add(c.code);
-  for (const c of shuffle(getCountries())) if (out.size < n && c.code !== code) out.add(c.code);
+  for (const c of shuffle(getCountries())) if (out.size < n && !skip.has(c.code)) out.add(c.code);
   return [...out];
 }
 
+const panoOf = (p: PhotoSpec) => (p.lat != null && p.lng != null ? { lat: p.lat, lng: p.lng, heading: p.heading ?? 0, pitch: p.pitch ?? 0 } : null);
 const base = (p: PhotoSpec) => ({
   kind: "photo",
   id: p.id,
@@ -64,7 +66,8 @@ const base = (p: PhotoSpec) => ({
   place: placeOf(p),
   country: countryOpt(p.country),
   note: p.note || null,
-  pano: { lat: p.lat, lng: p.lng, heading: p.heading, pitch: p.pitch },
+  pano: panoOf(p),
+  video: p.video ? { id: p.video.id, t: p.video.t } : null,
 });
 
 function poleQuestion(p: PhotoSpec) {
@@ -103,7 +106,7 @@ function powerQuestion(p: PhotoSpec | null) {
       place: c?.name || code,
       country: countryOpt(code),
       note: ex?.note || null,
-      pano: ex ? { lat: ex.lat, lng: ex.lng, heading: ex.heading, pitch: ex.pitch } : null,
+      pano: ex ? panoOf(ex) : null,
       prompt: `In ${inName(code)}, how do power lines usually run?`,
       options: m.groups.map((x) => ({ code: x.id, name: x.label, detail: x.look })),
       answer: g.id,
@@ -194,7 +197,24 @@ function scriptQuestion(p: PhotoSpec) {
   };
 }
 
+/** Plants, landscapes and road details: which country, with the clue itself as the explanation. */
+function featureQuestion(p: PhotoSpec) {
+  const c = getCountry(p.country);
+  const clue = p.clue && c ? [...c.signature, ...c.clues, ...c.regions].find((k) => k.text.toLowerCase().includes(p.clue!.toLowerCase())) : undefined;
+  const others = (p.also || []).map((x) => getCountry(x)?.name).filter(Boolean);
+  return {
+    ...base(p),
+    qtype: p.set === "vegetation" ? "plant-country" : "detail-country",
+    prompt: p.set === "vegetation" ? "Read the plants and the land. Where is this?" : "Which country does this detail give away?",
+    options: shuffle([p.country, ...countryDistractors(p.country, null, 3, p.also)]).map(countryOpt),
+    answer: p.country,
+    explain: [clue ? ("name" in clue ? `${clue.name}: ${clue.text}` : clue.text) : "", others.length ? `Also seen in ${others.join(", ")}.` : ""].filter(Boolean),
+  };
+}
+
 // ---- routes ----------------------------------------------------------------------------------
+const CLUES_FOR: Record<PhotoSet, string[]> = { poles: ["poles"], power: ["poles"], stop: ["signs"], script: ["script"], vegetation: ["vegetation", "terrain"], detail: ["bollards", "infrastructure", "road_lines"] };
+
 photos.get("/photos", (_req, res) => {
   const list = getPhotos().map((p) => {
     const c = getCountry(p.country);
@@ -205,7 +225,7 @@ photos.get("/photos", (_req, res) => {
       extra.label = (gs.find((x) => x.id !== "stop-en") || gs[0])?.label || "";
     }
     if (p.set === "power" || p.set === "poles") extra.power = groupsOf("power-lines", p.country)[0]?.label || "";
-    return { ...p, ...extra, url: photoUrl(p.id), countryName: c?.name || p.country, flag: flagOf(p.country), continent: c?.continent || "", clues: cluesAbout(p.country, p.set === "stop" ? ["signs"] : p.set === "script" ? ["script"] : ["poles"]) };
+    return { ...p, ...extra, url: photoUrl(p.id), countryName: c?.name || p.country, flag: flagOf(p.country), continent: c?.continent || "", clues: cluesAbout(p.country, CLUES_FOR[p.set]) };
   });
   res.json({
     sets: PHOTO_SETS.map((s) => ({ ...s, count: getPhotos().filter((p) => p.set === s.id).length, available: getPhotos().filter((p) => p.set === s.id && hasPhoto(p.id)).length })),
@@ -231,10 +251,10 @@ photos.get("/drill/photo", (req, res) => {
     return q ? res.json(q) : res.status(404).json({ error: "No power-line data yet." });
   }
   if (!pool.length)
-    return res.status(404).json({ error: getPhotos().length ? "The trainer photos are not downloaded yet. Use “Download photos” above (needs a Google key)." : "No trainer photos in the knowledge base yet." });
+    return res.status(404).json({ error: getPhotos().length ? "The trainer photos are not downloaded yet. Use “Download photos” above." : "No trainer photos in the knowledge base yet." });
   for (let tries = 0; tries < 6; tries++) {
     const p = pickPhoto(pool);
-    const q = p.set === "poles" ? (want === "mixed" && Math.random() < 0.25 ? powerQuestion(null) : poleQuestion(p)) : p.set === "power" ? powerQuestion(p) : p.set === "stop" ? stopQuestion(p) : scriptQuestion(p);
+    const q = p.set === "poles" ? (want === "mixed" && Math.random() < 0.25 ? powerQuestion(null) : poleQuestion(p)) : p.set === "power" ? powerQuestion(p) : p.set === "stop" ? stopQuestion(p) : p.set === "script" ? scriptQuestion(p) : featureQuestion(p);
     if (q) return res.json(q);
   }
   res.status(404).json({ error: "Could not build a question from these photos." });

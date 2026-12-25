@@ -116,7 +116,6 @@ summary: Huge and varied: left traffic, many scripts, auto-rickshaws and crowded
 - **Maharashtra, Gujarat, Telangana and Rajasthan**: Cotton fields.
 - **South and east coast**: Palmyra palms: round heads of fan leaves on thick dark trunks, often along fields.
 - **Rajasthan**: Very dry land with dry-stone walls and date palms. Lush green country argues against it.
-- **North (taxis)**: Green-and-yellow taxis and auto-rickshaws are more common in the north.
 ### Confusions
 - BD: Bengali script, green CNGs.
 - LK: Sinhala script, Sri Lankan dotted poles.
@@ -141,6 +140,7 @@ summary: Tropical archipelago straddling the equator: left traffic, Latin script
 - [signs|medium] On signs, Kabupaten (Kab.) is the regency and Kecamatan (Kec.) the district: search for those. Desa only means village.
 - [script|medium] Compass words in place names: Utara north, Selatan south, Timur east, Barat west. Jawa Timur is East Java.
 - [poles|medium] Poles painted in the red and white of the flag.
+- [vegetation|medium] Forked fern (Dicranopteris): light green, star-like fronds on roadside banks, as in Malaysia.
 ### Regions
 - **Bali**: Hindu temples, stone gates and offerings.
 - **Lesser Sunda Islands**: Long metal frames at the top of poles; drier landscape.
@@ -545,11 +545,11 @@ summary: Large country between Europe and Asia: Turkish ğ, ı, ş, metal poles 
 - [architecture|medium] Solar water heaters and tanks on the roofs.
 - [signs|medium] Town signs lack the thick red border that Greek ones have.
 - [vegetation|medium] Rows of tall, narrow poplars in dry valleys.
+- [signs|weak] Red-and-white chevrons with a yellow border, seen around Istanbul and in the northeast.
 ### Regions
 - **South, near Syria**: Completely flat roofs, with dark, almost black stone walls and rock piles.
 - **Black Sea coast (north)**: By far the greenest part of the country.
 - **Konya and Adana**: The main flat areas in an otherwise mountainous country.
-- **Northeast**: Chevrons with a yellow border.
 - **East and southeast**: Grey mud-brick or stone houses with flat roofs.
 ### Confusions
 - GR: Greek script.

@@ -13,7 +13,8 @@ import { Button, PageHeader, Panel, Segmented, Spinner } from "../components/ui"
 type Tab = "drill" | "study";
 type DrillSet = PhotoSet | "mixed";
 const CONTINENTS = ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"];
-const SET_LABEL: Record<DrillSet, string> = { mixed: "Everything", poles: "Poles", power: "Power lines", stop: "Stop signs", script: "Scripts" };
+const SET_LABEL: Record<DrillSet, string> = { mixed: "Everything", poles: "Poles", power: "Power lines", stop: "Stop signs", script: "Scripts", vegetation: "Plants & landscape", detail: "Road details" };
+const videoLink = (v: { id: string; t: number }) => `https://www.youtube.com/watch?v=${v.id}&t=${Math.max(0, v.t - 5)}s`;
 
 const panoLink = (p: { lat: number; lng: number; heading: number; pitch: number }) =>
   `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${p.lat},${p.lng}&heading=${Math.round(p.heading)}&pitch=${Math.round(p.pitch)}`;
@@ -35,7 +36,7 @@ export default function Photos() {
     <div>
       <PageHeader
         title="Photo trainer"
-        lede="Real Street View pictures of the things that give countries away: utility poles, power lines, stop signs and scripts. Study them side by side, then drill until you name them on sight."
+        lede="Real pictures of the things that give countries away: plants and landscapes, utility poles, power lines, stop signs, scripts and road details. Study them side by side, then drill until you name them on sight."
         actions={<Segmented value={tab} onChange={setTab} options={[{ value: "drill", label: "Drill" }, { value: "study", label: "Study" }]} />}
       />
       {lib && lib.missing > 0 && (
@@ -56,11 +57,14 @@ function DownloadPanel({ lib, onDone }: { lib: PhotoLibrary; onDone: () => void 
   const { config } = useConfig();
   const toast = useToast();
   const [busy, setBusy] = useState(false);
+  // Video frames need no Google key.
+  const needsKey = lib.photos.some((p) => !p.url && !p.video);
   const run = async () => {
     setBusy(true);
     try {
       const r = await api.fetchPhotos();
-      toast(r.failed.length ? "error" : "ok", r.failed.length ? `Downloaded ${r.fetched}; ${r.failed.length} failed. Check the Google key.` : `Downloaded ${r.fetched} photos.`);
+      const bad = r.failed.length > 0 || !!r.note;
+      toast(bad ? "error" : "ok", [`Downloaded ${r.fetched} photos.`, r.failed.length ? `${r.failed.length} failed: check the Google key or the connection.` : "", r.note || ""].filter(Boolean).join(" "));
       onDone();
     } catch (e: any) {
       toast("error", e.message);
@@ -76,11 +80,11 @@ function DownloadPanel({ lib, onDone }: { lib: PhotoLibrary; onDone: () => void 
           {lib.missing === lib.photos.length ? "The trainer photos aren't on this computer yet." : `${lib.missing} trainer photos still need downloading.`}
         </p>
         <p className="mt-0.5 text-sm text-haze">
-          They are Street View images, so each copy of GeoTrainer downloads them with its own Google key: {lib.missing} images, inside the free monthly allowance, about{" "}
-          {Math.max(1, Math.round((lib.missing * 30) / 1024))} MB on disk.
+          Each copy of GeoTrainer downloads them itself: Street View images with your own Google key, inside the free monthly allowance, and frames from YouTube videos with yt-dlp and ffmpeg. About{" "}
+          {Math.max(1, Math.round((lib.missing * 35) / 1024))} MB on disk.
         </p>
       </div>
-      {config?.googleMapsKey ? (
+      {config?.googleMapsKey || !needsKey ? (
         <Button variant="sun" onClick={run} disabled={busy}>
           {busy ? <Spinner className="size-4" /> : <Download size={16} />} {busy ? "Downloading…" : "Download photos"}
         </Button>
@@ -188,6 +192,11 @@ function Drill({ refresh }: { refresh: number }) {
                       Open in Google Maps <ExternalLink size={12} />
                     </a>
                   )}
+                  {q.video && (
+                    <a href={videoLink(q.video)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-tide hover:underline">
+                      Hear it explained <ExternalLink size={12} />
+                    </a>
+                  )}
                 </p>
               )}
             </div>
@@ -249,7 +258,7 @@ function Drill({ refresh }: { refresh: number }) {
 // ---- study -------------------------------------------------------------------------------------
 function Study({ lib }: { lib: PhotoLibrary | null }) {
   const [params] = useSearchParams();
-  const [set, setSet] = useState<PhotoSet>((["poles", "power", "stop", "script"] as const).find((x) => x === params.get("set")) || "poles");
+  const [set, setSet] = useState<PhotoSet>((["poles", "power", "stop", "script", "vegetation", "detail"] as const).find((x) => x === params.get("set")) || "poles");
   const [continent, setContinent] = useState("all");
   const [open, setOpen] = useState<PhotoItem | null>(null);
   const meta = lib?.sets.find((s) => s.id === set);
@@ -346,9 +355,16 @@ function PhotoModal({ p, onClose }: { p: PhotoItem; onClose: () => void }) {
             <Link to={`/atlas/${p.country}`} className="text-tide hover:underline">
               Country atlas
             </Link>
-            <a href={panoLink(p)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-tide hover:underline">
-              Open in Google Maps <ExternalLink size={12} />
-            </a>
+            {p.lat != null && p.lng != null && (
+              <a href={panoLink({ lat: p.lat, lng: p.lng, heading: p.heading ?? 0, pitch: p.pitch ?? 0 })} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-tide hover:underline">
+                Open in Google Maps <ExternalLink size={12} />
+              </a>
+            )}
+            {p.video && (
+              <a href={videoLink(p.video)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-tide hover:underline">
+                Hear it explained <ExternalLink size={12} />
+              </a>
+            )}
             {p.date && <span className="text-haze">Imagery {p.date}</span>}
           </div>
         </div>

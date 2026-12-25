@@ -1895,5 +1895,1162 @@
     "match": "Deep red soil"
    }
   ]
+ },
+ {
+  "id": "tip-at-town",
+  "country": "AT",
+  "title": "Village entrance south of Salzburg",
+  "lat": 47.718711,
+  "lng": 13.12677,
+  "panoId": "pMf_EcRNiRFFA-SB7q9SZg",
+  "heading": 278,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs"
+  ],
+  "headline": "A white town sign with a blue border is Austria; Germany's are yellow.",
+  "notes": [
+   "Both countries speak German, share plate shapes and have the same kind of villages, so this sign settles it.",
+   "The smaller line, \"Ortsteil\", names the part of the municipality."
+  ],
+  "lookFor": [
+   "Blue border on the town sign",
+   "German text"
+  ],
+  "shots": [
+   {
+    "heading": 278,
+    "pitch": 3,
+    "fov": 24,
+    "note": "White town sign with a blue border."
+   },
+   {
+    "heading": 278,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 98,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AT",
+    "match": "Town entry signs are white with a blue border"
+   }
+  ]
+ },
+ {
+  "id": "tip-au-footy",
+  "country": "AU",
+  "title": "Football oval in Melbourne",
+  "lat": -37.766025,
+  "lng": 144.903265,
+  "panoId": "PcK9W8oZc1epQzlUwkw5Lw",
+  "heading": 68,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "landmarks"
+  ],
+  "headline": "Four tall posts in a row at each end: Australian rules football.",
+  "notes": [
+   "Rugby and American football use two posts; this sport uses four and is hardly played outside Australia.",
+   "It is most popular in Victoria, South Australia, Western Australia and Tasmania."
+  ],
+  "lookFor": [
+   "Four posts, the middle two taller",
+   "Large oval field"
+  ],
+  "shots": [
+   {
+    "heading": 68,
+    "pitch": 3,
+    "fov": 65,
+    "note": "Four goal posts in a row on a football oval."
+   },
+   {
+    "heading": 68,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 248,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AU",
+    "match": "Sports grounds with four tall posts"
+   }
+  ]
+ },
+ {
+  "id": "tip-au-stobie",
+  "country": "AU",
+  "title": "Stobie pole in Adelaide",
+  "lat": -34.923054,
+  "lng": 138.579507,
+  "panoId": "72_iUd8NSdm99b9HVVIp9w",
+  "heading": 90,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "poles",
+   "region"
+  ],
+  "headline": "Steel, concrete, steel: a Stobie pole means South Australia.",
+  "notes": [
+   "The state had few trees and many termites, so it built its poles from two steel beams with concrete between them.",
+   "A town here without a single one would be odd, so their absence also tells you something."
+  ],
+  "lookFor": [
+   "Steel edges with concrete in the middle",
+   "Poles that look like a flat plank"
+  ],
+  "shots": [
+   {
+    "heading": 90,
+    "pitch": 14,
+    "fov": 45,
+    "note": "Two steel beams with concrete between them."
+   },
+   {
+    "heading": 90,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 270,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AU",
+    "match": "Stobie poles are two rusty steel beams"
+   }
+  ]
+ },
+ {
+  "id": "tip-de-sorb",
+  "country": "DE",
+  "title": "Two names on one sign in Lusatia",
+  "lat": 51.241106,
+  "lng": 14.205419,
+  "panoId": "_sBU7JHsvmjNRe5mWhG33Q",
+  "heading": 224,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "signs",
+   "script",
+   "region"
+  ],
+  "headline": "A yellow German town sign with a second Slavic name: Lusatia, by the Polish and Czech borders.",
+  "notes": [
+   "The Sorbs are a Slavic minority around Bautzen and Cottbus.",
+   "Czech-looking letters such as č on an otherwise German sign are the giveaway."
+  ],
+  "lookFor": [
+   "Yellow town sign",
+   "A second name with č, ž or ř"
+  ],
+  "shots": [
+   {
+    "heading": 224,
+    "pitch": -1,
+    "fov": 22,
+    "note": "Panschwitz-Kuckau in German, Pančicy-Kukow in Sorbian."
+   },
+   {
+    "heading": 224,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 44,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "DE",
+    "match": "Bilingual German and Sorbian signs"
+   }
+  ]
+ },
+ {
+  "id": "tip-es-olive",
+  "country": "ES",
+  "title": "Olive hills of Jaén",
+  "lat": 37.781493,
+  "lng": -3.857243,
+  "panoId": "d2O4Y0D5l6gu7vch6bIROw",
+  "heading": 172,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Hills covered in a dotted grid of olive trees: Andalusia, above all Jaén.",
+  "notes": [
+   "No other region in the world grows this many olives, and the grid climbs right up the slopes.",
+   "Portugal, Greece, Italy and Tunisia grow olives too, but rarely over whole landscapes."
+  ],
+  "lookFor": [
+   "Grey-green dots in straight lines",
+   "Dry pale soil between the trees"
+  ],
+  "shots": [
+   {
+    "heading": 172,
+    "pitch": -4,
+    "fov": 90,
+    "note": "Olive trees in a grid over the hillsides."
+   },
+   {
+    "heading": 352,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "ES",
+    "match": "Olive trees in dotted grids"
+   }
+  ]
+ },
+ {
+  "id": "tip-fl",
+  "country": "US",
+  "title": "Concrete pole near Fort Lauderdale",
+  "lat": 26.212071,
+  "lng": -80.236558,
+  "panoId": "cVhbWlWUuJCXLeoqBvRNJg",
+  "heading": 310,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "poles",
+   "region",
+   "us-state"
+  ],
+  "headline": "A huge concrete utility pole in a wooden-pole country: Florida.",
+  "notes": [
+   "Florida builds poles to survive hurricanes; most other states use wood.",
+   "This is one of the spots zi8gzag uses in his video with a tip for every state."
+  ],
+  "lookFor": [
+   "Square concrete pole",
+   "Tropical garden plants"
+  ],
+  "shots": [
+   {
+    "heading": 310,
+    "pitch": 15,
+    "fov": 90,
+    "note": "Tall concrete pole where other states use wood."
+   },
+   {
+    "heading": 130,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Massive concrete utility poles"
+   }
+  ]
+ },
+ {
+  "id": "tip-ga",
+  "country": "US",
+  "title": "Reflectors on a Georgia highway",
+  "lat": 32.539147,
+  "lng": -81.574517,
+  "panoId": "4JxZ_SfFDcO0DD2SsG2rQA",
+  "heading": 172,
+  "difficulty": 3,
+  "tags": [
+   "tip-example",
+   "road-lines",
+   "region",
+   "us-state"
+  ],
+  "headline": "Look at the road itself: raised reflectors beside the yellow line point to Georgia or Florida.",
+  "notes": [
+   "They sit on both sides of the line, not on top of it.",
+   "This is one of the spots zi8gzag uses in his video with a tip for every state."
+  ],
+  "lookFor": [
+   "Small raised reflectors beside the centre line"
+  ],
+  "shots": [
+   {
+    "heading": 172,
+    "pitch": -40,
+    "fov": 30,
+    "note": "Raised reflectors beside the yellow line."
+   },
+   {
+    "heading": 172,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 352,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Raised 3D reflectors on both sides"
+   }
+  ]
+ },
+ {
+  "id": "tip-fr-landes",
+  "country": "FR",
+  "title": "Straight road through the Landes",
+  "lat": 44.195622,
+  "lng": -0.899131,
+  "panoId": "XlNMn25QJKbIzGfh6nEfUg",
+  "heading": 180,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Pines in rows on flat sand, with French dashed lines: the Landes in the southwest.",
+  "notes": [
+   "The whole region is one planted forest, the largest in western Europe.",
+   "It can pass for Florida, so check the road lines: white and dashed means France."
+  ],
+  "lookFor": [
+   "Pines planted in rows",
+   "Flat, sandy verges",
+   "White dashed lines"
+  ],
+  "shots": [
+   {
+    "heading": 180,
+    "pitch": -2,
+    "fov": 90,
+    "note": "Planted pines on both sides of a dead straight road."
+   },
+   {
+    "heading": 0,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "FR",
+    "match": "Endless planted pines on pale sandy soil"
+   }
+  ]
+ },
+ {
+  "id": "tip-fr-basque",
+  "country": "FR",
+  "title": "Leaving Bayonne, or Baiona",
+  "lat": 43.480783,
+  "lng": -1.460474,
+  "panoId": "Kz8LGWbSN_q_x95Ydu_SXw",
+  "heading": 187,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs",
+   "script",
+   "region"
+  ],
+  "headline": "Every town has two names: French and Basque.",
+  "notes": [
+   "Red borders make these French town signs; the second name with k, tz or z is Basque.",
+   "The same double names in Spanish and Basque appear across the border."
+  ],
+  "lookFor": [
+   "Two names per town",
+   "Red border on the sign"
+  ],
+  "shots": [
+   {
+    "heading": 187,
+    "pitch": 5,
+    "fov": 43,
+    "note": "Bayonne and Baiona, St Pierre-d'Irube and Hiriburu."
+   },
+   {
+    "heading": 187,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 7,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "FR",
+    "match": "Signs in French and Basque"
+   }
+  ]
+ },
+ {
+  "id": "tip-hr-hydrant",
+  "country": "HR",
+  "title": "Blue hydrant in Zagreb",
+  "lat": 45.803796,
+  "lng": 15.964881,
+  "panoId": "W3JTMW3s-v5JlYeUWdh0YQ",
+  "heading": 60,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "infrastructure"
+  ],
+  "headline": "A blue fire hydrant in a Balkan street: think Croatia first.",
+  "notes": [
+   "Red is the more usual colour in Europe.",
+   "It is a good tie-breaker when the letters č, ć and đ could also be Bosnian or Serbian."
+  ],
+  "lookFor": [
+   "Blue hydrant on the verge"
+  ],
+  "shots": [
+   {
+    "heading": 60,
+    "pitch": -15,
+    "fov": 37,
+    "note": "Blue fire hydrant beside the pavement."
+   },
+   {
+    "heading": 60,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 240,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "HR",
+    "match": "Blue-painted fire hydrants"
+   }
+  ]
+ },
+ {
+  "id": "tip-id-hangul",
+  "country": "ID",
+  "title": "Korean letters on Buton island",
+  "lat": -5.487272,
+  "lng": 122.700405,
+  "panoId": "TnSO9EqxMm3BpNEhADD9Jw",
+  "heading": 82,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "script",
+   "region"
+  ],
+  "headline": "Korean writing in a tropical Indonesian market: Buton island, not Korea.",
+  "notes": [
+   "The Cia-Cia language of Bau-Bau has used the Korean alphabet since 2009.",
+   "Corrugated roofs, scooters on the left and Indonesian text on the sign beside it rule out Korea."
+  ],
+  "lookFor": [
+   "Hangul on the market sign",
+   "Indonesian text beside it"
+  ],
+  "shots": [
+   {
+    "heading": 82,
+    "pitch": 2,
+    "fov": 30,
+    "note": "Hangul on the Karya Baru market sign."
+   },
+   {
+    "heading": 82,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 262,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "ID",
+    "match": "Korean Hangul on Indonesian signs"
+   }
+  ]
+ },
+ {
+  "id": "tip-jp-tea",
+  "country": "JP",
+  "title": "Tea field in Shizuoka",
+  "lat": 34.815531,
+  "lng": 138.096348,
+  "panoId": "m7RlJaVlTAm_zNeb31Zgaw",
+  "heading": 303,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Smooth, rounded hedges in rows are tea: in Japan, think Shizuoka.",
+  "notes": [
+   "Machines clip the bushes into long, rounded strips.",
+   "Kagoshima in the far south grows a lot too, on flatter land."
+  ],
+  "lookFor": [
+   "Rounded rows of dark green bushes"
+  ],
+  "shots": [
+   {
+    "heading": 303,
+    "pitch": -13,
+    "fov": 90,
+    "note": "Clipped, rounded rows of tea."
+   },
+   {
+    "heading": 123,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "JP",
+    "match": "Tea grown in rounded, clipped rows"
+   }
+  ]
+ },
+ {
+  "id": "tip-kr-jeju",
+  "country": "KR",
+  "title": "Lava walls on Jeju",
+  "lat": 33.557477,
+  "lng": 126.812701,
+  "panoId": "yDeSrDni3lHn4BGvuyClVQ",
+  "heading": 323,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "infrastructure",
+   "region"
+  ],
+  "headline": "Black, porous stone walls without mortar: Jeju island.",
+  "notes": [
+   "The island is a volcano, and farmers stacked the lava stones around fields and houses.",
+   "Mainland Korea has nothing like it."
+  ],
+  "lookFor": [
+   "Dark, rough stones with holes",
+   "Low walls around fields and houses"
+  ],
+  "shots": [
+   {
+    "heading": 323,
+    "pitch": -17,
+    "fov": 85,
+    "note": "Wall of dark lava stones around a house."
+   },
+   {
+    "heading": 143,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "KR",
+    "match": "Low black lava-stone walls"
+   }
+  ]
+ },
+ {
+  "id": "tip-lk-tea",
+  "country": "LK",
+  "title": "Tea hills near Nuwara Eliya",
+  "lat": 6.99903,
+  "lng": 80.741518,
+  "panoId": "sGw8fM1NQDq9bvIo8AdMKA",
+  "heading": 194,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "A whole hillside of low, bright green bushes: Sri Lanka's hill country.",
+  "notes": [
+   "The tea grows around Nuwara Eliya, Kandy and Ella, high in the centre of the island.",
+   "Kerala and Darjeeling in India look similar, so check the script on the signs."
+  ],
+  "lookFor": [
+   "Bright green carpet over the hills",
+   "Cool, cloudy highland light"
+  ],
+  "shots": [
+   {
+    "heading": 194,
+    "pitch": -3,
+    "fov": 90,
+    "note": "Tea covering the hills behind the road."
+   },
+   {
+    "heading": 14,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "LK",
+    "match": "Tea plantations on steep green slopes"
+   }
+  ]
+ },
+ {
+  "id": "tip-my-palm",
+  "country": "MY",
+  "title": "Oil palms in Selangor",
+  "lat": 3.225275,
+  "lng": 101.359678,
+  "panoId": "o33erdsqaIJLcaVLXELFsA",
+  "heading": 3,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "vegetation"
+  ],
+  "headline": "Thick, shaggy palms in straight rows: oil palm, and most likely Malaysia.",
+  "notes": [
+   "Dead leaf stumps and ferns cover the trunk, unlike the smooth, thin coconut palm.",
+   "Sumatra and southern Thailand have them too, so check the plates and the poles."
+  ],
+  "lookFor": [
+   "Shaggy trunks in rows",
+   "Dark, dense crowns"
+  ],
+  "shots": [
+   {
+    "heading": 3,
+    "pitch": 10,
+    "fov": 90,
+    "note": "Oil palms planted in rows."
+   },
+   {
+    "heading": 183,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "MY",
+    "match": "Endless oil-palm plantations"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-pump",
+  "country": "US",
+  "title": "Pumpjack near Midland",
+  "lat": 31.929977,
+  "lng": -102.178988,
+  "panoId": "biw5pE11VnA3NfTWnEXr6Q",
+  "heading": 143,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "infrastructure",
+   "region",
+   "us-state"
+  ],
+  "headline": "An oil pumpjack in dry, flat scrub: the Permian Basin of west Texas.",
+  "notes": [
+   "North Dakota has them as well, but in green or snowy prairie.",
+   "Dry scrub and pale soil keep this one in the south."
+  ],
+  "lookFor": [
+   "Pumpjack",
+   "Flat land with low scrub"
+  ],
+  "shots": [
+   {
+    "heading": 143,
+    "pitch": 1,
+    "fov": 23,
+    "note": "Oil pumpjack in flat, dry scrub."
+   },
+   {
+    "heading": 143,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 323,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Oil pumpjacks nodding"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-sc",
+  "country": "US",
+  "title": "Stop sign in Ridgeland",
+  "lat": 32.482009,
+  "lng": -80.983882,
+  "panoId": "8cB9bngRyeVxjxz3dghT6w",
+  "heading": 279,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs",
+   "region",
+   "us-state"
+  ],
+  "headline": "A black road-number sign on top of a stop sign: only South Carolina.",
+  "notes": [
+   "S-27-67 means secondary road 67 in county 27; the counties are numbered alphabetically.",
+   "zi8gzag shows a stop sign from this same town in his video with a tip for every state."
+  ],
+  "lookFor": [
+   "Black strip with a white S-number",
+   "Arrows left and right"
+  ],
+  "shots": [
+   {
+    "heading": 279,
+    "pitch": -14,
+    "fov": 32,
+    "note": "Black S-27-67 sign above a stop sign."
+   },
+   {
+    "heading": 279,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 99,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Black direction signs mounted on top of stop signs"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-sage",
+  "country": "US",
+  "title": "Sagebrush in the middle of Nevada",
+  "lat": 39.490679,
+  "lng": -117.069696,
+  "panoId": "fDeMODZP2MhBrh1Ri3GMjQ",
+  "heading": 180,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region",
+   "us-state"
+  ],
+  "headline": "Low, blue-grey shrubs and no trees: sagebrush, so the Great Basin.",
+  "notes": [
+   "It covers Nevada, southern Idaho, Wyoming, Utah and eastern Oregon.",
+   "Further south, darker creosote and mesquite replace it."
+  ],
+  "lookFor": [
+   "Blue-grey shrubs, knee to waist high",
+   "Hardly any trees"
+  ],
+  "shots": [
+   {
+    "heading": 180,
+    "pitch": -10,
+    "fov": 60,
+    "note": "Blue-grey sagebrush on a dry slope."
+   },
+   {
+    "heading": 180,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 0,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Sagebrush: low grey-green"
+   }
+  ]
+ },
+ {
+  "id": "tip-us-palmetto",
+  "country": "US",
+  "title": "Palmetto under the pines",
+  "lat": 30.948996,
+  "lng": -82.108655,
+  "panoId": "BPt_w3hFgt52M0DNYtG-AA",
+  "heading": 87,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region",
+   "us-state"
+  ],
+  "headline": "Fan-shaped leaves close to the ground under tall pines: Florida or the very south of Georgia.",
+  "notes": [
+   "Saw palmetto does not grow into a tree here; it forms a low, dense layer.",
+   "This spot is in Georgia, just north of the Florida line, so don't call Florida on palmetto alone."
+  ],
+  "lookFor": [
+   "Low fans of stiff leaves",
+   "Tall, thin pines above"
+  ],
+  "shots": [
+   {
+    "heading": 87,
+    "pitch": -8,
+    "fov": 30,
+    "note": "Saw palmetto under planted pines."
+   },
+   {
+    "heading": 87,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 267,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "US",
+    "match": "Palmetto: knee-high fan-shaped"
+   }
+  ]
+ },
+ {
+  "id": "tip-vn-rubber",
+  "country": "VN",
+  "title": "Rubber trees in the south",
+  "lat": 11.720122,
+  "lng": 106.879983,
+  "panoId": "cHis_f4E_JBemUKy4ZMbGw",
+  "heading": 170,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Thin, slightly leaning trunks in perfect rows over red soil: a rubber plantation in southern Vietnam.",
+  "notes": [
+   "Look for small cups or diagonal cuts on the trunks.",
+   "Cambodia across the border looks the same, so check the script and the road surface."
+  ],
+  "lookFor": [
+   "Straight rows of thin trunks",
+   "Closed, light-green canopy",
+   "Red soil"
+  ],
+  "shots": [
+   {
+    "heading": 170,
+    "pitch": 3,
+    "fov": 90,
+    "note": "Rubber trees in rows on red soil."
+   },
+   {
+    "heading": 350,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "VN",
+    "match": "Flat, with many palms, rubber plantations"
+   }
+  ]
+ },
+ {
+  "id": "tip-br-araucaria",
+  "country": "BR",
+  "title": "Araucarias in the southern highlands",
+  "lat": -28.020702,
+  "lng": -49.594723,
+  "panoId": "evWeNsi4UQ-9J60sMo33Tg",
+  "heading": 286,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Dark, umbrella-shaped crowns standing above the forest: araucaria, so southern Brazil.",
+  "notes": [
+   "Paraná, Santa Catarina and Rio Grande do Sul, mostly in the cool highlands.",
+   "Wooden houses with pitched roofs fit the same region."
+  ],
+  "lookFor": [
+   "Bare trunks with flat crowns",
+   "Trees rising above the rest of the forest"
+  ],
+  "shots": [
+   {
+    "heading": 286,
+    "pitch": 22,
+    "fov": 35,
+    "note": "Araucaria crowns rising above the forest."
+   },
+   {
+    "heading": 286,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 106,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "BR",
+    "match": "Araucaria: a bare trunk"
+   }
+  ]
+ },
+ {
+  "id": "tip-ar-patagonia",
+  "country": "AR",
+  "title": "Steppe near Gaiman",
+  "lat": -43.307491,
+  "lng": -65.602276,
+  "panoId": "3SEaSdjLSEPlqM8RumG8vA",
+  "heading": 90,
+  "difficulty": 2,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "Pale ground, yellow grass, a thin fence and nothing else: Patagonia.",
+  "notes": [
+   "The wind and the lack of rain keep everything low.",
+   "Poplar rows on the horizon mark an irrigated river valley, here the Welsh-founded Chubut valley."
+  ],
+  "lookFor": [
+   "Low, scattered bushes",
+   "Thin wooden fence posts",
+   "Huge open horizon"
+  ],
+  "shots": [
+   {
+    "heading": 90,
+    "pitch": -14,
+    "fov": 60,
+    "note": "Dry steppe with a thin wire fence."
+   },
+   {
+    "heading": 90,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 270,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "AR",
+    "match": "Tiny dark bushes and yellow grass"
+   }
+  ]
+ },
+ {
+  "id": "tip-fi-lapland",
+  "country": "FI",
+  "title": "Two languages in Utsjoki",
+  "lat": 69.909746,
+  "lng": 27.027141,
+  "panoId": "GuP2SyJM44QXKjeq-rolRw",
+  "heading": 220,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "signs",
+   "script",
+   "region"
+  ],
+  "headline": "Nuorgam and Njuorggán: Finnish and Sámi names together mean the far north of Lapland.",
+  "notes": [
+   "Only four municipalities use Sámi on their signs: Utsjoki, Inari, Enontekiö and the north of Sodankylä.",
+   "The letters á, č, đ and ŋ are not Finnish."
+  ],
+  "lookFor": [
+   "Two names per place",
+   "Blue sign with Finnish road numbers"
+  ],
+  "shots": [
+   {
+    "heading": 220,
+    "pitch": 2,
+    "fov": 20,
+    "note": "Direction sign with Finnish and Sámi names."
+   },
+   {
+    "heading": 220,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 40,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "FI",
+    "match": "Sámi beside Finnish on signs"
+   }
+  ]
+ },
+ {
+  "id": "tip-mx-saguaro",
+  "country": "MX",
+  "title": "Saguaro in Sonora",
+  "lat": 30.316147,
+  "lng": -111.098252,
+  "panoId": "UmBzYThril-ibVhYCbxhGw",
+  "heading": 241,
+  "difficulty": 1,
+  "tags": [
+   "tip-example",
+   "vegetation",
+   "region"
+  ],
+  "headline": "A tall cactus with upturned arms: Sonora, or Arizona just across the border.",
+  "notes": [
+   "It grows nowhere else, so with Mexican plates, poles or signs you can go straight to Sonora.",
+   "The green shrubs around it are mesquite and palo verde."
+  ],
+  "lookFor": [
+   "Tall column with arms",
+   "Green desert scrub"
+  ],
+  "shots": [
+   {
+    "heading": 241,
+    "pitch": -2,
+    "fov": 22,
+    "note": "Saguaro with two short arms."
+   },
+   {
+    "heading": 241,
+    "pitch": 0,
+    "fov": 90,
+    "note": "The same view, wider"
+   },
+   {
+    "heading": 61,
+    "pitch": 0,
+    "fov": 90,
+    "note": "Behind you"
+   }
+  ],
+  "tips": [
+   {
+    "country": "MX",
+    "match": "Saguaro, the tall cactus"
+   }
+  ]
  }
 ]

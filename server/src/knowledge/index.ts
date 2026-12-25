@@ -14,6 +14,12 @@ export interface KClue {
   /** Ids of starter locations (seeds) chosen to show this clue. */
   examples?: string[];
 }
+export interface KRegion {
+  name: string;
+  text: string;
+  kind: ClueKind;
+  examples?: string[];
+}
 export interface KCountry {
   code: string;
   name: string;
@@ -26,7 +32,7 @@ export interface KCountry {
   summary: string;
   signature: KClue[];
   clues: KClue[];
-  regions: { name: string; text: string; kind: ClueKind }[];
+  regions: KRegion[];
   confusions: { code: string; text: string }[];
 }
 export interface Guide {
@@ -193,10 +199,10 @@ export function loadKnowledge() {
 }
 
 /** Find the clue a tip example points at; the match is a case-insensitive piece of the clue text. */
-export function clueForTip(t: { country: string; match: string }): KClue | undefined {
+export function clueForTip(t: { country: string; match: string }): KClue | KRegion | undefined {
   const c = countries.get(t.country.toUpperCase());
   const m = t.match.toLowerCase();
-  return c && [...c.signature, ...c.clues].find((k) => k.text.toLowerCase().includes(m));
+  return c && [...c.signature, ...c.clues, ...c.regions].find((k) => k.text.toLowerCase().includes(m));
 }
 
 function linkExamples() {

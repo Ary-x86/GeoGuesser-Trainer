@@ -27,6 +27,8 @@ export default function CountryPage() {
   if (err) return <Empty title="No guide for this country yet">{err}</Empty>;
   if (!c) return <Spinner className="size-6 text-sun" />;
 
+  // Pictures tied to one clue sit next to that clue; the gallery shows the rest.
+  const gallery = photos.filter((p) => !p.clue);
   const signature = byKind(c.signature, hideMeta);
   const regions = byKind(c.regions, hideMeta);
   const allClues = byKind(c.clues, hideMeta);
@@ -80,22 +82,23 @@ export default function CountryPage() {
                 {s.kind === "meta" && <MetaBadge className="ml-1.5" />}
                 <p className="mt-2 text-paper">{s.text}</p>
                 <ExampleLinks clue={s} />
+                <CluePhoto text={s.text} photos={photos} />
               </div>
             ))}
           </div>
         </section>
       )}
 
-      {photos.length > 0 && (
+      {gallery.length > 0 && (
         <section className="mt-8">
           <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
             <h2 className="font-display text-xl font-semibold">On the road</h2>
-            <Link to={`/photos?tab=study&set=${photos[0].set}`} className="text-sm text-tide hover:underline">
+            <Link to={`/photos?tab=study&set=${gallery[0].set}`} className="text-sm text-tide hover:underline">
               More in the photo trainer
             </Link>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {photos.slice(0, 6).map((p) => (
+            {gallery.slice(0, 6).map((p) => (
               <figure key={p.id} className="overflow-hidden rounded-2xl border border-ridge/60 bg-dusk/50">
                 <img src={p.url!} alt={p.note || ""} loading="lazy" className="aspect-[8/5] w-full object-cover" />
                 <figcaption className="p-3 text-sm text-paper/90">{p.note}</figcaption>
@@ -121,6 +124,7 @@ export default function CountryPage() {
                       {x.text}
                       {x.kind === "meta" && <MetaBadge className="ml-2" />}
                       <ExampleLinks clue={x} />
+                      <CluePhoto text={x.text} photos={photos} />
                     </span>
                   </li>
                 ))}
@@ -141,6 +145,8 @@ export default function CountryPage() {
                   {r.kind === "meta" && <MetaBadge className="ml-2" />}
                 </div>
                 <p className="mt-1 text-sm text-paper/90">{r.text}</p>
+                <ExampleLinks clue={r} />
+                <CluePhoto text={r.text} photos={photos} />
               </Panel>
             ))}
           </div>
@@ -211,7 +217,7 @@ function Fact({ icon: Icon, label, value, sub }: { icon: any; label: string; val
 }
 
 /** "See it" links to starter locations chosen to show this clue. */
-function ExampleLinks({ clue }: { clue: KClue }) {
+function ExampleLinks({ clue }: { clue: Pick<KClue, "examples"> }) {
   if (!clue.examples?.length) return null;
   return (
     <span className="mt-1.5 flex flex-wrap gap-1.5">
@@ -224,6 +230,21 @@ function ExampleLinks({ clue }: { clue: KClue }) {
         >
           <Eye size={12} aria-hidden /> See an example
         </Link>
+      ))}
+    </span>
+  );
+}
+
+/** The trainer picture that shows this exact clue, if there is one. */
+function CluePhoto({ text, photos }: { text: string; photos: PhotoItem[] }) {
+  const hits = photos.filter((p) => p.url && p.clue && text.toLowerCase().includes(p.clue.toLowerCase()));
+  if (!hits.length) return null;
+  return (
+    <span className="mt-2 flex flex-wrap gap-2">
+      {hits.map((p) => (
+        <a key={p.id} href={p.url!} target="_blank" rel="noreferrer" title={p.note}>
+          <img src={p.url!} alt={p.note || text} loading="lazy" className="aspect-[8/5] w-56 rounded-xl border border-ridge/60 object-cover" />
+        </a>
       ))}
     </span>
   );
