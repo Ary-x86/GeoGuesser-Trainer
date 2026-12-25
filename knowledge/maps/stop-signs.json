@@ -17,7 +17,7 @@
    "Turkey: DUR. Europe: STOP everywhere. South America: PARE. North/Central America: ALTO (remember: an alto sings high, but not the highest).",
    "Québec writes ARRÊT (France itself uses STOP); New Brunswick uses STOP or ARRÊT.",
    "Malaysia says BERHENTI, Indonesia just says STOP.",
-   "Costa Rica and Panama were left open on the map."
+   "Costa Rica and Panama were left open on the map; both write ALTO."
   ]
  },
  "credit": "Map: u/melongated (“Stop signs around the guessable world”), via zi8gzag’s collection",
@@ -43,7 +43,6 @@
     "CA",
     "CA-NB",
     "CH",
-    "CR",
     "CW",
     "CY",
     "CZ",
@@ -90,7 +89,6 @@
     "NP",
     "NZ",
     "OM",
-    "PA",
     "PH",
     "PK",
     "PL",
@@ -128,14 +126,15 @@
    "countries": [
     "CR",
     "GT",
-    "MX"
+    "MX",
+    "PA"
    ]
   },
   {
    "id": "pare",
    "label": "PARE",
    "color": "#56c35a",
-   "look": "Red octagon with PARE (South America, Panama, Dominican Republic, Puerto Rico).",
+   "look": "Red octagon with PARE (South America, Dominican Republic, Puerto Rico).",
    "countries": [
     "AR",
     "BO",
@@ -144,7 +143,6 @@
     "CO",
     "DO",
     "EC",
-    "PA",
     "PE",
     "PR",
     "PY",
@@ -299,7 +297,7 @@
   {
    "id": "pare",
    "label": "PARE",
-   "look": "Red octagon with PARE (South America, Panama, Dominican Republic, Puerto Rico).",
+   "look": "Red octagon with PARE (South America, Dominican Republic, Puerto Rico).",
    "factors": {
     "pare": 1,
     "*": 0

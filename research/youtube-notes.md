@@ -634,4 +634,42 @@ Pictures and links from this batch:
 
 - 122 more cropped frames in `knowledge/photos.json`, and 18 Street View pictures of the same kind of plants and details taken at the example locations. Every place was compared with the reveal; a slate roof offered as Luxembourg turned out to be in Belgium and was dropped.
 - 22 new example locations in `knowledge/seeds.json`, checked by eye in four directions.
-- The new videos also explain older tips: with those, 1,160 of the 1,505 tips now open the right moment in a video.
+- The new videos also explain older tips: with those, 1,159 tips opened a moment in a video. The section below brought that to 1,431.
+
+## Finding the moment for older tips
+
+The basics of the atlas (languages, plates, landscapes) were written before any video was read, so 344
+tips had no link. For each of them the captions of 177 videos were searched, including guides by other
+channels. A link was only added when the point of the tip is said out loud about that country, or about
+a group of countries that includes it. That gave 272 more links.
+
+The other 72 tips stay without one. They are mostly plain facts nobody spells out in a video (Kazakh
+letters, French on Saint Pierre and Miquelon, basketball hoops in the Philippines) or things players
+only point at on screen. No video backs them so far, so treat them as a little less certain.
+
+Correction found on the way: the atlas and the stop-sign map had Panama as PARE, and the map also listed
+Panama and Costa Rica under STOP. Both write ALTO, like the rest of Central America (fWi28z861XA at 23:39,
+Lw6jmWWZfW4 at 0:33 for Costa Rica, and the sign drawing R-1 for Panama on Wikimedia Commons).
+
+New videos used for these links:
+
+| Video | Title | Channel | Countries |
+|---|---|---|---|
+| [-Oc67AtRijY](https://www.youtube.com/watch?v=-Oc67AtRijY) | How to Master Europe in Geoguessr / Part 3 / Languages! | Kenneth3748 | AL, AT, BG, FO, GR, HR, HU, IS, ME, MK, RO, RS, RU, SI, SK, ST |
+| [hZNBuzd2HJ8](https://www.youtube.com/watch?v=hZNBuzd2HJ8) | GeoGuessr Asia Tips / How to Win at Geoguessr for Beginners | SerGeo | IN, JO, KG, LB, LK, MN, PH, PS, SG, TH |
+| [Lw6jmWWZfW4](https://www.youtube.com/watch?v=Lw6jmWWZfW4) | EVERY STOP SIGN YOU NEED TO KNOW! | Harrier - GeoGuessr | AR, CL, CR, GT, MX, PE, PR, PY |
+| [ebB_t7sqHQc](https://www.youtube.com/watch?v=ebB_t7sqHQc) | Languages Explained | GeoGuessr | BR, ES, HK, IT, JP, KR, TW |
+| [hZKb6Zvq-zA](https://www.youtube.com/watch?v=hZKb6Zvq-zA) | GeoGuessr Complete Guide to South America 🌎 | GeoRaptor | AR, BO, BR, CL, PY |
+| [lHpLDVH6lP4](https://www.youtube.com/watch?v=lHpLDVH6lP4) | A Complete Guide to License Plates in Geoguessr | zi8gzag 2 | CH, IN, JP, PS, QA, UY |
+| [DvlkDGOONBc](https://www.youtube.com/watch?v=DvlkDGOONBc) | Beginner's Guide to Africa in GeoGuessr / OpenGuessr! | OpenGuessr – Learn Geography! | LS, NA, RW, SN |
+| [9REV_eYU3JI](https://www.youtube.com/watch?v=9REV_eYU3JI) | We Have 2 BRAND NEW COUNTRIES in GEOGUESSR! w/Tips! | Harrier - GeoGuessr | BA, CY |
+| [VUJuygWApt0](https://www.youtube.com/watch?v=VUJuygWApt0) | Beginner's Guide to Europe in GeoGuessr / OpenGuessr! | OpenGuessr – Learn Geography! | BE, MT, NO |
+| [v7IgkogkAZc](https://www.youtube.com/watch?v=v7IgkogkAZc) | Africa Tips - GeoGuessr Tips for Beginners | GeoPeter | EG, KE, ZA |
+| [QMReewuriEw](https://www.youtube.com/watch?v=QMReewuriEw) | How to Guess Indonesia on Geoguessr | zi8gzag 2 | ID |
+| [pqtAv18aAJA](https://www.youtube.com/watch?v=pqtAv18aAJA) | Powerful Architecture Tips Every GeoGuessr Pro Should Know | Wolftrekker - Geoguessr | BR, FR |
+| [ZMu-TOmn-Z0](https://www.youtube.com/watch?v=ZMu-TOmn-Z0) | HOW TO TELL MALAYSIA FROM INDONESIA IN GEOGUESSR / 50/50 | Interjace | ID, MY |
+| [9TnqmXO2J0k](https://www.youtube.com/watch?v=9TnqmXO2J0k) | Beginner's Guide to the Middle East and Central Asia in GeoGuessr / OpenGuessr! | OpenGuessr – Learn Geography! | KG, QA |
+| [ylcd1yNUV2I](https://www.youtube.com/watch?v=ylcd1yNUV2I) | License Plates - GeoGuessr Tips for Beginners | GeoPeter | FR |
+| [fI6x4BPGwv4](https://www.youtube.com/watch?v=fI6x4BPGwv4) | Geoguessr - A Guide to Western European Architecture Part 1 | Simi | IE |
+| [SyBAOCopJfI](https://www.youtube.com/watch?v=SyBAOCopJfI) | Learning New Zealand with DerZiggi | zi8gzag 2 | NZ |
+| [Iz8cysifAsM](https://www.youtube.com/watch?v=Iz8cysifAsM) | GeoGuessr Tips: ISLANDS! | YM Geo | MP |

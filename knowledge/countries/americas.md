@@ -251,7 +251,7 @@ summary: Lush and mountainous with the Google truck in nearly every frame.
 - [car|strong] Google truck or its blur visible in almost every frame.
 - [plates|medium] White plates with blue text reading "COSTA RICA".
 - [vegetation|medium] Lush rainforest.
-- [signs|medium] ALTO stop signs, as in Mexico and Guatemala (Panama next door writes PARE).
+- [signs|medium] ALTO stop signs, as in Mexico, Guatemala and Panama.
 - [poles|medium] Very tall concrete poles, almost the same as in Panama.
 - [car|medium|meta] The car looks like Panama's, but the copyright year is usually 2024 or 2025 here and 2023 in Panama.
 ### Confusions
@@ -380,7 +380,7 @@ hemisphere: north
 coverage: Gen 3.
 summary: Tropical with US-style signs and a big modern capital.
 ### Clues
-- [signs|medium] PARE stop signs (unusual in Central America).
+- [signs|medium] ALTO stop signs, as in the rest of Central America; Colombia next door writes PARE.
 - [terrain|medium] Volcanic rock walls near Volcán and the Costa Rica border.
 - [vegetation|medium] Tropical lowlands.
 - [poles|medium] Very tall concrete poles, shared with Costa Rica.
