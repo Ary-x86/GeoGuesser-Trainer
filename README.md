@@ -16,7 +16,7 @@ Street View spot you capture and explain it the way a strong player would.
 
 - **Reference maps.** The 20 maps from [zi8gzag's "Most Useful Maps 2026"](https://www.youtube.com/watch?v=44hfvarkGsk), turned into data: driving side, road-line colours, stop-sign words, pole materials, Gen 4 car type, chevrons, pedestrian signs, plate lengths and more. Each map has notes from the video and the original slide; the sign maps add reference drawings of the actual signs.
 - **Narrow it down.** Answer what you can see ("Cyrillic", "sun to the north", "yellow edge lines") and watch the world map fade country by country until a few remain.
-- **Country atlas.** 121 countries with signature clues, about 800 clues by category, regional tells and look-alikes, gathered from 16 tip videos by zi8gzag, Rainbolt, GeoRaptor, GeoDucky, GeoPeter and others.
+- **Country atlas.** 121 countries with signature clues, about 1,200 clues and regional tells, and look-alikes, gathered from about 80 videos by zi8gzag, Rainbolt, GeoRaptor, GeoDucky, GeoPeter and others. More than half of the tips have a link that opens the video at the second where they are explained.
 - **Tip examples.** Easy tips such as "no power poles: the Netherlands buries its lines", "holes all the way down the pole: Hungary" or "ARRÊT: Québec" come with a real Street View spot picked to show exactly that.
 - **Meta or real world?** Every tip is tagged. Tips that depend on Google's camera or car (blur, antennas, camera generations) are marked *meta*, and one setting hides them everywhere if you only want clues that exist in the real world.
 - **Guides.** Twelve short reads: the round checklist, the sun, driving side, scripts, road lines, bollards, plates, poles, car and camera metas, landscapes, and a study routine.
@@ -171,6 +171,7 @@ knowledge/
   photos.json      where each photo-trainer picture was taken (the pictures download to data/)
   signs/           reference sign drawings from Wikimedia Commons, with licences
   seeds.json       starter locations and tip examples
+  sources.json     the YouTube video and second behind each tip
 research/          notes from GeoGuessr tip videos (raw transcripts are git-ignored)
 scripts/           asset downloads, map and geometry builders, knowledge-base helpers
 data/              SQLite DB, images, settings, music, slides (git-ignored)

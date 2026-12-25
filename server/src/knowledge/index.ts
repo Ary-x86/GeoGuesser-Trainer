@@ -6,6 +6,13 @@ import { normalizeCategory, type CategoryId } from "../llm/categories.js";
 /** "world" clues are things on the ground; "meta" clues depend on Google's coverage (car, camera, capture date)
  *  and can vanish when an area is re-driven. Players who refuse to learn those can hide them. */
 export type ClueKind = "world" | "meta";
+/** The moment in a YouTube video where a tip is explained. */
+export interface TipSource {
+  video: string;
+  t: number;
+  title: string;
+  channel: string;
+}
 export interface KClue {
   category: CategoryId;
   text: string;
@@ -13,12 +20,14 @@ export interface KClue {
   kind: ClueKind;
   /** Ids of starter locations (seeds) chosen to show this clue. */
   examples?: string[];
+  source?: TipSource;
 }
 export interface KRegion {
   name: string;
   text: string;
   kind: ClueKind;
   examples?: string[];
+  source?: TipSource;
 }
 export interface KCountry {
   code: string;
@@ -195,6 +204,7 @@ export function loadKnowledge() {
   const sfile = path.join(KNOWLEDGE_DIR, "seeds.json");
   seeds = fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : [];
   linkExamples();
+  linkSources();
   return { countries: countries.size, guides: guides.length, seeds: seeds.length };
 }
 
@@ -216,6 +226,23 @@ function linkExamples() {
       k.examples = [...new Set([...(k.examples || []), s.id])];
     }
   }
+}
+
+/** Attach knowledge/sources.json: which video, and which second, explains a tip. */
+function linkSources() {
+  const file = path.join(KNOWLEDGE_DIR, "sources.json");
+  if (!fs.existsSync(file)) return;
+  const { videos, tips } = JSON.parse(fs.readFileSync(file, "utf8")) as {
+    videos: Record<string, { title: string; channel: string }>;
+    tips: { country: string; match: string; video: string; t: number }[];
+  };
+  const lost: string[] = [];
+  for (const s of tips) {
+    const k = clueForTip(s);
+    if (k) k.source = { video: s.video, t: s.t, title: videos[s.video]?.title || "", channel: videos[s.video]?.channel || "" };
+    else lost.push(`${s.country} "${s.match}"`);
+  }
+  if (lost.length) console.warn(`[knowledge] sources.json: ${lost.length} tips not found, e.g. ${lost.slice(0, 3).join(", ")}`);
 }
 
 export const getCountries = () => [...countries.values()].sort((a, b) => a.name.localeCompare(b.name));

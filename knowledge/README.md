@@ -56,6 +56,13 @@ A tip example (id `tip-…`, tag `tip-example`) also has `panoId`, `shots` (the 
 the feature) and `tips`: `{ "country", "match" }`, where `match` is a unique piece of that country's
 clue or region text. The country page then links that tip to the case.
 
+## sources.json
+
+Where a tip was explained on YouTube. `videos` holds each video's title and channel; `tips` is a list of
+`{ "country", "match", "video", "t" }`, where `match` is a unique piece of that country's clue or region
+text and `t` is the second. The app shows it as a "Watch at 7:20" link beside the tip. If you reword a
+tip, update its `match`: the server prints a warning at start when one no longer fits.
+
 ## photos.json
 
 The photo trainer's picture list. Only the source is stored, never the image. A picture is either a

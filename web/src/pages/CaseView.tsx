@@ -15,6 +15,7 @@ import { useMaps } from "./Maps";
 import { money } from "./Usage";
 import { Analyzing } from "../components/Analyzing";
 import { MetaBadge } from "../components/kind";
+import { WatchLink } from "../components/WatchLink";
 import { GuessMap } from "../components/maps";
 
 const TABS = [
@@ -148,7 +149,7 @@ export default function CaseView() {
                   {flagOf(t.country)} {t.countryName}
                 </Link>
                 <span className="text-paper/90">{t.text}</span>
-                {t.kind === "meta" && <MetaBadge className="ml-2" />}
+                {t.kind === "meta" && <MetaBadge className="ml-2" />} <WatchLink source={t.source} className="ml-1" />
               </li>
             ))}
           </ul>

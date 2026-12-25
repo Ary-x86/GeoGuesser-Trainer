@@ -79,7 +79,9 @@ export interface ImageItem {
   note: string;
 }
 
-export interface TeachingTip { country: string; countryName: string; text: string; category: CategoryId; kind: ClueKind }
+/** The moment in a YouTube video where a tip is explained. */
+export interface TipSource { video: string; t: number; title: string; channel: string }
+export interface TeachingTip { country: string; countryName: string; text: string; category: CategoryId; kind: ClueKind; source?: TipSource }
 export interface Teaching {
   headline: string;
   notes: string[];
@@ -129,6 +131,7 @@ export interface KClue {
   kind?: ClueKind;
   /** Starter locations picked to show this clue on Street View. */
   examples?: { caseId: string; title: string }[];
+  source?: TipSource;
 }
 
 export interface CountrySummary {
@@ -157,7 +160,7 @@ export interface CountryDetail {
   summary: string;
   signature: KClue[];
   clues: KClue[];
-  regions: { name: string; text: string; kind?: ClueKind; examples?: KClue["examples"] }[];
+  regions: { name: string; text: string; kind?: ClueKind; examples?: KClue["examples"]; source?: TipSource }[];
   confusions: { code: string; text: string; name: string; flag: string }[];
   cases: { id: string; title: string; region: string | null; analysisStatus: string; thumb: string | null }[];
 }

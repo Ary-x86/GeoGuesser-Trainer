@@ -208,6 +208,7 @@ function featureQuestion(p: PhotoSpec) {
     prompt: p.set === "vegetation" ? "Read the plants and the land. Where is this?" : "Which country does this detail give away?",
     options: shuffle([p.country, ...countryDistractors(p.country, null, 3, p.also)]).map(countryOpt),
     answer: p.country,
+    video: p.video ? { id: p.video.id, t: p.video.t } : clue?.source ? { id: clue.source.video, t: clue.source.t } : null,
     explain: [clue ? ("name" in clue ? `${clue.name}: ${clue.text}` : clue.text) : "", others.length ? `Also seen in ${others.join(", ")}.` : ""].filter(Boolean),
   };
 }

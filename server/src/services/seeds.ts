@@ -16,7 +16,7 @@ export function syncSeeds() {
       // Tip examples carry the clue they illustrate, resolved to its current wording.
       const tips = (s.tips || []).flatMap((t) => {
         const k = clueForTip(t);
-        return k ? [{ country: t.country.toUpperCase(), countryName: getCountry(t.country)?.name || t.country, text: "name" in k ? `${k.name}: ${k.text}` : k.text, category: "category" in k ? k.category : "other", kind: k.kind }] : [];
+        return k ? [{ country: t.country.toUpperCase(), countryName: getCountry(t.country)?.name || t.country, text: "name" in k ? `${k.name}: ${k.text}` : k.text, category: "category" in k ? k.category : "other", kind: k.kind, source: k.source }] : [];
       });
       const teaching = JSON.stringify({ headline: s.headline, notes: s.notes, lookFor: s.lookFor || [], difficulty: s.difficulty, shots: s.shots, tips });
       const tags = JSON.stringify(s.tags || []);

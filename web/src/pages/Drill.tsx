@@ -6,6 +6,7 @@ import { Flame, Image as ImageIcon, BookText, ArrowRight } from "lucide-react";
 import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import { MetaBadge } from "../components/kind";
+import { WatchLink } from "../components/WatchLink";
 import { audio } from "../lib/audio/engine";
 import { Button, CategoryChip, PageHeader, Panel, Segmented, Spinner } from "../components/ui";
 import { FrameWithBoxes } from "../components/analysis";
@@ -149,6 +150,7 @@ export default function Drill() {
               {picked && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-3 pt-2">
                   {q.kind === "knowledge" && q.explanation && <p className="text-sm text-haze">{q.explanation}</p>}
+                  {q.kind === "knowledge" && <WatchLink source={q.source} />}
                   {q.kind === "knowledge" &&
                     q.confusions?.map((c: any) => (
                       <p key={c.code} className="text-sm">

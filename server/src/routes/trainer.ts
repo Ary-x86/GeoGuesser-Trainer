@@ -160,6 +160,7 @@ trainer.get("/drill/question", (req, res) => {
     id: `${target.code}:${clues.indexOf(clue)}`,
     category: clue.category,
     clueKind: clue.kind,
+    source: clue.source,
     prompt,
     options,
     answer: target.code,

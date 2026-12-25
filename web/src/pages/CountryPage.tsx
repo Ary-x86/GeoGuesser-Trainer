@@ -5,6 +5,7 @@ import { api } from "../lib/api";
 import { useConfig } from "../lib/config";
 import type { CountryDetail, KClue, PhotoItem } from "../lib/types";
 import { MetaBadge, byKind } from "../components/kind";
+import { WatchLink } from "../components/WatchLink";
 import { Button, CategoryChip, Empty, LinkButton, Panel, Spinner } from "../components/ui";
 
 export default function CountryPage() {
@@ -80,7 +81,9 @@ export default function CountryPage() {
               <div key={i} className="rounded-2xl border border-sun/40 bg-sun/[0.06] p-4">
                 <CategoryChip id={s.category} label={category(s.category)?.label} small />
                 {s.kind === "meta" && <MetaBadge className="ml-1.5" />}
-                <p className="mt-2 text-paper">{s.text}</p>
+                <p className="mt-2 text-paper">
+                  {s.text} <WatchLink source={s.source} className="ml-1" />
+                </p>
                 <ExampleLinks clue={s} />
                 <CluePhoto text={s.text} photos={photos} />
               </div>
@@ -122,7 +125,7 @@ export default function CountryPage() {
                     </span>
                     <span className="text-paper/90">
                       {x.text}
-                      {x.kind === "meta" && <MetaBadge className="ml-2" />}
+                      {x.kind === "meta" && <MetaBadge className="ml-2" />} <WatchLink source={x.source} className="ml-1" />
                       <ExampleLinks clue={x} />
                       <CluePhoto text={x.text} photos={photos} />
                     </span>
@@ -144,7 +147,9 @@ export default function CountryPage() {
                   {r.name}
                   {r.kind === "meta" && <MetaBadge className="ml-2" />}
                 </div>
-                <p className="mt-1 text-sm text-paper/90">{r.text}</p>
+                <p className="mt-1 text-sm text-paper/90">
+                  {r.text} <WatchLink source={r.source} className="ml-1" />
+                </p>
                 <ExampleLinks clue={r} />
                 <CluePhoto text={r.text} photos={photos} />
               </Panel>
