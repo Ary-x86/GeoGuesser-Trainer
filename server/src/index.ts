@@ -6,7 +6,9 @@ import { HOST, PORT, IMAGE_DIR, MUSIC_DIR, WEB_DIST, APP_PASSWORD, REFMAP_DIR, S
 import { loadKnowledge } from "./knowledge/index.js";
 import { loadMaps } from "./knowledge/maps.js";
 import { loadPhotos } from "./knowledge/photos.js";
+import { loadTraining } from "./knowledge/training.js";
 import { photos } from "./routes/photos.js";
+import { training } from "./routes/training.js";
 import { syncSeeds } from "./services/seeds.js";
 import { resumeQueue } from "./services/analysis.js";
 import { cases } from "./routes/cases.js";
@@ -18,6 +20,7 @@ import { isAuthed, login, requireAuth } from "./auth.js";
 const loaded = loadKnowledge();
 const mapCount = loadMaps();
 const photoCount = loadPhotos();
+loadTraining();
 const seeded = syncSeeds();
 resumeQueue();
 
@@ -35,8 +38,8 @@ app.use("/music", express.static(MUSIC_DIR, { maxAge: "1d" }));
 app.use("/refmaps", express.static(REFMAP_DIR, { maxAge: "7d" }));
 app.use("/refsigns", express.static(SIGN_DIR, { maxAge: "7d" }));
 app.use("/refphotos", express.static(PHOTO_DIR, { maxAge: "7d" }));
-app.post("/api/knowledge/reload", (_req, res) => res.json({ ...loadKnowledge(), maps: loadMaps(), photos: loadPhotos(), seeds: syncSeeds() }));
-app.use("/api", cases, knowledge, trainer, settings, photos);
+app.post("/api/knowledge/reload", (_req, res) => res.json({ ...loadKnowledge(), maps: loadMaps(), photos: loadPhotos(), training: loadTraining(), seeds: syncSeeds() }));
+app.use("/api", cases, knowledge, trainer, settings, photos, training);
 app.use("/api", (_req, res) => res.status(404).json({ error: "Unknown API route" }));
 
 // Production: serve the built web app.

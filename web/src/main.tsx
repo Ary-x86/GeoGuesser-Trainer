@@ -17,6 +17,7 @@ const Library = lazy(() => import("./pages/Library"));
 const Train = lazy(() => import("./pages/Train"));
 const Drill = lazy(() => import("./pages/Drill"));
 const Photos = lazy(() => import("./pages/Photos"));
+const Bollards = lazy(() => import("./pages/Bollards"));
 const Atlas = lazy(() => import("./pages/Atlas"));
 const CountryPage = lazy(() => import("./pages/CountryPage"));
 const Clues = lazy(() => import("./pages/Clues"));
@@ -59,6 +60,9 @@ function App() {
             <Route path="train" element={<Train />} />
             <Route path="drill" element={<Drill />} />
             <Route path="photos" element={<Photos />} />
+            <Route path="bollards" element={<Bollards />} />
+            <Route path="bollards/:mode" element={<Bollards />} />
+            <Route path="bollards/:mode/:step" element={<Bollards />} />
             <Route path="capture" element={<Capture />} />
             <Route path="capture/:id" element={<Capture />} />
             <Route path="cases" element={<Library />} />

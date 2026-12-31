@@ -11,6 +11,7 @@ import { Button, Empty, PageHeader, Panel, Spinner } from "../components/ui";
 import { WorldMap, type Frame, type GeoShape } from "../components/WorldMap";
 import { Legend, scoreStyle } from "../components/reasoning";
 import { MetaBadge } from "../components/kind";
+import { MiniPost } from "../components/MiniPost";
 
 export const VIDEO_URL = "https://www.youtube.com/watch?v=44hfvarkGsk";
 export const DECK_URL = "https://docs.google.com/presentation/d/1XejTARQG_Y1fMEktkxFSpq2gB_7QnZQIpFB_Uxuw1jo";
@@ -188,6 +189,23 @@ function MapCard({ m, base }: { m: RefMapDto; base: Set<string> }) {
   );
 }
 
+/** The bollard training is a map to walk through, so it is listed with the maps too. */
+function BollardCard() {
+  return (
+    <Link to="/bollards" className="group mb-4 flex flex-wrap items-end gap-x-8 gap-y-3 overflow-hidden rounded-[var(--radius-card)] border border-ridge/60 bg-dusk/50 px-5 pt-5 transition hover:border-haze/50">
+      <div className="min-w-60 flex-1 pb-5">
+        <h3 className="font-display text-lg">Bollard basic training</h3>
+        <p className="mt-1 text-sm text-haze">The bollards of 32 countries, one card at a time, with pictures from zi8gzag's video. Then a quiz.</p>
+      </div>
+      <div className="flex h-[84px] items-end gap-2" aria-hidden>
+        {["ecuador", "japan", "poland", "czechia-slovakia", "italy", "france", "spain", "iceland"].map((id) => (
+          <MiniPost key={id} id={id} className="h-[72px] w-[24px]" />
+        ))}
+      </div>
+    </Link>
+  );
+}
+
 export default function Maps() {
   const { data, error } = useMaps();
   const { hideMeta } = useConfig();
@@ -227,6 +245,7 @@ export default function Maps() {
             </p>
           )}
         </div>
+        <BollardCard />
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {shown.map((m) => (
             <MapCard key={m.id} m={m} base={base} />

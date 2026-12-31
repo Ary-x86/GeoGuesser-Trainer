@@ -7,7 +7,8 @@
     "dev": "tsx watch --clear-screen=false src/index.ts",
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
-    "seed:check": "tsx src/scripts/checkSeeds.ts"
+    "seed:check": "tsx src/scripts/checkSeeds.ts",
+    "bollards": "tsx src/scripts/bollardPics.ts"
   },
   "dependencies": {
     "@turf/boolean-point-in-polygon": "^7.5.1",

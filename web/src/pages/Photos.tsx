@@ -282,6 +282,15 @@ function Study({ lib }: { lib: PhotoLibrary | null }) {
         </select>
       </div>
       {meta && <p className="mb-5 max-w-3xl text-haze">{meta.blurb}</p>}
+      {set === "detail" && (
+        <p className="mb-5 max-w-3xl text-sm text-haze">
+          Only here for bollards? The{" "}
+          <Link to="/bollards" className="text-tide hover:underline">
+            bollard basic training
+          </Link>{" "}
+          goes through them country by country.
+        </p>
+      )}
       {set === "power" && (
         <p className="mb-5 max-w-3xl text-sm text-haze">
           Pole photos double as overhead examples. The full country list is on the{" "}

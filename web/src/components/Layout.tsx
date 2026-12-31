@@ -3,7 +3,7 @@ import { NavLink, Outlet, useLocation } from "react-router";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
-import { BookOpen, Camera, Compass, Crosshair, Earth, FolderOpen, House, Layers, Map as MapIcon, Menu, ScanEye, Settings2, X, Images } from "lucide-react";
+import { BookOpen, Camera, Compass, Crosshair, Earth, FolderOpen, House, Layers, Map as MapIcon, Menu, Milestone, ScanEye, Settings2, X, Images } from "lucide-react";
 import { MusicDock } from "./MusicDock";
 import { Wordmark } from "./Logo";
 import { audio } from "../lib/audio/engine";
@@ -21,6 +21,7 @@ const NAV: { group?: string; items: { to: string; label: string; icon: typeof Ho
       { to: "/train", label: "Train", icon: Crosshair },
       { to: "/drill", label: "Clue drills", icon: Layers },
       { to: "/photos", label: "Photo trainer", icon: Images },
+      { to: "/bollards", label: "Bollard training", icon: Milestone },
     ],
   },
   {

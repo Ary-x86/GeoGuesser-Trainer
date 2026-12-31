@@ -59,6 +59,11 @@ export default function MapDetail() {
         <h1 className="font-display text-3xl leading-tight md:text-[2.3rem]">{m.title}</h1>
         <p className="mt-2 text-lg text-paper/90">{m.question}</p>
         <p className="mt-2 text-haze">{m.summary}</p>
+        {m.category === "bollards" && (
+          <Link to="/bollards" className="mt-3 inline-block text-tide hover:underline">
+            Learn them one by one in the bollard basic training
+          </Link>
+        )}
         {m.kind === "coverage" && (
           <p className="mt-3 flex items-start gap-2 text-sm text-haze">
             <MetaBadge className="mt-0.5 shrink-0" /> {META_EXPLAINER}

@@ -14,7 +14,8 @@
     "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
     "assets": "python3 scripts/fetch_maps.py && python3 scripts/fetch_music.py",
     "assets:maps": "python3 scripts/fetch_maps.py",
-    "assets:music": "python3 scripts/fetch_music.py"
+    "assets:music": "python3 scripts/fetch_music.py",
+    "assets:bollards": "npm run bollards -w server --"
   },
   "devDependencies": {
     "concurrently": "^9.2.0"

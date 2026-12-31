@@ -299,3 +299,49 @@ export interface PhotoQuestion {
   answer: string;
   explain: string[];
 }
+
+// ---- bollard basic training --------------------------------------------------------------------
+export interface TrainingPic {
+  id: string;
+  t: number;
+  box: [number, number, number, number];
+  caption: string;
+  quiz?: boolean;
+  country?: string;
+  /** Countries that use the same bollard: also right. */
+  also?: string[];
+  /** Too close to call from this picture: never offered as a wrong answer. */
+  avoid?: string[];
+  /** The memory trick is about another type than the one in this picture. */
+  noTrick?: boolean;
+  url: string | null;
+}
+export interface TrainingStep {
+  id: string;
+  title: string;
+  countries: string[];
+  kind?: "note";
+  t: [number, number];
+  parts?: [number, number][];
+  tell: string;
+  points: string[];
+  trick?: string;
+  rule?: string;
+  lookalikes?: { code: string; how: string }[];
+  extra?: string[];
+  pics: TrainingPic[];
+}
+export interface TrainingJob {
+  stage: "idle" | "video" | "pictures";
+  progress: number;
+  total: number;
+  error: string | null;
+  missing: number;
+}
+export interface TrainingDto {
+  id: string;
+  title: string;
+  video: { id: string; title: string; channel: string; channelUrl: string; seconds: number };
+  steps: TrainingStep[];
+  job: TrainingJob;
+}

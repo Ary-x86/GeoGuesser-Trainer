@@ -7,15 +7,17 @@ icon: milestone
 
 Bollards (delineator posts) are small, but in Europe they often decide the country by themselves. The coloured reflector usually sits on the side facing your direction of travel.
 
+To learn them one by one with pictures, use the bollard basic training (under Play in the menu). It follows zi8gzag's bollard video country by country and ends with a quiz.
+
 ## Europe
 
 | Country | Bollard |
 |---|---|
-| France | Slim white post, dark slanted band near the top with a red or orange reflector |
+| France | Round white post with a pointed top, like a pencil; grey stripe, or red at junctions |
 | Spain | "Shark": two fins on top, yellow reflector |
 | Portugal | Tiny post, no red reflector |
 | Italy, Albania, San Marino | Black tip (no white top) with red reflector inside |
-| Germany | Triangular black top section, reflector with two pins |
+| Germany | Triangular top, black band, reflector with two pins; orange only at junctions |
 | Luxembourg | German-style with three pins |
 | Austria | Black cap, very dark red reflector |
 | Slovenia, Montenegro | Black cap, brighter red reflector |
@@ -38,7 +40,7 @@ The Australian-style post also turns up in Turkey and Uruguay, and now and then 
 
 | Country | Bollard |
 |---|---|
-| Australia | White, red rectangle reflector on the left, white on the right, never touching the edge |
+| Australia | White, red reflector on the left, grey on the right, never touching the edge |
 | New Zealand | Red wraps around the edge, white reflector inside the red |
 | Turkey | Like Australia but shorter, often with writing |
 | Peru | White with yellow |

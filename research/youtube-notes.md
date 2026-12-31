@@ -673,3 +673,24 @@ New videos used for these links:
 | [fI6x4BPGwv4](https://www.youtube.com/watch?v=fI6x4BPGwv4) | Geoguessr - A Guide to Western European Architecture Part 1 | Simi | IE |
 | [SyBAOCopJfI](https://www.youtube.com/watch?v=SyBAOCopJfI) | Learning New Zealand with DerZiggi | zi8gzag 2 | NZ |
 | [Iz8cysifAsM](https://www.youtube.com/watch?v=Iz8cysifAsM) | GeoGuessr Tips: ISLANDS! | YM Geo | MP |
+
+## Bollard basic training (2026-12-31)
+
+`knowledge/bollard-training.json` follows [zvx2qZdGU-M](https://www.youtube.com/watch?v=zvx2qZdGU-M) from
+start to finish: 32 countries on 30 cards, plus three cards for the introduction, North America and the
+ending. The pictures are frames of the same video.
+
+Points he was unsure about, checked:
+
+- **France, red or grey stripe.** He guesses that red is only at junctions. That is right: the French
+  rules call the post with a red band J3 (junction) and the one with a white or grey band J1 (bend).
+  J1 bis, with a red top, is the bend post for snowy areas.
+  ([IISR part 1](https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_1epartie_vc_20250904.pdf),
+  [Aximum on J1, J1 bis and J3](https://www.aximum.com/sites/default/files/pdf-documentation/balise-j1-j1bis-j3.pdf))
+- **Serbia, reflector against the edge.** [Geomastr](https://geomastr.com/bollards) describes it for
+  Serbia too. Nothing found for Bosnia, so the card says so.
+- **Sweden, no colour.** The Plonk It page he shows adds that reflectors near junctions are commonly
+  orange. The card mentions it as an exception.
+
+Corrected on the way: the atlas and the bollard guide described the French post as flat with a slanted
+dark band. The main one is round with a pointed top, like a pencil.

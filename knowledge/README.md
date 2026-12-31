@@ -71,3 +71,18 @@ Street View panorama (`panoId`, `heading`, `pitch`, `fov`) or a video frame:
 - `video`: `{ "id": YouTube id, "t": second, "box": [x, y, width, height] }`, box as fractions of the frame
 - `clue`: a unique piece of that country's clue or region text, so the picture shows up beside it
 - `also`: countries where the same thing is common, never offered as a wrong answer
+
+## bollard-training.json
+
+The bollard basic training: one entry per stop, in the order of zi8gzag's video. Text is in our own
+words. `extra` holds what does not come from the video and is shown as such.
+
+- `tell`: the one thing to remember. `points`, `trick`, `rule`, `lookalikes`: the rest of the card.
+- `t`: start and end second of the part of the video. `parts`: when the video returns to a country.
+- `pics`: `t` (second) and `box` (crop as fractions of the frame: x, y, width, height).
+  - `quiz: true` only when the picture has no label in it and one clear answer.
+  - `also`: countries with the same bollard, counted as right. `avoid`: too close to call from this
+    picture, so never offered as a wrong answer.
+
+The pictures are not in the repo. The button on the page, or `npm run assets:bollards`, cuts them out
+of the video.

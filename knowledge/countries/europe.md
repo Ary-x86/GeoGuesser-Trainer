@@ -361,7 +361,7 @@ hemisphere: north
 coverage: Gen 2, Gen 3 and Gen 4, very dense.
 summary: Huge and varied. French bollards, plates with two blue strips and French road furniture are the reliable tells.
 ### Signature
-- [bollards] Slim white post with a dark slanted band near the top holding a red or orange reflector.
+- [bollards] Round white post with a pointed top, like a pencil, and a grey or red stripe around it (red marks a junction).
 - [plates] White plates with blue strips on both ends; the right strip carries the department number.
 ### Clues
 - [road_lines|medium] Long centre dashes and long edge dashes.
