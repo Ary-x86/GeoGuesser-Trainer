@@ -221,10 +221,10 @@ function Picture({ p, onPlay }: { p: TrainingPic; onPlay: () => void }) {
 function StepMap({ step, idx, map }: { step: TrainingStep; idx: Map<string, CountryName>; map: TrainingInfo["map"] }) {
   const { data } = useMaps();
   const note = !step.countries.length;
-  const { group, frame: outroFrame } = step.id === "outro" ? map.outro : {};
+  const { group, frame: noteFrame }: TrainingInfo["map"]["outro"] = step.id === "outro" ? map.outro : { frame: map.intro };
   const groups = data?.maps.find((m) => m.id === map.id)?.groups.filter((g) => !group || g.id === group);
   const near = useMemo(() => new Set((step.lookalikes || []).map((l) => l.code)), [step]);
-  const frame = outroFrame || frameFor(idx, step.countries);
+  const frame = (note && noteFrame) || frameFor(idx, step.countries);
   const styleOf = (code: string) => {
     const c = code.slice(0, 2);
     if (note) return { fill: groups?.find((x) => x.countries.includes(c))?.color || "#22344f" };

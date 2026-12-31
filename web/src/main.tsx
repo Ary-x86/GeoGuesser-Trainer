@@ -8,6 +8,7 @@ import { ConfigProvider } from "./lib/config";
 import { ToastProvider } from "./lib/toast";
 import { Spinner } from "./components/ui";
 import { api } from "./lib/api";
+import { TRAINING_IDS } from "./lib/trainings";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 
@@ -18,6 +19,7 @@ const Train = lazy(() => import("./pages/Train"));
 const Drill = lazy(() => import("./pages/Drill"));
 const Photos = lazy(() => import("./pages/Photos"));
 const Training = lazy(() => import("./pages/Training"));
+const Trainings = lazy(() => import("./pages/Trainings"));
 const Atlas = lazy(() => import("./pages/Atlas"));
 const CountryPage = lazy(() => import("./pages/CountryPage"));
 const Clues = lazy(() => import("./pages/Clues"));
@@ -60,7 +62,8 @@ function App() {
             <Route path="train" element={<Train />} />
             <Route path="drill" element={<Drill />} />
             <Route path="photos" element={<Photos />} />
-            {(["bollards", "poles"] as const).flatMap((id) =>
+            <Route path="trainings" element={<Trainings />} />
+            {TRAINING_IDS.flatMap((id) =>
               [id, `${id}/:mode`, `${id}/:mode/:step`].map((path) => <Route key={path} path={path} element={<Training key={id} id={id} />} />),
             )}
             <Route path="capture" element={<Capture />} />

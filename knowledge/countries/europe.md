@@ -196,7 +196,7 @@ summary: Long Adriatic coast with karst and stone walls, plus flat Slavonia inla
 - [signs|strong] Backs of signs (stop signs especially) have a metal frame wrapped around them with gaps between the pieces.
 - [poles|medium] Cylindrical concrete poles, often with alternating hooks.
 - [plates|medium] Many plates have no EU strip even though Croatia is in the EU.
-- [signs|medium] Pedestrian crossing sign shows a person with a belt and five stripes (only Croatia, Bosnia and Portugal draw the belt).
+- [signs|medium] Pedestrian crossing sign shows a person with a belt and five stripes (in Portugal the belt sits higher, in Germany and Hungary lower; Slovenia and Serbia have none).
 - [architecture|medium] Navy-blue house-number plates, and houses almost all cream or white with red roofs.
 - [other|weak] The domain is .hr (Croatia, from Hrvatska), not Hungary (.hu).
 - [infrastructure|medium] Blue-painted fire hydrants.

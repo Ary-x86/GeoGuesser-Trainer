@@ -1,0 +1,1366 @@
+{
+ "id": "plates",
+ "title": "License plate training",
+ "video": {
+  "id": "lHpLDVH6lP4",
+  "title": "A Complete Guide to License Plates in Geoguessr",
+  "channel": "zi8gzag 2",
+  "channelUrl": "https://www.youtube.com/@zi8gzag2",
+  "seconds": 4937
+ },
+ "steps": [
+  {
+   "id": "intro",
+   "title": "How to read a plate you can't read",
+   "countries": [],
+   "kind": "note",
+   "t": [0, 109],
+   "tell": "Look at length first, then at colour, then at strips.",
+   "points": [
+    "Every plate is blurred, but the blur keeps its shape and its colours. That is what this training is about.",
+    "The biggest split is long against short. Canada has short plates, France has long ones. The long ones are about twice as wide.",
+    "Short plates are often taller too. American ones clearly are.",
+    "In the video he goes through the world country by country and colours a map: long, short, mixed and tall.",
+    "He says himself that there will be mistakes, and that this is a deep dive and not a beginner's guide."
+   ],
+   "parts": [[0, 109], [4868, 4880]],
+   "extra": ["Cars cross borders. One plate is a hint, five plates that say the same are proof."],
+   "pics": [
+    {"id": "final-map", "t": 4876, "box": [0.2, 0.09, 0.79, 0.56], "caption": "His map near the end. Yellow is long, red is short, orange is mixed, blue is tall."}
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "countries": ["CA"],
+   "chapter": "North America and the Caribbean",
+   "t": [63, 170],
+   "tell": "Short plates. Only a few provinces have one on the front.",
+   "points": [
+    "Canadian plates are always short, and quite tall.",
+    "Ontario, Manitoba and British Columbia have front plates.",
+    "New Brunswick had them too, but the law was dropped. You still see them there in Generation 3 and older.",
+    "Everything else has no front plates: everything east of Ottawa, the north, Saskatchewan and Alberta.",
+    "Alberta stands out on the Great Plains with its red text.",
+    "British Columbia often has a sticker at the bottom. Manitoba has green on both sides."
+   ],
+   "parts": [[63, 170], [258, 280]],
+   "trick": "Fronts live next to the border: BC, Manitoba and Ontario all look the United States in the face.",
+   "lookalikes": [{"code": "US", "how": "The same size. Roughly half of the states have front plates."}],
+   "extra": [
+    "From Plonk It: New Brunswick stopped asking for front plates in 2019. In Newfoundland and Labrador, vans and pickup trucks for work still have one.",
+    "The atlas has a map of the provinces with front plates."
+   ],
+   "pics": [{"id": "canada-short", "t": 70, "box": [0.6212, 0.2754, 0.3334, 0.3588], "caption": "A short plate on the front."}]
+  },
+  {
+   "id": "united-states",
+   "title": "United States",
+   "countries": ["US"],
+   "t": [150, 346],
+   "tell": "Short plates. No front plate means south, or next to Ohio.",
+   "points": [
+    "Always short plates.",
+    "North America is one of the few places in the world where a car may legally drive without a front plate. That makes it worth checking, even though cars travel.",
+    "Ohio dropped the front plate not long ago. No state that touches Ohio has one either: Pennsylvania, West Virginia, Kentucky, Indiana and Michigan.",
+    "Further south, nobody has front plates except Texas and California. Kansas has none either.",
+    "Nearly all other states do have them, and so do Alaska and Hawaii. He uses a map for the rest, because it is hard to remember.",
+    "Easy designs to learn: Utah's orange arch, Idaho's three stripes, New Mexico's bright colours, Oklahoma's bird and the old yellow plates of New York.",
+    "Also easy: Connecticut's blue top, Florida's oranges, Georgia's peach, Oregon's green tree and the one from Alaska.",
+    "Many others are just blue text with a bit of red. Leave those for later."
+   ],
+   "trick": "Ohio is a bad influence: all its neighbours took off their front plates.",
+   "lookalikes": [{"code": "CA", "how": "The same size."}, {"code": "MX", "how": "Also short, but designs change all the time and fronts are required."}],
+   "extra": ["The atlas has a map of the states with and without front plates."],
+   "pics": [{"id": "plate-map", "t": 300, "box": [0.2, 0.085, 0.62, 0.87], "caption": "A plate for every state and province. The map comes from Reddit."}]
+  },
+  {
+   "id": "mexico",
+   "title": "Mexico",
+   "countries": ["MX"],
+   "t": [346, 428],
+   "tell": "Always short. A missing front plate smells like the US border.",
+   "points": [
+    "Always short plates.",
+    "The designs don't help much. An American state keeps a design for thirty years, Mexico changes them all the time, and they look less special.",
+    "Front plates are required, and in most of the country you see them.",
+    "Close to the US border you find many cars without one. He doesn't know why, but it works for him: no front plate in Mexico makes him think of the border."
+   ],
+   "trick": "The front plate got lost on the way to the border.",
+   "lookalikes": [{"code": "US", "how": "Half of the states have no front plate."}, {"code": "EC", "how": "Has short plates as well, but mixes them with long ones."}],
+   "extra": ["From Plonk It: every Mexican state has its own designs, and there are practice maps for the most useful ones."],
+   "pics": [{"id": "mexico-no-front", "t": 420, "box": [0.5859, 0.2665, 0.3536, 0.3588], "caption": "No front plate, close to the border."}]
+  },
+  {
+   "id": "guatemala",
+   "title": "Guatemala",
+   "countries": ["GT"],
+   "t": [380, 490],
+   "tell": "Short plates with a bluish look.",
+   "points": [
+    "Short plates, like the rest of the region.",
+    "They often look a little blue through the blur. He guesses it comes from a blue design or a blue strip at the top."
+   ],
+   "trick": "Guatemala's plates have the colour of Lake Atitlán.",
+   "lookalikes": [{"code": "CR", "how": "Blue text, so also a light blue look."}, {"code": "BO", "how": "Blue text, but in South America."}],
+   "extra": ["From Plonk It: some plates show a hint of green on the left side instead."],
+   "pics": [
+    {"id": "guatemala-set", "t": 480, "box": [0.6768, 0.1678, 0.2728, 0.2691], "caption": "Old and newer designs from Guatemala, from an image search in the video."}
+   ]
+  },
+  {
+   "id": "dominican-republic",
+   "title": "Dominican Republic",
+   "countries": ["DO"],
+   "t": [490, 531],
+   "tell": "Short, yellow at the top and white at the bottom. Often no front plate.",
+   "points": [
+    "Front plates don't seem to be required. Most cars have none, some do.",
+    "The plates are short, with yellow at the top and white at the bottom. Not every plate has the yellow.",
+    "This helps in no-move rounds, where the country can look a lot like Puerto Rico."
+   ],
+   "trick": "Sun on top, beach below.",
+   "lookalikes": [{"code": "PR", "how": "No yellow, and a small red square at the bottom left."}, {"code": "PE", "how": "Taxis there are yellow at the top too."}],
+   "extra": ["From Plonk It: the plates look a bit like those of New Jersey."],
+   "pics": [
+    {"id": "dominican-cars", "t": 522, "box": [0.5758, 0.2037, 0.3941, 0.305], "caption": "The plate on the left is yellowish at the top.", "quiz": true, "avoid": ["CA", "CO", "CR", "GT", "LA", "MX", "PA", "PE", "PR", "US"]},
+    {"id": "dominican-no-front", "t": 518, "box": [0.5758, 0.3562, 0.2273, 0.2332], "caption": "Two cars, and the one that faces us has no front plate."}
+   ]
+  },
+  {
+   "id": "puerto-rico",
+   "title": "Puerto Rico",
+   "countries": ["PR"],
+   "t": [531, 597],
+   "tell": "Short and white, with a castle. Mostly no front plate.",
+   "points": [
+    "Most cars have no front plate. You will find one now and then.",
+    "The design is mainly white, with the tower of an old fort on it.",
+    "Look for a small red square at the bottom left. He noticed it while recording and thinks it is worth watching."
+   ],
+   "trick": "The castle keeps guard at the back, so nobody needs a plate in front.",
+   "lookalikes": [{"code": "DO", "how": "Yellow at the top of the plate."}, {"code": "PA", "how": "A turquoise strip at the top."}],
+   "extra": ["From Plonk It: the missing front plates help to separate Puerto Rico from Guam and the Northern Mariana Islands."],
+   "pics": [
+    {"id": "puerto-rico-cars", "t": 570, "box": [0.5283, 0.2306, 0.4143, 0.3319], "caption": "Rear plates in a car park.", "quiz": true, "avoid": ["AD", "AE", "AU", "BD", "BO", "CA", "CL", "CR", "DO", "GT", "JO", "JP", "KH", "KR", "LB", "MC", "MN", "MX", "NG", "NZ", "PA", "PE", "PY", "QA", "TH", "TW", "US", "UY"]},
+    {"id": "puerto-rico-plate", "t": 590, "box": [0.6778, 0.2665, 0.3031, 0.2781], "caption": "The design up close, with the fort in the middle."}
+   ]
+  },
+  {
+   "id": "panama",
+   "title": "Panama",
+   "countries": ["PA"],
+   "t": [597, 659],
+   "tell": "White with a turquoise strip on top, and no front plate.",
+   "points": [
+    "Front plates aren't required.",
+    "The plates are short and white with an aqua strip at the top. Sometimes the strip has another colour.",
+    "Panama can look a lot like Colombia. No front plates and white instead of yellow settles it."
+   ],
+   "trick": "A strip of canal water along the top.",
+   "lookalikes": [{"code": "CO", "how": "Yellow plates, front and rear."}, {"code": "CR", "how": "A light blue look without a strip."}],
+   "pics": [
+    {"id": "panama-rear", "t": 626, "box": [0.5283, 0.1947, 0.4446, 0.4575], "caption": "Turquoise at the top of the plate on the white car.", "quiz": true, "avoid": ["DO", "GT", "PR"]},
+    {"id": "panama-cars", "t": 624, "box": [0.5253, 0.3293, 0.4143, 0.1704], "caption": "Look at the cars that face us: no front plates."}
+   ]
+  },
+  {
+   "id": "colombia",
+   "title": "Colombia",
+   "countries": ["CO"],
+   "chapter": "South America",
+   "t": [659, 730],
+   "tell": "Tall yellow plates on normal cars, white ones on taxis and vans.",
+   "points": [
+    "The size is close to American plates, but a bit taller. He puts them in a group of their own: tall.",
+    "Normal cars have yellow plates.",
+    "Taxis and vans have white ones. That is essential to know.",
+    "People who pick locations by hand like to use Colombian cars with white plates to fool you."
+   ],
+   "trick": "In Colombia the paint swaps: a yellow taxi has a white plate, a white car has a yellow plate.",
+   "lookalikes": [
+    {"code": "PE", "how": "Yellow only on work vehicles, and paler with a hint of green."},
+    {"code": "PA", "how": "White plates and no front plate."},
+    {"code": "JP", "how": "Yellow and tall too, on small cars."}
+   ],
+   "extra": ["From Plonk It: taxis often have the plate number painted on the side and roof. If it isn't blurred, you may even read the city."],
+   "pics": [
+    {"id": "colombia-yellow", "t": 672, "box": [0.5606, 0.1229, 0.3638, 0.3857], "caption": "A normal car with a yellow plate.", "quiz": true, "avoid": ["CL", "EC", "JP", "LA", "PE"]},
+    {"id": "colombia-taxi", "t": 712, "box": [0.5505, 0.3651, 0.1869, 0.2332], "caption": "A taxi: yellow car, white plate.", "quiz": true, "avoid": ["BO", "CL", "EC", "PE", "PY", "UY"]}
+   ]
+  },
+  {
+   "id": "ecuador",
+   "title": "Ecuador",
+   "countries": ["EC"],
+   "t": [723, 852],
+   "tell": "Long and short plates mixed, often on the same car. Orange on taxis.",
+   "points": [
+    "This is the country that gave him the idea for the video.",
+    "Most plates are long for the Americas, really a middle size. But you also see short ones.",
+    "The same car can have a long plate on the front and a short one on the back.",
+    "Front plates are required.",
+    "Taxis have orange plates, or white ones with an orange strip. Chile has orange plates too, but this one feels very much like Ecuador.",
+    "Careful: a single short plate can make you think of Mexico."
+   ],
+   "trick": "Ecuador sits on the line between north and south, and can't choose between long and short either.",
+   "lookalikes": [{"code": "CO", "how": "The taxis look alike, but have white plates."}, {"code": "CL", "how": "Orange plates on taxis, short on everything."}],
+   "extra": [
+    "From Plonk It: no other country in Latin America with regular coverage mixes long and short like this. Buses and other work vehicles have the orange as well."
+   ],
+   "pics": [
+    {"id": "ecuador-taxi", "t": 790, "box": [0.7425, 0.2396, 0.2374, 0.2512], "caption": "A taxi with an orange plate.", "quiz": true, "avoid": ["BR", "CL", "CO", "PE", "UY"]},
+    {"id": "ecuador-rear", "t": 752, "box": [0.5354, 0.2575, 0.293, 0.4396], "caption": "A short plate on the back."}
+   ]
+  },
+  {
+   "id": "peru",
+   "title": "Peru",
+   "countries": ["PE"],
+   "t": [852, 915],
+   "tell": "Short and plain with black text. Work vehicles are pale greenish yellow.",
+   "points": [
+    "Short plates practically everywhere, white with black text, and very plain.",
+    "Vans and other service vehicles have yellow plates.",
+    "The yellow is light and a bit green. In Colombia it is a warm orange yellow.",
+    "Exceptions exist. In the video he runs into a car with an orange plate that would have fooled him."
+   ],
+   "parts": [[852, 915], [958, 962]],
+   "trick": "Peru squeezes a lime over its yellow. Colombia doesn't.",
+   "lookalikes": [{"code": "CO", "how": "A darker, more orange yellow, and on normal cars."}, {"code": "BO", "how": "White with blue text."}],
+   "extra": ["From Plonk It: taxis in Peru are often yellow at the top and white at the bottom."],
+   "pics": [
+    {"id": "peru-service", "t": 878, "box": [0.5556, 0.2126, 0.2728, 0.4575], "caption": "The pale yellow of a work van.", "quiz": true, "avoid": ["CL", "CO", "DO", "JP", "LA"]},
+    {"id": "peru-orange", "t": 892, "box": [0.788, 0.3113, 0.1869, 0.2332], "caption": "The exception: an orange plate in Lima."}
+   ]
+  },
+  {
+   "id": "bolivia",
+   "title": "Bolivia",
+   "countries": ["BO"],
+   "t": [915, 978],
+   "tell": "Short and white with blue text.",
+   "points": [
+    "Short plates with blue text. He gets Bolivia right a lot thanks to this, and says many people don't know it.",
+    "The blue can be hard to see. Compare several cars.",
+    "There is nothing special for vans, trucks or taxis. Everybody has the same plate."
+   ],
+   "trick": "Bolivia has no sea, so it writes in blue to remember it.",
+   "lookalikes": [
+    {"code": "PE", "how": "Black text, and yellow plates on vans."},
+    {"code": "CL", "how": "Black text, a tiny bit longer."},
+    {"code": "GT", "how": "Bluish too, but in Central America."}
+   ],
+   "pics": [
+    {"id": "bolivia-rear", "t": 942, "box": [0.5253, 0.2844, 0.3284, 0.4037], "caption": "A bluish plate."},
+    {"id": "bolivia-road", "t": 946, "box": [0.7779, 0.3831, 0.1212, 0.1615], "caption": "The same car from further away."}
+   ]
+  },
+  {
+   "id": "chile",
+   "title": "Chile",
+   "countries": ["CL"],
+   "t": [978, 1080],
+   "tell": "Short, white, plain. A tiny bit longer than American plates.",
+   "points": [
+    "Black on white, as generic as it gets.",
+    "A little longer than in North America. He almost calls it a middle size, but it still counts as short.",
+    "To compare he jumps to Finland, which has the shortest plates in the EU. Those are still longer.",
+    "Taxis can have orange plates, just like in Ecuador."
+   ],
+   "parts": [[978, 1080], [770, 790]],
+   "trick": "A long thin country with a short plate.",
+   "lookalikes": [
+    {"code": "UY", "how": "Almost the same, but slightly longer."},
+    {"code": "BO", "how": "Blue text."},
+    {"code": "AR", "how": "A blue strip on top, or black with a dot."}
+   ],
+   "extra": ["From Plonk It: in Chile taxis and other work vehicles have orange plates."],
+   "pics": [
+    {"id": "chile-front", "t": 1018, "box": [0.5303, 0.2575, 0.2678, 0.3588], "caption": "Short, white, plain."},
+    {"id": "chile-rear", "t": 1038, "box": [0.5253, 0.1857, 0.2526, 0.3947], "caption": "The same at the back."}
+   ]
+  },
+  {
+   "id": "argentina",
+   "title": "Argentina",
+   "countries": ["AR"],
+   "t": [1060, 1144],
+   "tell": "Black with a dot in the middle, or white with a blue top.",
+   "points": [
+    "Two kinds. The old one is short and black. The new one is long, with a blue strip on top and white below.",
+    "The new one is the Mercosur plate, named after the trade bloc of Argentina, Brazil, Uruguay and Paraguay.",
+    "The old plate looks as if it has a black dot in the middle. It's simply the gap where there is no writing.",
+    "You see the black one a lot, most of all in Generation 3. So Argentina counts as mixed."
+   ],
+   "trick": "The dot is the ball at Messi's feet.",
+   "lookalikes": [{"code": "BR", "how": "The same new plate, but never the black one."}, {"code": "UY", "how": "Plain white."}],
+   "pics": [
+    {"id": "argentina-dot", "t": 1128, "box": [0.8082, 0.2485, 0.1768, 0.3588], "caption": "The old plate with the dark middle.", "quiz": true, "avoid": ["ID", "MY", "SG", "TN"]},
+    {"id": "argentina-new", "t": 1100, "box": [0.5606, 0.1857, 0.2678, 0.3947], "caption": "The new plate: long, blue on top.", "quiz": true, "avoid": ["BR", "PA", "PY", "UY"]},
+    {"id": "argentina-both", "t": 1100, "box": [0.5606, 0.1229, 0.3688, 0.4665], "caption": "The new plate in front, an old one on the red car."}
+   ]
+  },
+  {
+   "id": "uruguay",
+   "title": "Uruguay",
+   "countries": ["UY"],
+   "t": [1144, 1255],
+   "tell": "Plain white, a little longer than in Chile.",
+   "points": [
+    "Plain white plates, very close to those of Chile but slightly longer.",
+    "It is really a middle size. After some doubt he counts it as long, because the new Mercosur plates are long as well.",
+    "Taxis sometimes have orange plates.",
+    "The new plate with the blue top exists here too, and will be more common in newer coverage."
+   ],
+   "trick": "Between two football giants with fancy plates, Uruguay stays plain.",
+   "lookalikes": [
+    {"code": "CL", "how": "Slightly shorter."},
+    {"code": "AR", "how": "A black dot or a blue top."},
+    {"code": "BR", "how": "The old white one is just as long."}
+   ],
+   "pics": [
+    {"id": "uruguay-front", "t": 1202, "box": [0.8031, 0.3741, 0.1314, 0.1704], "caption": "Plain white."},
+    {"id": "uruguay-cars", "t": 1202, "box": [0.5758, 0.3113, 0.3688, 0.2781], "caption": "Several cars on one road."}
+   ]
+  },
+  {
+   "id": "brazil",
+   "title": "Brazil",
+   "countries": ["BR"],
+   "t": [1255, 1321],
+   "tell": "Always long. Blue on top or plain, and red on lorries.",
+   "points": [
+    "Both the old and the new plates are long and have the same shape. He thinks the Mercosur plate may be based on the Brazilian one.",
+    "The new one is white with a blue strip on top. The old one has no strip.",
+    "Lorries have red plates. New ones are red with the Mercosur strip, old ones are red all over.",
+    "Not every lorry has one. He feels that in the southern states they are marked best."
+   ],
+   "trick": "Brazil is the biggest, so it gets the longest plates.",
+   "lookalikes": [{"code": "AR", "how": "The same new plate, but the old one is short and black."}, {"code": "UY", "how": "No red plates on lorries."}],
+   "extra": ["From Plonk It: the plate with the blue top came in 2018. Red is for all kinds of work vehicles, taxis included."],
+   "pics": [
+    {"id": "brazil-new", "t": 1268, "box": [0.5808, 0.2754, 0.2071, 0.2332], "caption": "The new plate, blue on top.", "quiz": true, "avoid": ["AR", "PA", "PY", "UY"]},
+    {"id": "brazil-old", "t": 1278, "box": [0.7071, 0.3741, 0.1314, 0.1525], "caption": "The old plate has the same size."}
+   ]
+  },
+  {
+   "id": "paraguay",
+   "title": "Paraguay",
+   "countries": ["PY"],
+   "t": [1321, 1345],
+   "tell": "Short old ones and long new ones.",
+   "points": [
+    "A mix of short and long, because the old plates are short and the new Mercosur plates are long.",
+    "He looked them up before the country had official coverage."
+   ],
+   "trick": "Say it out loud: Para is short, Paraguay is long.",
+   "lookalikes": [{"code": "AR", "how": "Also short and long, but the old one is black."}, {"code": "BR", "how": "Both kinds are long."}],
+   "extra": ["You can see in his image search that the old plates have red text."],
+   "pics": [
+    {"id": "paraguay-set", "t": 1346, "box": [0.5354, 0.2342, 0.3334, 0.305], "caption": "An image search from the video: red text on the old plates, a blue top on the new ones."}
+   ]
+  },
+  {
+   "id": "bermuda",
+   "title": "Bermuda",
+   "countries": ["BM"],
+   "t": [1365, 1409],
+   "tell": "White, front and back, somewhere between short and long.",
+   "points": [
+    "He expected British plates with a yellow rear, and found white on both sides.",
+    "The length is somewhere in the middle. On some cars it looks short, on others long.",
+    "You rarely get this one, so he leaves it off the map."
+   ],
+   "lookalikes": [{"code": "GB", "how": "Yellow at the back."}],
+   "extra": ["From Plonk It: all white with black digits that sit close to the middle of the plate."],
+   "pics": [{"id": "bermuda-road", "t": 1386, "box": [0.697, 0.3113, 0.1111, 0.1256], "caption": "A white car with a white plate."}]
+  },
+  {
+   "id": "europe",
+   "title": "The plain ones in Europe",
+   "countries": [],
+   "chapter": "Europe",
+   "kind": "note",
+   "t": [1409, 1496],
+   "tell": "Long everywhere, apart from the microstates.",
+   "points": [
+    "Every country in Europe has long plates. The microstates are the exception, and Finland is a bit shorter.",
+    "Many countries have nothing to learn: Germany, Poland, Czechia, the Baltics, Sweden, Romania, Bulgaria, Hungary, Serbia and Slovenia.",
+    "Greece is almost mixed, because old plates can differ. He decides it isn't.",
+    "The blue EU strip on the left is useful, but older cars in any country can be without it.",
+    "Turkey uses the same long white plate with a blue strip.",
+    "So in Europe the strips, the text colour and the front plate do the work. That's what the next cards are about."
+   ],
+   "parts": [[1409, 1496], [1687, 1730], [2393, 2415]],
+   "extra": ["From Plonk It: taxis in Greece have yellow plates."],
+   "pics": []
+  },
+  {
+   "id": "ireland",
+   "title": "Ireland",
+   "countries": ["IE"],
+   "t": [1496, 1538],
+   "tell": "White on the front and white on the back.",
+   "points": ["Long European plates, white on both sides.", "That is the whole difference with the United Kingdom, where the back is yellow."],
+   "parts": [[1496, 1538], [1550, 1554]],
+   "trick": "Irish milk: white on both sides.",
+   "lookalikes": [{"code": "GB", "how": "Yellow at the back and usually no blue strip."}],
+   "extra": ["From Plonk It: Irish plates always have the blue strip on the left. In the United Kingdom most don't."],
+   "pics": [
+    {"id": "uk-rear", "t": 1552, "box": [0.596, 0.3741, 0.2425, 0.2691], "caption": "For comparison: this is the yellow rear plate of the United Kingdom. In Ireland it would be white."}
+   ]
+  },
+  {
+   "id": "united-kingdom",
+   "title": "United Kingdom",
+   "countries": ["GB"],
+   "t": [1538, 1568],
+   "tell": "White on the front, yellow on the back.",
+   "points": ["The yellow rear plate is everywhere.", "Most cars don't have a blue strip on the left. Some do.", "The plates are long, with or without a strip."],
+   "trick": "Custard at the back.",
+   "lookalikes": [{"code": "IE", "how": "White on both sides."}, {"code": "IM", "how": "A red strip on the left."}, {"code": "NL", "how": "Yellow on both sides."}],
+   "pics": [
+    {"id": "uk-rear-2", "t": 1552, "box": [0.596, 0.3741, 0.2425, 0.2691], "caption": "A long yellow plate on the back.", "quiz": true, "avoid": ["BW", "DK", "FR", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "RW", "UG"]}
+   ]
+  },
+  {
+   "id": "isle-of-man",
+   "title": "Isle of Man",
+   "countries": ["IM"],
+   "t": [1559, 1580],
+   "tell": "British plates with a red strip.",
+   "points": [
+    "White on the front and yellow on the back, like the United Kingdom.",
+    "Many plates have a red strip on the left, in the colour of the flag. It's one of the best ways to recognise the island."
+   ],
+   "trick": "The flag is red with three legs. The strip borrowed the colour, not the legs.",
+   "lookalikes": [{"code": "GB", "how": "No strip, or a blue one."}, {"code": "AL", "how": "A red strip on a white plate."}],
+   "pics": [{"id": "isle-of-man-rear", "t": 1568, "box": [0.5505, 0.1409, 0.2324, 0.2781], "caption": "Red on the left, yellow on the rest.", "quiz": true}]
+  },
+  {
+   "id": "france",
+   "title": "France",
+   "countries": ["FR"],
+   "t": [1580, 1610],
+   "tell": "A blue strip on both sides. The right one is harder to see.",
+   "points": [
+    "The normal blue strip sits on the left. On the right there is a second one with the number of the department.",
+    "The right strip is less striking than the left one.",
+    "Front and back are the same, and both are long.",
+    "Until about the mid 2000s France had yellow rear plates. You still see them in old coverage."
+   ],
+   "parts": [[1580, 1610], [84, 90], [1725, 1735]],
+   "trick": "France wears two blue cuffs, and the right one has faded in the wash.",
+   "lookalikes": [{"code": "IT", "how": "Two equally strong strips, and a short front plate."}, {"code": "AL", "how": "Two strips as well, long on both sides."}],
+   "extra": ["From Plonk It: some older plates have no right strip at all."],
+   "pics": [
+    {"id": "france-close", "t": 1590, "box": [0.5707, 0.114, 0.3536, 0.4306], "caption": "Blue on both sides, stronger on the left.", "quiz": true, "avoid": ["AL", "IT"]},
+    {"id": "france-front", "t": 86, "box": [0.601, 0.2485, 0.2374, 0.3409], "caption": "The same van. Look at both ends of the plate."}
+   ]
+  },
+  {
+   "id": "portugal",
+   "title": "Portugal",
+   "countries": ["PT"],
+   "t": [1602, 1645],
+   "tell": "A yellow strip on the right.",
+   "points": [
+    "Many plates have a yellow strip on the right side, next to the blue one on the left.",
+    "New plates don't have it any more. He says since about 2022.",
+    "So the newer the coverage, the less often you see it.",
+    "Always long."
+   ],
+   "trick": "A slice of pastel de nata on the right.",
+   "lookalikes": [{"code": "FR", "how": "Blue on the right."}, {"code": "LU", "how": "Yellow all over."}],
+   "extra": ["The new design without the yellow part was introduced in 2020, a little earlier than he says."],
+   "pics": [
+    {"id": "portugal-strip", "t": 1622, "box": [0.5283, 0.2396, 0.293, 0.4216], "caption": "Blue on the left, yellow on the right.", "quiz": true},
+    {"id": "portugal-rear", "t": 1640, "box": [0.692, 0.2485, 0.2374, 0.305], "caption": "Newer coverage: no yellow strip to be found."}
+   ]
+  },
+  {
+   "id": "andorra",
+   "title": "Andorra and San Marino",
+   "countries": ["AD", "SM"],
+   "t": [1645, 1687],
+   "tell": "Short, with a yellow spot on the left.",
+   "points": [
+    "Andorra's plates are short, or at least shorter than those of its neighbours.",
+    "There is a yellow or orange spot on them. He finds San Marino's plates strikingly similar.",
+    "Many cars are from other European countries, so look for the local ones."
+   ],
+   "trick": "The spot is the sun above the Pyrenees.",
+   "lookalikes": [{"code": "ES", "how": "Long with a blue strip.", "step": "europe"}, {"code": "MC", "how": "Short and bluish."}],
+   "extra": ["From Plonk It: San Marino has blue letters on a short white plate, without a blue strip."],
+   "pics": [
+    {"id": "andorra-front", "t": 1674, "box": [0.5283, 0.1319, 0.2172, 0.4216], "caption": "Short, with a warm spot on the left.", "quiz": true, "country": "AD", "avoid": ["CH", "LI", "MC", "MT"]}
+   ]
+  },
+  {
+   "id": "italy",
+   "title": "Italy",
+   "countries": ["IT"],
+   "t": [1730, 1774],
+   "tell": "Two blue strips, and a short plate on the front.",
+   "points": [
+    "The front plate is short, the rear plate is long.",
+    "Both have a blue strip on the left and on the right.",
+    "The two strips are equally wide, so they are much clearer than in France."
+   ],
+   "trick": "A short aperitivo in front, a long dinner at the back.",
+   "lookalikes": [
+    {"code": "FR", "how": "Long on the front, and the right strip is weaker."},
+    {"code": "AL", "how": "Two strips, but long on the front too."},
+    {"code": "CH", "how": "Short on the front too, without strips."}
+   ],
+   "pics": [
+    {"id": "italy-rear", "t": 1762, "box": [0.5283, 0.1768, 0.2476, 0.3588], "caption": "The long rear plate with blue on both ends.", "quiz": true, "avoid": ["AL", "FR"]}
+   ]
+  },
+  {
+   "id": "switzerland",
+   "title": "Switzerland",
+   "countries": ["CH"],
+   "t": [1774, 1808],
+   "tell": "A tiny plate on the front and no blue strip.",
+   "points": [
+    "Short on the front and long on the back, like Italy.",
+    "The front plate is very small. Some cars have a short one at the back as well.",
+    "There is no blue strip. Instead you can sometimes make out the emblem of the canton."
+   ],
+   "trick": "A plate as small as a square of Swiss chocolate.",
+   "lookalikes": [{"code": "IT", "how": "Short on the front, with two blue strips."}, {"code": "LI", "how": "Very similar, but the plates are black."}],
+   "extra": ["From Plonk It: the rear plate can be long or tall. The red national emblem is on its left and the canton's on its right."],
+   "pics": [
+    {"id": "switzerland-cars", "t": 1806, "box": [0.5283, 0.1857, 0.3658, 0.2871], "caption": "No blue strips on these cars, and a short, tall plate at the back of the black one."}
+   ]
+  },
+  {
+   "id": "monaco",
+   "title": "Monaco",
+   "countries": ["MC"],
+   "t": [1808, 1883],
+   "tell": "Short plates that look bluish.",
+   "points": [
+    "Short on the front and on the back, with a blue look.",
+    "Most cars you meet are from somewhere else, mainly France. Look for a local.",
+    "He also sees many yellow rear plates and wonders why."
+   ],
+   "trick": "Land is expensive in Monaco, so the plates are small.",
+   "lookalikes": [{"code": "FR", "how": "Long, with blue strips."}, {"code": "AD", "how": "An orange spot."}],
+   "extra": ["The yellow ones are French: old rear plates that were still common when Monaco was photographed. Plonk It explains it this way."],
+   "pics": [
+    {"id": "monaco-front", "t": 1848, "box": [0.7122, 0.3293, 0.192, 0.2512], "caption": "A short bluish plate on a local car.", "quiz": true, "avoid": ["AD", "CH", "LI", "MT"]}
+   ]
+  },
+  {
+   "id": "belgium",
+   "title": "Belgium",
+   "countries": ["BE"],
+   "t": [1883, 1915],
+   "tell": "Red text, so the blur turns pink.",
+   "points": [
+    "The text on the plates is red. Through the blur you see a soft pink.",
+    "Light matters. On some cars the pink can hardly be seen.",
+    "Look at a few cars. Once they all look pink, you know enough."
+   ],
+   "trick": "Belgium spilled cherry beer on its plates.",
+   "lookalikes": [{"code": "FR", "how": "Black text, with blue on both sides."}, {"code": "NL", "how": "Yellow."}],
+   "pics": [
+    {"id": "belgium-front", "t": 1914, "box": [0.5242, 0.3346, 0.1293, 0.2009], "caption": "A pinkish blur with blue on the left.", "quiz": true},
+    {"id": "belgium-rear", "t": 1914, "box": [0.7273, 0.3472, 0.192, 0.1974], "caption": "The rear plate is pinkish as well.", "quiz": true}
+   ]
+  },
+  {
+   "id": "netherlands",
+   "title": "Netherlands and Luxembourg",
+   "countries": ["NL", "LU"],
+   "t": [1903, 1968],
+   "tell": "Yellow on the front and on the back.",
+   "points": [
+    "Long yellow plates on both sides, in both countries.",
+    "The plates alone don't tell you which of the two it is.",
+    "You also see many cars from other EU countries."
+   ],
+   "trick": "Cheese in front, cheese at the back.",
+   "lookalikes": [{"code": "GB", "how": "Yellow only at the back."}, {"code": "DK", "how": "Yellow only on work vehicles."}],
+   "extra": ["From Plonk It: Dutch taxis have blue plates. In small Luxembourg you see a lot of foreign cars with white plates."],
+   "pics": [
+    {"id": "netherlands-rear", "t": 1928, "box": [0.7577, 0.41, 0.1516, 0.1974], "caption": "A yellow rear plate in the Netherlands.", "quiz": true, "country": "NL", "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "RW", "UG"]},
+    {"id": "luxembourg-front", "t": 1942, "box": [0.5051, 0.114, 0.2678, 0.3499], "caption": "Traffic in Luxembourg. The blue van has a yellow plate.", "quiz": true, "country": "LU", "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "RW", "UG"]}
+   ]
+  },
+  {
+   "id": "norway",
+   "title": "Norway",
+   "countries": ["NO"],
+   "t": [1968, 1980],
+   "tell": "Green plates on work vans.",
+   "points": ["Long white plates on normal cars.", "Service vehicles have a green plate. They are quite common, so it's worth looking for a van."],
+   "parts": [[1968, 1980], [1980, 1990]],
+   "trick": "Green as the forest behind the van.",
+   "lookalikes": [{"code": "DK", "how": "Yellow on work vehicles."}, {"code": "SE", "how": "Nothing special on vans.", "step": "europe"}],
+   "extra": ["From Plonk It: electric cars in some other countries, Hungary for example, have green plates as well."],
+   "pics": [{"id": "norway-green", "t": 1984, "box": [0.6415, 0.2396, 0.1314, 0.2332], "caption": "A van with a green plate.", "quiz": true}]
+  },
+  {
+   "id": "denmark",
+   "title": "Denmark",
+   "countries": ["DK"],
+   "t": [1968, 2010],
+   "tell": "Yellow plates on work vans. Sometimes half yellow, half white.",
+   "points": [
+    "Long white plates on normal cars, yellow ones on service vehicles.",
+    "Some plates are only yellow on the left part. He calls them temporary plates."
+   ],
+   "trick": "Danish vans have butter on their plate.",
+   "lookalikes": [{"code": "NO", "how": "Green on work vehicles."}, {"code": "NL", "how": "Yellow on every car."}],
+   "extra": ["Danes call the half yellow ones parrot plates. They are for vehicles that are used for work and privately, not only for temporary use."],
+   "pics": [
+    {"id": "denmark-yellow", "t": 1996, "box": [0.5707, 0.1857, 0.2374, 0.3678], "caption": "A yellow plate on a work van.", "quiz": true, "avoid": ["BW", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "RW", "UG"]},
+    {"id": "denmark-parrot", "t": 2002, "box": [0.5303, 0.1319, 0.3759, 0.4934], "caption": "Yellow on the left, white on the rest.", "quiz": true, "avoid": ["PT"]}
+   ]
+  },
+  {
+   "id": "finland",
+   "title": "Finland",
+   "countries": ["FI"],
+   "t": [2010, 2072],
+   "tell": "Shorter than other EU plates.",
+   "points": [
+    "The shortest plates in the EU, but still on the long side for the world.",
+    "Plates without a blue strip are common, and those are the shortest ones.",
+    "With the strip the difference is small. Still, he finds it useful when he is in doubt about Finland."
+   ],
+   "parts": [[2010, 2072], [1040, 1062]],
+   "trick": "Finns don't waste words, so the plate can be short.",
+   "lookalikes": [{"code": "SE", "how": "The normal length.", "step": "europe"}, {"code": "NO", "how": "The normal length, green on vans."}],
+   "extra": ["From Plonk It: plates from Åland are short too, white with blue text and never with a strip."],
+   "pics": [{"id": "finland-front", "t": 2036, "box": [0.5909, 0.1732, 0.3435, 0.3588], "caption": "Short for Europe, without a blue strip."}]
+  },
+  {
+   "id": "austria",
+   "title": "Austria, Slovakia, North Macedonia and Montenegro",
+   "countries": ["AT", "SK", "MK", "ME"],
+   "t": [2072, 2130],
+   "tell": "A small emblem on the plate, before the numbers.",
+   "points": [
+    "Austria looks like Germany, but has a small red emblem on the left, just before the numbers.",
+    "It is subtle. Zoom in and compare a few cars.",
+    "It works in most parts of Austria.",
+    "Slovakia, North Macedonia and Montenegro have an emblem too, and there may be a few more."
+   ],
+   "trick": "Austria stamps its plates, like a letter from Vienna.",
+   "lookalikes": [{"code": "DE", "how": "No red emblem.", "step": "europe"}, {"code": "AL", "how": "Red too, but as a strip at the very end."}],
+   "extra": ["From Plonk It: in North Macedonia the red block is easy to notice, and the blue strip is missing on part of the cars."],
+   "pics": [{"id": "austria-rear", "t": 2094, "box": [0.6111, 0.1857, 0.3334, 0.4126], "caption": "A van in Austria. The emblem hides in the left part."}]
+  },
+  {
+   "id": "liechtenstein",
+   "title": "Liechtenstein",
+   "countries": ["LI"],
+   "t": [2113, 2177],
+   "tell": "Like Switzerland, but dark.",
+   "points": [
+    "Short on the front and long on the back, so it counts as mixed, like Switzerland.",
+    "He isn't sure at first, because every car is parked the wrong way round."
+   ],
+   "trick": "Switzerland after dark.",
+   "lookalikes": [{"code": "CH", "how": "The same sizes, but white."}],
+   "extra": ["The plates of Liechtenstein are black with white characters and a small emblem. No other country in Europe has black plates on normal cars."],
+   "pics": [
+    {"id": "liechtenstein-rear", "t": 2134, "box": [0.6314, 0.3203, 0.1415, 0.2243], "caption": "A dark plate at the back."},
+    {"id": "liechtenstein-front", "t": 2150, "box": [0.6162, 0.3113, 0.1314, 0.2063], "caption": "A short dark plate on the front."}
+   ]
+  },
+  {
+   "id": "ukraine",
+   "title": "Ukraine",
+   "countries": ["UA"],
+   "t": [2177, 2205],
+   "tell": "A blue and yellow strip on the left.",
+   "points": [
+    "In the past the strip on the left was the Ukrainian flag: blue above yellow.",
+    "It's hard to see, but it is normally there. A hint of yellow means Ukraine and not Russia.",
+    "Newer plates have a blue strip. Street View hasn't been updated for a long time, so you mostly get the flag.",
+    "Always long."
+   ],
+   "trick": "The sky and the wheat field are on the plate too.",
+   "lookalikes": [{"code": "RU", "how": "No strip at all."}],
+   "extra": ["From Plonk It: the first two letters stand for the oblast. If a plate isn't blurred, you can use them."],
+   "pics": [{"id": "ukraine-rear", "t": 2190, "box": [0.5859, 0.1947, 0.293, 0.3499], "caption": "Look at the left end of the plate."}]
+  },
+  {
+   "id": "russia",
+   "title": "Russia and Belarus",
+   "countries": ["RU", "BY"],
+   "t": [2205, 2253],
+   "tell": "Long and white, no strip.",
+   "points": [
+    "Completely white and always long, in both countries.",
+    "No EU strip, which separates them from their neighbours to the west.",
+    "If a Russian plate happens to be unblurred, the numbers tell you more. You rarely need it."
+   ],
+   "trick": "White as a winter in Siberia.",
+   "lookalikes": [{"code": "UA", "how": "A blue and yellow strip."}, {"code": "KZ", "how": "The same look, further south."}],
+   "extra": ["From Plonk It: the code on the right side of a Russian plate is the region. It is unblurred fairly often in Generation 3."],
+   "pics": [
+    {"id": "russia-cars", "t": 2232, "box": [0.5606, 0.1947, 0.3789, 0.296], "caption": "White from left to right."},
+    {"id": "belarus-cars", "t": 2252, "box": [0.5909, 0.3651, 0.2678, 0.1704], "caption": "The same in Belarus."}
+   ]
+  },
+  {
+   "id": "croatia",
+   "title": "Croatia and Bosnia",
+   "countries": ["HR", "BA"],
+   "t": [2240, 2287],
+   "tell": "Croatia often has no blue strip.",
+   "points": [
+    "Croatia was one of the last in the region to get the blue strip.",
+    "In Generation 3 almost no car has it. In Generation 4 about half of them do, or a bit more.",
+    "Apart from that the plates are completely ordinary.",
+    "Bosnia is the same kind of plate, and there he sees the blue strips."
+   ],
+   "trick": "Croatia keeps the blue for the sea.",
+   "lookalikes": [{"code": "SI", "how": "The strip is normal there.", "step": "europe"}, {"code": "RS", "how": "Almost always a blue strip.", "step": "europe"}],
+   "pics": [{"id": "croatia-front", "t": 2276, "box": [0.6364, 0.3831, 0.2122, 0.2332], "caption": "Two cars in Croatia, no blue strips."}]
+  },
+  {
+   "id": "albania",
+   "title": "Albania",
+   "countries": ["AL"],
+   "t": [2287, 2329],
+   "tell": "Two blue strips, or one red one.",
+   "points": [
+    "Long plates on both sides.",
+    "Newer plates have two blue strips, like Italy. Some have no strip at all.",
+    "Older ones have a red strip on the left. They are getting rare, sadly."
+   ],
+   "trick": "The red strip is a piece of the flag, without the eagle.",
+   "lookalikes": [{"code": "IT", "how": "Two blue strips, but a short front plate."}, {"code": "KG", "how": "A red strip too, far away in Central Asia."}],
+   "extra": ["From Plonk It: no other country in Europe has red at the left end of a white plate."],
+   "pics": [
+    {"id": "albania-red", "t": 2310, "box": [0.6617, 0.1588, 0.3031, 0.4485], "caption": "The old plate with the red strip.", "quiz": true, "avoid": ["IM", "KG", "QA"]},
+    {"id": "albania-rear", "t": 2302, "box": [0.5606, 0.2754, 0.293, 0.3319], "caption": "A plate on an older car."}
+   ]
+  },
+  {
+   "id": "malta",
+   "title": "Malta",
+   "countries": ["MT"],
+   "t": [2320, 2415],
+   "tell": "European plates, but many are short.",
+   "points": [
+    "White plates of the usual kind.",
+    "Long ones are more common, but he keeps finding short ones, on the front and on the back.",
+    "So he calls it mixed. A short plate in Malta might confuse you otherwise."
+   ],
+   "trick": "A small island needs small plates now and then.",
+   "lookalikes": [{"code": "IT", "how": "Short only on the front, with two blue strips."}],
+   "extra": ["From Plonk It: the blue strip is there on the left, as in most of Europe."],
+   "pics": [
+    {"id": "malta-rear", "t": 2368, "box": [0.5505, 0.3651, 0.1162, 0.1525], "caption": "A short plate at the back."},
+    {"id": "malta-front", "t": 2388, "box": [0.8031, 0.3418, 0.1799, 0.2117], "caption": "A car in the sun."}
+   ]
+  },
+  {
+   "id": "tunisia",
+   "title": "Tunisia and Egypt",
+   "countries": ["TN", "EG"],
+   "chapter": "North Africa and the Middle East",
+   "t": [2415, 2475],
+   "tell": "Tunisia has black plates.",
+   "points": [
+    "Tunisia: long black plates. That sets it apart from its neighbours and from every country that looks like it.",
+    "You see all sorts of variations, and many French cars. Black is still the normal one.",
+    "Egypt: long plates with a blue strip at the top. You hardly ever get Egypt, because there are only a few trekkers."
+   ],
+   "trick": "Black as Tunisian olives.",
+   "lookalikes": [{"code": "MY", "how": "Black as well, but in tropical Asia."}, {"code": "LI", "how": "The only place with black plates in Europe."}],
+   "extra": ["From Plonk It: the follow car in Tunisia has a military plate with a small red flag on the left."],
+   "pics": [
+    {"id": "tunisia-front", "t": 2442, "box": [0.6465, 0.3562, 0.1212, 0.1435], "caption": "A long black plate.", "quiz": true, "country": "TN", "avoid": ["AR", "ID", "LI", "MY", "SG"]}
+   ]
+  },
+  {
+   "id": "israel",
+   "title": "Israel and Palestine",
+   "countries": ["IL", "PS"],
+   "t": [2475, 2567],
+   "tell": "Long and yellow. In Palestine also white and green.",
+   "points": [
+    "Israel: long yellow plates on the front and on the back.",
+    "Palestine: the local plates have green on them, also long. Taxis show it best.",
+    "Yellow plates are common in Palestine too.",
+    "Short plates turn up now and then. He still counts both as long."
+   ],
+   "trick": "Israel's plates are the colour of desert sand.",
+   "lookalikes": [{"code": "NL", "how": "Yellow on both sides too, in Europe."}, {"code": "JO", "how": "White."}],
+   "extra": ["From Plonk It: white local plates and yellow Israeli plates are both common in Palestine."],
+   "pics": [
+    {"id": "israel-road", "t": 2488, "box": [0.5283, 0.41, 0.1667, 0.1704], "caption": "Yellow plates on several cars, front and rear.", "quiz": true, "country": "IL", "avoid": ["BW", "CO", "DK", "FR", "GB", "GH", "HK", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "RW", "UG"]},
+    {"id": "palestine-rear", "t": 2530, "box": [0.5606, 0.3562, 0.1718, 0.1974], "caption": "A greenish plate in the West Bank."},
+    {"id": "palestine-green", "t": 2538, "box": [0.5283, 0.3562, 0.2021, 0.1974], "caption": "White and green plates next to each other."}
+   ]
+  },
+  {
+   "id": "jordan",
+   "title": "Jordan",
+   "countries": ["JO"],
+   "t": [2567, 2611],
+   "tell": "White, mostly long, but with many short ones.",
+   "points": ["He expected only long plates and found enough short ones to call it mixed.", "Long is still the majority."],
+   "lookalikes": [{"code": "IL", "how": "Always yellow."}, {"code": "LB", "how": "Mixed as well, with a blue strip."}],
+   "extra": ["From Plonk It: taxis and other transport vehicles have a green strip on the left."],
+   "pics": [{"id": "jordan-road", "t": 2584, "box": [0.5283, 0.2126, 0.4547, 0.4126], "caption": "A street in Jordan."}]
+  },
+  {
+   "id": "lebanon",
+   "title": "Lebanon",
+   "countries": ["LB"],
+   "t": [2597, 2663],
+   "tell": "A blue strip, long and short mixed.",
+   "points": ["Most plates have a blue strip on the left.", "There are long and short ones, and enough of both to call it mixed."],
+   "trick": "Lebanon copies Europe, but cuts some plates in half.",
+   "lookalikes": [{"code": "MT", "how": "The same mix, in Europe."}, {"code": "JO", "how": "No blue strip."}],
+   "extra": ["From Plonk It: taxis have deep red plates."],
+   "pics": [{"id": "lebanon-rear", "t": 2662, "box": [0.5303, 0.3382, 0.2829, 0.1884], "caption": "Three cars, with different plates."}]
+  },
+  {
+   "id": "qatar",
+   "title": "Qatar",
+   "countries": ["QA"],
+   "t": [2653, 2720],
+   "tell": "A red strip on the left, long and short mixed.",
+   "points": ["Most plates have a red strip. That points to Qatar rather than to the Emirates.", "Long and short are mixed."],
+   "parts": [[2653, 2720], [2754, 2780]],
+   "trick": "The strip is maroon, like the flag.",
+   "lookalikes": [{"code": "AE", "how": "Mostly plain white."}, {"code": "KG", "how": "A red strip too, but in the mountains of Central Asia."}],
+   "extra": ["From Plonk It: trucks have square black plates."],
+   "pics": [{"id": "qatar-rear", "t": 2690, "box": [0.7374, 0.3921, 0.1516, 0.2153], "caption": "A long plate in Doha."}]
+  },
+  {
+   "id": "emirates",
+   "title": "United Arab Emirates",
+   "countries": ["AE"],
+   "t": [2710, 2790],
+   "tell": "Plain white, long and short mixed.",
+   "points": ["Mostly plain white plates.", "Some have a red strip, but that's rare here.", "Long and short ones drive next to each other."],
+   "trick": "As empty as the desert.",
+   "lookalikes": [{"code": "QA", "how": "A red strip on most plates."}, {"code": "JO", "how": "Mostly long."}],
+   "extra": ["From Plonk It: if you see yellow plates on private cars in this region, think of Oman. Work vehicles there have red ones."],
+   "pics": [{"id": "uae-rear", "t": 2738, "box": [0.7172, 0.2396, 0.2678, 0.314], "caption": "Two white cars with white plates."}]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "countries": ["IN"],
+   "chapter": "South and Southeast Asia",
+   "t": [2782, 2846],
+   "tell": "Long plates. Yellow on tuk-tuks and taxis.",
+   "points": ["Normal cars have long white plates.", "The colour depends on the kind of vehicle. Tuk-tuks have yellow ones.", "On motorbikes they may be shorter."],
+   "trick": "Turmeric for everybody who drives for a living.",
+   "lookalikes": [{"code": "BD", "how": "Short plates."}, {"code": "LK", "how": "Yellow and short at the back."}],
+   "extra": ["From Plonk It: electric vehicles have green plates."],
+   "pics": [
+    {"id": "india-tuk", "t": 2836, "box": [0.5909, 0.2396, 0.1111, 0.2691], "caption": "A tuk-tuk. The yellow blur at the bottom right is its plate.", "quiz": true, "avoid": ["BD", "BT", "KH", "LA", "LK", "TH"]}
+   ]
+  },
+  {
+   "id": "sri-lanka",
+   "title": "Sri Lanka",
+   "countries": ["LK"],
+   "t": [2846, 2895],
+   "tell": "Long and white, or short and yellow.",
+   "points": [
+    "You see both sizes. The short ones are also tall.",
+    "The white ones are normally long, the yellow ones are often tall.",
+    "Careful: small boxy cars with a tall yellow plate can make you think of Japan."
+   ],
+   "trick": "Ceylon tea: white cup in front, yellow lemon at the back.",
+   "lookalikes": [{"code": "JP", "how": "Yellow on small cars, front and rear."}, {"code": "IN", "how": "Long everywhere."}],
+   "extra": ["From Plonk It there is a rule behind it: white and long on the front, yellow and short on the back."],
+   "pics": [
+    {"id": "sri-lanka-truck", "t": 2892, "box": [0.6314, 0.3382, 0.1667, 0.1974], "caption": "The van on the left has a short yellow plate at the back.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "JP", "KE", "LA", "LU", "NL", "RW", "UG"]},
+    {"id": "sri-lanka-front", "t": 2868, "box": [0.6061, 0.2037, 0.3739, 0.4844], "caption": "A white front plate."}
+   ]
+  },
+  {
+   "id": "bangladesh",
+   "title": "Bangladesh",
+   "countries": ["BD"],
+   "t": [2895, 2960],
+   "tell": "Short plates.",
+   "points": ["Definitely short. That separates it from India, where they are long.", "He expects this to matter more once India has more new coverage."],
+   "trick": "Small country, big neighbour, short plate.",
+   "lookalikes": [{"code": "IN", "how": "Long plates."}],
+   "extra": ["From Plonk It: plates can be white, black or turquoise."],
+   "pics": [{"id": "bangladesh-rear", "t": 2954, "box": [0.6516, 0.2575, 0.1415, 0.1794], "caption": "The plate hides behind the cyclist's head. It's short."}]
+  },
+  {
+   "id": "bhutan",
+   "title": "Bhutan",
+   "countries": ["BT"],
+   "t": [2954, 3045],
+   "tell": "Bright red plates.",
+   "points": [
+    "Normal cars have bright red plates. No other country does that.",
+    "Taxis have yellow ones.",
+    "The length is mixed, but most are long. The shape of the car can make a plate look shorter than it is."
+   ],
+   "trick": "Red as a monk's robe.",
+   "lookalikes": [{"code": "BR", "how": "Red too, but only on lorries."}],
+   "pics": [
+    {"id": "bhutan-red", "t": 2986, "box": [0.5303, 0.3024, 0.4143, 0.2243], "caption": "Three cars in a row with red plates.", "quiz": true},
+    {"id": "bhutan-close", "t": 3020, "box": [0.5283, 0.1588, 0.4446, 0.4844], "caption": "Up close.", "quiz": true}
+   ]
+  },
+  {
+   "id": "thailand",
+   "title": "Thailand",
+   "countries": ["TH"],
+   "t": [3041, 3066],
+   "tell": "Short and white.",
+   "points": ["Normal cars have short white plates.", "Taxis and other work vehicles can have yellow or red ones."],
+   "parts": [[3041, 3066], [3920, 3925]],
+   "trick": "White as jasmine rice.",
+   "lookalikes": [{"code": "KH", "how": "A blue look, and some long ones."}, {"code": "LA", "how": "Yellow on normal cars."}],
+   "pics": [{"id": "thailand-road", "t": 3060, "box": [0.596, 0.3382, 0.1718, 0.1166], "caption": "White plates on every car."}]
+  },
+  {
+   "id": "cambodia",
+   "title": "Cambodia",
+   "countries": ["KH"],
+   "t": [3062, 3143],
+   "tell": "White with a hint of blue.",
+   "points": [
+    "The plates often look a bit blue. You don't get that in Thailand.",
+    "They used to be short, and in Generation 3 they mostly are.",
+    "In the newer, blurry coverage there are many long ones, so today it's mixed."
+   ],
+   "trick": "A little water from the Mekong in the ink.",
+   "lookalikes": [{"code": "TH", "how": "No blue."}, {"code": "LA", "how": "Yellow."}],
+   "extra": ["From Plonk It: the letters are blue. Government vehicles have green plates."],
+   "pics": [{"id": "cambodia-rear", "t": 3110, "box": [0.5505, 0.2575, 0.2071, 0.1974], "caption": "Two short plates. On the white car you can nearly read it."}]
+  },
+  {
+   "id": "malaysia",
+   "title": "Malaysia",
+   "countries": ["MY"],
+   "t": [3143, 3325],
+   "tell": "Black with two white blocks.",
+   "points": [
+    "Black plates with white text.",
+    "The text has two parts, so you see two white blocks in the blur.",
+    "He helps himself with the map: Malaysia has two halves, so two blocks.",
+    "Short and long are mixed, with more short ones."
+   ],
+   "trick": "West Malaysia, East Malaysia: two blocks.",
+   "rule": "Malaysia two blocks, Indonesia three.",
+   "lookalikes": [{"code": "ID", "how": "Three blocks, and always long."}, {"code": "SG", "how": "Black without clear blocks."}],
+   "pics": [
+    {"id": "malaysia-two", "t": 3314, "box": [0.5283, 0.1319, 0.194, 0.3804], "caption": "Two white blocks on black.", "quiz": true, "avoid": ["ID", "SG", "TN"]},
+    {"id": "malaysia-road", "t": 3246, "box": [0.7021, 0.3741, 0.1718, 0.1346], "caption": "Black plates in a car park.", "quiz": true, "avoid": ["ID", "SG", "TN"]}
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "countries": ["SG"],
+   "t": [3257, 3299],
+   "tell": "Black and plain, long and short.",
+   "points": [
+    "Black plates too, but generic. You don't see two clear sections as in Malaysia.",
+    "Long and short are mixed.",
+    "Some cars have white or yellow plates."
+   ],
+   "trick": "One city, one block.",
+   "lookalikes": [{"code": "MY", "how": "Two white blocks."}, {"code": "HK", "how": "White on the front, yellow on the back."}],
+   "extra": ["From Plonk It: the white and yellow ones are the British style, white on the front and yellow on the back."],
+   "pics": [
+    {"id": "singapore-front", "t": 3274, "box": [0.7829, 0.419, 0.197, 0.2512], "caption": "A plain black plate.", "quiz": true, "avoid": ["ID", "MY", "TN"]}
+   ]
+  },
+  {
+   "id": "indonesia",
+   "title": "Indonesia",
+   "countries": ["ID"],
+   "t": [3318, 3392],
+   "tell": "Black with three white blocks, or new and white.",
+   "points": [
+    "Always long.",
+    "The normal plate is black. New ones are white, and you see more and more of them.",
+    "On the black ones you can make out three white blocks if you squint.",
+    "His trick: three blocks for three big islands, for example Java, Sumatra and Kalimantan."
+   ],
+   "trick": "Java, Sumatra, Kalimantan: three blocks.",
+   "rule": "Malaysia two blocks, Indonesia three.",
+   "lookalikes": [{"code": "MY", "how": "Two blocks, often short."}, {"code": "SG", "how": "No clear blocks."}],
+   "extra": ["From Plonk It: work vehicles have yellow plates."],
+   "pics": [
+    {"id": "indonesia-three", "t": 3362, "box": [0.5303, 0.2126, 0.3031, 0.3678], "caption": "Up close: three white blocks on black.", "quiz": true, "avoid": ["MY", "SG", "TN"]}
+   ]
+  },
+  {
+   "id": "philippines",
+   "title": "Philippines",
+   "countries": ["PH"],
+   "t": [3385, 3480],
+   "tell": "Middle size, sometimes green.",
+   "points": [
+    "Exactly in the middle. After a long look he decides on long.",
+    "Some plates are green, which is useful.",
+    "Motorbikes can have special plates that you don't see elsewhere."
+   ],
+   "trick": "Green as a rice terrace.",
+   "lookalikes": [{"code": "TH", "how": "Slightly shorter."}, {"code": "TW", "how": "Short with a greenish or bluish look."}],
+   "extra": ["From Plonk It: the green look comes from an older series that started in the early 2000s. New plates are white with black text."],
+   "pics": [
+    {"id": "philippines-front", "t": 3450, "box": [0.5283, 0.2485, 0.2577, 0.305], "caption": "A white plate on a new car."},
+    {"id": "philippines-road", "t": 3418, "box": [0.5202, 0.3562, 0.1415, 0.1974], "caption": "A white plate on the road."}
+   ]
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "countries": ["AU"],
+   "chapter": "Oceania and East Asia",
+   "t": [3473, 3623],
+   "tell": "Short. The colour of the text tells you the state.",
+   "points": [
+    "Short plates, a tiny bit longer than the North American ones.",
+    "Yellow: New South Wales, the older plates.",
+    "Blue: Victoria, Tasmania, Canberra and Western Australia.",
+    "Red text: Northern Territory. Maroon text: Queensland.",
+    "Plain: South Australia and the new plates of New South Wales.",
+    "Some front plates are very slim, almost Swiss. They are allowed everywhere, but you see them most in New South Wales and Victoria."
+   ],
+   "trick": "Queensland wears maroon, as in rugby league.",
+   "lookalikes": [{"code": "NZ", "how": "One plain design, always short."}, {"code": "US", "how": "Short too, and they drive on the right."}],
+   "pics": [
+    {"id": "australia-slim", "t": 3610, "box": [0.5283, 0.1229, 0.2374, 0.4306], "caption": "A slim front plate.", "quiz": true, "avoid": ["AD", "CH", "IT", "LI", "MC", "NZ"]},
+    {"id": "australia-rear", "t": 3570, "box": [0.5354, 0.2575, 0.293, 0.3588], "caption": "A normal plate in Adelaide."}
+   ]
+  },
+  {
+   "id": "new-zealand",
+   "title": "New Zealand",
+   "countries": ["NZ"],
+   "t": [3623, 3645],
+   "tell": "Short and always the same.",
+   "points": ["Very short, very standard. One plain design for everybody."],
+   "trick": "All blacks on white.",
+   "lookalikes": [{"code": "AU", "how": "Different colours per state, and slim front plates."}],
+   "extra": ["From Plonk It: on custom plates the sides can look blue or black."],
+   "pics": [{"id": "new-zealand-front", "t": 3634, "box": [0.6768, 0.3113, 0.192, 0.3588], "caption": "The one design they have."}]
+  },
+  {
+   "id": "taiwan",
+   "title": "Taiwan",
+   "countries": ["TW"],
+   "t": [3645, 3715],
+   "tell": "Short and tall, with a hint of green or blue.",
+   "points": [
+    "White, but some look a little green or a little blue.",
+    "Short, and taller than most. He finally puts them in the tall group with Japan and Colombia.",
+    "You rarely need it. If you see a car in Taiwan, the rest of the street usually gives it away."
+   ],
+   "trick": "A cup of oolong: a little green, a little blue.",
+   "lookalikes": [{"code": "JP", "how": "Tall too, with yellow ones on small cars."}, {"code": "KH", "how": "Bluish, but not as tall."}],
+   "pics": [
+    {"id": "taiwan-front", "t": 3714, "box": [0.6667, 0.2216, 0.192, 0.2512], "caption": "This one is bluish.", "quiz": true, "avoid": ["BO", "CR", "GT", "KH", "MC", "PH"]},
+    {"id": "taiwan-rear", "t": 3682, "box": [0.7374, 0.3293, 0.2324, 0.314], "caption": "A tall white plate at the back."}
+   ]
+  },
+  {
+   "id": "japan",
+   "title": "Japan",
+   "countries": ["JP"],
+   "t": [3712, 3776],
+   "tell": "Tall and nearly square. White on big cars, yellow on small ones.",
+   "points": [
+    "Very tall plates, more square than anywhere else.",
+    "Small cars have yellow plates with black text.",
+    "Bigger cars have white ones. The text is green, but that is very hard to see.",
+    "The yellow ones look a lot like those of Colombia.",
+    "Not proof on its own: in Adelaide people like to buy Japanese show plates for their cars."
+   ],
+   "trick": "Small car, small sun on the bumper.",
+   "lookalikes": [
+    {"code": "CO", "how": "Yellow on normal cars of every size."},
+    {"code": "LK", "how": "Yellow only at the back."},
+    {"code": "TW", "how": "No yellow on small cars."}
+   ],
+   "extra": ["The small ones are called kei cars. The limit is about size and engine, and they pay less tax."],
+   "pics": [
+    {"id": "japan-yellow", "t": 3742, "box": [0.5283, 0.1229, 0.3506, 0.4808], "caption": "Small car, yellow plate.", "quiz": true, "avoid": ["CO", "LA", "LK", "PE"]},
+    {"id": "japan-mix", "t": 3750, "box": [0.6263, 0.2126, 0.3536, 0.2332], "caption": "Two small vans with yellow plates, a bigger car with a white one.", "quiz": true, "avoid": ["CO", "LA", "LK"]}
+   ]
+  },
+  {
+   "id": "south-korea",
+   "title": "South Korea",
+   "countries": ["KR"],
+   "t": [3773, 3850],
+   "tell": "Long and short mixed, with yellow and green ones.",
+   "points": ["A real mix of long and short, even on the front and back of one car.", "Some plates are green, some are yellow."],
+   "lookalikes": [{"code": "JP", "how": "Yellow ones are tall there."}, {"code": "HK", "how": "Yellow only at the back."}],
+   "extra": ["From Plonk It: since 2006 private cars have white plates and work vehicles yellow ones. The green ones are older."],
+   "pics": [
+    {"id": "korea-yellow", "t": 3782, "box": [0.7273, 0.3741, 0.1263, 0.1256], "caption": "A taxi with a long yellow plate.", "quiz": true, "avoid": ["BW", "CO", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "JP", "KE", "LA", "LK", "LU", "NL", "PE", "RW", "TH", "UG"]},
+    {"id": "korea-truck", "t": 3814, "box": [0.5303, 0.3741, 0.2021, 0.3229], "caption": "Small trucks in a side street."}
+   ]
+  },
+  {
+   "id": "hong-kong",
+   "title": "Hong Kong",
+   "countries": ["HK"],
+   "t": [3839, 3900],
+   "tell": "White on the front, yellow on the back.",
+   "points": ["The British style: white front, yellow rear.", "Long and short are mixed, a lot like Singapore."],
+   "trick": "The British left, the yellow plates stayed.",
+   "lookalikes": [{"code": "SG", "how": "Mostly black."}, {"code": "GB", "how": "The same colours, always long on cars."}],
+   "extra": ["From Plonk It: some cars have a second, black plate for mainland China."],
+   "pics": [
+    {"id": "hong-kong-rear", "t": 3868, "box": [0.5909, 0.3382, 0.1617, 0.1974], "caption": "Yellow at the back of the bus and the motorbike.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "RW", "SG", "UG"]}
+   ]
+  },
+  {
+   "id": "laos",
+   "title": "Laos",
+   "countries": ["LA"],
+   "t": [3881, 3962],
+   "tell": "Short and yellow on almost every car.",
+   "points": ["Most plates are yellow, on the front and on the back.", "They are short.", "Not all are yellow. He doesn't know the rule for the others."],
+   "trick": "Yellow as a mango with sticky rice.",
+   "lookalikes": [{"code": "TH", "how": "White on normal cars, yellow only for work."}, {"code": "KH", "how": "White with a blue look."}],
+   "pics": [
+    {"id": "laos-road", "t": 3926, "box": [0.7425, 0.3203, 0.2172, 0.2153], "caption": "Yellow on cars and motorbikes.", "quiz": true, "avoid": ["BW", "CO", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "JP", "KE", "LK", "LU", "NL", "RW", "TH", "UG"]},
+    {"id": "laos-truck", "t": 3958, "box": [0.6314, 0.3472, 0.1314, 0.2153], "caption": "A white one, so it isn't everybody."}
+   ]
+  },
+  {
+   "id": "mongolia",
+   "title": "Mongolia",
+   "countries": ["MN"],
+   "chapter": "Central Asia",
+   "t": [3946, 3995],
+   "tell": "Mixed, with more long ones.",
+   "points": ["Short and long next to each other.", "Long ones are more common, but there are enough short ones to call it mixed."],
+   "lookalikes": [{"code": "KZ", "how": "Long only."}, {"code": "KG", "how": "A red strip."}],
+   "extra": ["From Plonk It: there is a hint of red on the left side, from the national symbol."],
+   "pics": [{"id": "mongolia-road", "t": 3966, "box": [0.6415, 0.3293, 0.2172, 0.1346], "caption": "Traffic in Ulaanbaatar."}]
+  },
+  {
+   "id": "kazakhstan",
+   "title": "Kazakhstan",
+   "countries": ["KZ"],
+   "t": [3985, 4042],
+   "tell": "Long and white, like in Russia.",
+   "points": ["Long plates, nothing special about them. They look Russian.", "Now and then one is yellow. He isn't sure what that means."],
+   "trick": "A wide steppe, a wide plate.",
+   "lookalikes": [{"code": "RU", "how": "Practically the same."}, {"code": "KG", "how": "A red strip on the left."}],
+   "extra": ["From Plonk It: there can be a small hint of blue on the left."],
+   "pics": [{"id": "kazakhstan-road", "t": 4022, "box": [0.5859, 0.2754, 0.3688, 0.2332], "caption": "Two long white plates."}]
+  },
+  {
+   "id": "kyrgyzstan",
+   "title": "Kyrgyzstan",
+   "countries": ["KG"],
+   "t": [4032, 4080],
+   "tell": "A red strip on the left.",
+   "points": ["Long plates with a red strip, on every car. Very useful.", "He finds practically no exceptions."],
+   "trick": "Red like the flag, and like the tulips in the mountains.",
+   "lookalikes": [{"code": "AL", "how": "The old plates have a red strip too, in Europe."}, {"code": "KZ", "how": "No red."}],
+   "pics": [
+    {"id": "kyrgyzstan-road", "t": 4058, "box": [0.6819, 0.2216, 0.295, 0.3319], "caption": "Red at the left end of the plate.", "quiz": true, "avoid": ["AL", "IM", "QA"]}
+   ]
+  },
+  {
+   "id": "south-africa",
+   "title": "South Africa",
+   "countries": ["ZA"],
+   "chapter": "Africa",
+   "t": [4076, 4119],
+   "tell": "Long. The colour can give you the province.",
+   "points": [
+    "Long plates everywhere.",
+    "Yellow plates on normal cars point to the Cape Town area.",
+    "Blue ones point to Gauteng around Johannesburg and to KwaZulu-Natal around Durban.",
+    "There are maps with all the plates per province. He tells you to look one up."
+   ],
+   "parts": [[4076, 4119], [4276, 4347]],
+   "trick": "Yellow for the sunny Cape.",
+   "lookalikes": [
+    {"code": "LS", "how": "A little shorter, with blue text."},
+    {"code": "SZ", "how": "Always a bit green."},
+    {"code": "BW", "how": "Yellow at the back."}
+   ],
+   "extra": ["From Plonk It: the easiest ones are KwaZulu-Natal, which looks slightly blue, and the Free State, which looks slightly green."],
+   "pics": [{"id": "south-africa-road", "t": 4332, "box": [0.8284, 0.3562, 0.1415, 0.1794], "caption": "A long plate in Johannesburg."}]
+  },
+  {
+   "id": "lesotho",
+   "title": "Lesotho",
+   "countries": ["LS"],
+   "t": [4097, 4200],
+   "tell": "Long with blue text, but shorter than in South Africa.",
+   "points": ["Blue text on white.", "Middle to long. A bit shorter than South African plates.", "Some are really short, but the large majority is long."],
+   "trick": "Blue as the sky above the mountain kingdom.",
+   "lookalikes": [{"code": "ZA", "how": "Longer. KwaZulu-Natal looks blue too."}],
+   "extra": ["From Plonk It: on the left there's a Basotho hat, the mokorotlo. You see it when a plate is only half blurred."],
+   "pics": [{"id": "lesotho-rear", "t": 4134, "box": [0.5404, 0.3831, 0.3183, 0.2243], "caption": "A taxi with a bluish plate."}]
+  },
+  {
+   "id": "eswatini",
+   "title": "Eswatini",
+   "countries": ["SZ"],
+   "t": [4200, 4276],
+   "tell": "Always a little green.",
+   "points": ["Mostly long, about the same as in Lesotho.", "The plates are a bit green. In South Africa some are too, in Eswatini all of them."],
+   "trick": "Green hills, green plates.",
+   "lookalikes": [{"code": "ZA", "how": "Green only in some provinces."}],
+   "extra": ["From Plonk It: the green is at the bottom of the plate."],
+   "pics": [{"id": "eswatini-road", "t": 4254, "box": [0.7021, 0.3562, 0.2324, 0.2063], "caption": "A pickup with a long front plate."}]
+  },
+  {
+   "id": "botswana",
+   "title": "Botswana",
+   "countries": ["BW"],
+   "t": [4347, 4414],
+   "tell": "Long, with yellow at the back.",
+   "points": ["Long plates.", "He gets distracted by an Australian Holden, so there isn't more about Botswana in the video."],
+   "trick": "Kalahari sand sticks to the back of the car.",
+   "lookalikes": [{"code": "ZA", "how": "White at the back in most provinces."}],
+   "extra": ["From Plonk It: white on the front and yellow on the back. In southern Africa only Botswana and Namibia do that as a rule."],
+   "pics": [{"id": "botswana-ute", "t": 4373, "box": [0.5283, 0.2126, 0.4547, 0.3947], "caption": "The famous Holden, with a long white front plate."}]
+  },
+  {
+   "id": "rwanda",
+   "title": "Rwanda",
+   "countries": ["RW"],
+   "t": [4414, 4522],
+   "tell": "Yellow at the back, middle length.",
+   "points": [
+    "Rear plates are yellow.",
+    "The long ones aren't very long, hardly longer than in Australia. Some are short.",
+    "So he calls it mixed, and says you could argue about it."
+   ],
+   "trick": "Banana leaves are green, bananas and Rwandan rear plates are yellow.",
+   "lookalikes": [{"code": "UG", "how": "Short at the back, on most cars."}, {"code": "KE", "how": "Square at the back."}],
+   "pics": [
+    {"id": "rwanda-rear", "t": 4485, "box": [0.8284, 0.3293, 0.1465, 0.1704], "caption": "A yellow plate at the back.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "UG"]},
+    {"id": "rwanda-rear-2", "t": 4505, "box": [0.5283, 0.3203, 0.4547, 0.2691], "caption": "A whole row of yellow rear plates.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "UG"]}
+   ]
+  },
+  {
+   "id": "uganda",
+   "title": "Uganda",
+   "countries": ["UG"],
+   "t": [4522, 4565],
+   "tell": "Long on the front, short and yellow on the back.",
+   "points": [
+    "Long front plates and short rear plates. In most countries with two sizes it's the other way round.",
+    "White on the front and yellow on the back is a very common pattern in East Africa."
+   ],
+   "trick": "Italy in reverse.",
+   "lookalikes": [{"code": "KE", "how": "The same pattern."}, {"code": "RW", "how": "The rear plates are longer."}],
+   "extra": ["From Plonk It: the rear ones can be long as well."],
+   "pics": [
+    {"id": "uganda-road", "t": 4542, "box": [0.6516, 0.3382, 0.2172, 0.1435], "caption": "Short yellow plates on every car.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "KE", "LA", "LK", "LU", "NL", "RW"]}
+   ]
+  },
+  {
+   "id": "kenya",
+   "title": "Kenya",
+   "countries": ["KE"],
+   "t": [4565, 4617],
+   "tell": "Long on the front, square and yellow on the back.",
+   "points": ["Mixed like Uganda. The front is normally long, the back is often short.", "That is the opposite of Switzerland."],
+   "trick": "A yellow square, like a slice of the savanna.",
+   "lookalikes": [{"code": "UG", "how": "Nearly the same."}, {"code": "RW", "how": "The rear plates are longer."}],
+   "pics": [
+    {"id": "kenya-road", "t": 4604, "box": [0.7779, 0.3921, 0.2021, 0.2063], "caption": "Square yellow plates at the back.", "quiz": true, "avoid": ["BW", "DK", "FR", "GB", "GH", "HK", "IL", "IM", "IN", "LA", "LK", "LU", "NL", "RW", "UG"]}
+   ]
+  },
+  {
+   "id": "nigeria",
+   "title": "Nigeria",
+   "countries": ["NG"],
+   "t": [4617, 4675],
+   "tell": "Short with a green tint.",
+   "points": ["Short plates. That is unusual for Africa.", "They look slightly green. The design has the country and a lot of green on it."],
+   "trick": "Green like the flag.",
+   "lookalikes": [{"code": "GH", "how": "All sizes, yellow on taxis."}, {"code": "SZ", "how": "Greenish too, but long and in the south."}],
+   "pics": [{"id": "nigeria-rear", "t": 4640, "box": [0.793, 0.3382, 0.096, 0.1525], "caption": "A police car. You need a sharp eye here."}]
+  },
+  {
+   "id": "ghana",
+   "title": "Ghana",
+   "countries": ["GH"],
+   "t": [4675, 4717],
+   "tell": "White for private cars, yellow for taxis, in every size.",
+   "points": ["Long, short, long again. He calls it a complete mix.", "Taxis have yellow plates."],
+   "trick": "Gold Coast: gold for everybody who works on the road.",
+   "lookalikes": [{"code": "NG", "how": "Always short, a bit green."}, {"code": "RW", "how": "Yellow at the back only."}],
+   "extra": ["From Plonk It: all work vehicles have yellow plates, and there are a lot of them."],
+   "pics": [
+    {"id": "ghana-road", "t": 4700, "box": [0.7374, 0.401, 0.1566, 0.1974], "caption": "A taxi with a yellow front plate.", "quiz": true, "avoid": ["CO", "IL", "JP", "KE", "KR", "LA", "LU", "NL", "RW", "TH", "UG"]},
+    {"id": "ghana-front", "t": 4688, "box": [0.7829, 0.4279, 0.1667, 0.2063], "caption": "A private car with a long white plate."}
+   ]
+  },
+  {
+   "id": "senegal",
+   "title": "Senegal",
+   "countries": ["SN"],
+   "t": [4695, 4800],
+   "tell": "Long blue plates.",
+   "points": [
+    "Blue plates, which is rare in the world.",
+    "Some cars have a white plate with a blue strip. He thinks those come from Europe.",
+    "Short plates turn up a few times, but he sticks with long."
+   ],
+   "trick": "Blue as the Atlantic off Dakar.",
+   "lookalikes": [{"code": "NL", "how": "Taxis there have blue plates."}, {"code": "GH", "how": "White and yellow."}],
+   "extra": [
+    "From Plonk It: the white ones with a blue strip are not all visitors. Senegal has a new plate in that style. It is the only African country with fully blue plates."
+   ],
+   "pics": [
+    {"id": "senegal-front", "t": 4784, "box": [0.7172, 0.3113, 0.1768, 0.1615], "caption": "A bluish plate on the red car, a white one on the other."},
+    {"id": "senegal-road", "t": 4727, "box": [0.6516, 0.3024, 0.2374, 0.1166], "caption": "Traffic in Dakar. Some of these cars look as if they came from Europe."}
+   ]
+  },
+  {
+   "id": "costa-rica",
+   "title": "Costa Rica",
+   "countries": ["CR"],
+   "chapter": "One more, and the big picture",
+   "t": [4789, 4840],
+   "tell": "Short with bluish text.",
+   "points": [
+    "Short plates.",
+    "He remembers cars without front plates, and then finds some that have one.",
+    "At the time of the video there were only the first bits of coverage."
+   ],
+   "lookalikes": [{"code": "PA", "how": "A turquoise strip and no front plate."}, {"code": "GT", "how": "Bluish as well."}],
+   "extra": ["From Plonk It: white with blue text, so you see a light blue tint."],
+   "pics": [{"id": "costa-rica-front", "t": 4837, "box": [0.8587, 0.2126, 0.1162, 0.1794], "caption": "A short front plate in San José."}]
+  },
+  {
+   "id": "outro",
+   "title": "The big picture",
+   "countries": [],
+   "kind": "note",
+   "t": [4831, 4937],
+   "tell": "Europe is long, the Americas are short, Asia is a mix.",
+   "points": [
+    "Europe has long plates practically everywhere.",
+    "North and South America have short ones, with a few exceptions.",
+    "East Asia is a complete mix.",
+    "His homework for you: learn the regional plates of the United States and Canada, Australia and South Africa. There you gain the most."
+   ],
+   "pics": []
+  }
+ ]
+}

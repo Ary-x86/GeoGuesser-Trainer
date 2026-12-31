@@ -3,26 +3,16 @@ import { Navigate, useNavigate, useParams } from "react-router";
 import { ArrowRight, BookOpen, Crosshair, Download, ExternalLink } from "lucide-react";
 import { api } from "../lib/api";
 import type { TrainingDto, TrainingJob } from "../lib/types";
-import { TRAININGS, trainingInfo, type TrainingId } from "../lib/trainings";
+import { TRAININGS, readSeen, trainingInfo, whereFrom, writeSeen, type TrainingId, type TrainingInfo } from "../lib/trainings";
 import { Button, Empty, LinkButton, Panel, Segmented, Spinner } from "../components/ui";
 import { RoadStrip } from "../components/training/RoadStrip";
 import { VideoFrame, watchUrl } from "../components/training/VideoFrame";
 import { Learn } from "../components/training/Learn";
 import { Quiz } from "../components/training/Quiz";
 
-const seenKey = (id: string) => `gt-${id}-seen`;
-const readSeen = (id: string): string[] => {
-  try {
-    const v = JSON.parse(localStorage.getItem(seenKey(id)) || "[]");
-    return Array.isArray(v) ? v : [];
-  } catch {
-    return [];
-  }
-};
-
 /** A walk through one video, card by card, and a quiz. Which video: see lib/trainings.ts. */
 export default function Training({ id }: { id: TrainingId }) {
-  const info = TRAININGS[id];
+  const info: TrainingInfo = TRAININGS[id];
   const { mode, step: stepId } = useParams();
   const nav = useNavigate();
   const [data, setData] = useState<TrainingDto | null>(null);
@@ -45,7 +35,7 @@ export default function Training({ id }: { id: TrainingId }) {
     setSeen((s) => {
       if (s.includes(stepId)) return s;
       const next = [...s, stepId];
-      localStorage.setItem(seenKey(id), JSON.stringify(next));
+      writeSeen(id, next);
       return next;
     });
   }, [id, mode, stepId]);
@@ -54,7 +44,7 @@ export default function Training({ id }: { id: TrainingId }) {
 
   if (error)
     return (
-      <Empty title={`Couldn't load the ${info.noun} training`} action={<Button onClick={load}>Try again</Button>}>
+      <Empty title={`Couldn't load the ${info.title.toLowerCase()}`} action={<Button onClick={load}>Try again</Button>}>
         {error}
       </Empty>
     );
@@ -107,17 +97,18 @@ function Overview({ data, seen, onGo, onPictures }: { data: TrainingDto; seen: s
       <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
         <VideoFrame video={video} />
         <div className="flex flex-col">
-          <h2 className="font-display text-2xl leading-snug">Big shout-out to zi8gzag. Watch his video first.</h2>
+          <h2 className="font-display text-2xl leading-snug">Big shout-out to {info.by.name}. Watch {info.by.their} video first.</h2>
           <p className="mt-3 text-paper/90">
             {info.credit} It takes {Math.round(video.seconds / 60)} minutes. After that, go through it again here at your own pace and test yourself.{" "}
             {info.ownTricks ? "The memory tricks and a few marked notes are our own." : "The few notes we added ourselves are marked."}
           </p>
+          {info.note && <p className="mt-3 text-paper/90">{info.note}</p>}
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
             <a href={watchUrl(video.id)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-tide hover:underline">
               Like it on YouTube <ExternalLink size={14} />
             </a>
             <a href={video.channelUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-tide hover:underline">
-              zi8gzag's channel <ExternalLink size={14} />
+              {info.by.name}'s channel <ExternalLink size={14} />
             </a>
             {video.more?.map((l) => (
               <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-tide hover:underline">
@@ -145,10 +136,10 @@ function Overview({ data, seen, onGo, onPictures }: { data: TrainingDto; seen: s
         </Panel>
         <Panel className="flex flex-col items-start p-5">
           <h2 className="flex items-center gap-2.5 font-display text-xl">
-            <Crosshair size={20} className="text-sun" aria-hidden /> Where is this {info.noun} from?
+            <Crosshair size={20} className="text-sun" aria-hidden /> {whereFrom(info)}
           </h2>
           <p className="mt-2 mb-5 text-haze">A quiz with {quiz} pictures. Pick from four countries or click the right one on the map, and practise the ones you missed.
-            {steps.some((s) => s.pics.some((p) => p.region)) && " Some poles give away the region too, so it asks for that as well."}</p>
+            {steps.some((s) => s.pics.some((p) => p.region)) && " Some pictures give away the region too, so it asks for that as well."}</p>
           <LinkButton to={`${info.path}/quiz`} className="mt-auto">
             Go to the quiz <ArrowRight size={16} />
           </LinkButton>
@@ -157,7 +148,7 @@ function Overview({ data, seen, onGo, onPictures }: { data: TrainingDto; seen: s
 
       <h2 className="mt-10 mb-3 font-display text-xl">All stops along the road</h2>
       <RoadStrip training={data.id} steps={steps} onPick={onGo} />
-      <p className="mt-2 text-sm text-haze">Click a {info.noun} to open its card.</p>
+      <p className="mt-2 text-sm text-haze">Click {info.ask.one} to open its card.</p>
     </div>
   );
 }

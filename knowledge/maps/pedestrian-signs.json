@@ -9,7 +9,7 @@
  "scope": "europe",
  "logic": "multi",
  "question": "How many stripes are under the walking figure on the blue crossing sign?",
- "summary": "Count the stripes: 8 = Spain, 7 = Switzerland, 3 = the former Soviet countries, 2 dashed lines = Belgium, Austria or Greece, 1 solid line = Poland. Five is the default. The UK and Ireland don’t use the blue sign.",
+ "summary": "Count the stripes: 8 = Spain or Andorra, 7 = Switzerland or Liechtenstein, 3 = Estonia, Lithuania, Ukraine, Russia or Belarus, 1 solid line = Poland. 2 dashed lines = Belgium, Austria, Greece or parts of the Balkans. Five is the default. The UK doesn’t use the blue sign and Ireland rarely does.",
  "video": {
   "id": "44hfvarkGsk",
   "start": 945,
@@ -19,7 +19,7 @@
    "This blue sign does not exist in the UK and Ireland."
   ]
  },
- "credit": "Map: bullfrogggy, via zi8gzag’s collection",
+ "credit": "Map: bullfrogggy, via zi8gzag’s collection. A few countries corrected after Harrier’s guide to these signs and Plonk It",
  "groups": [
   {
    "id": "s8",
@@ -35,9 +35,10 @@
    "id": "s7",
    "label": "7 stripes",
    "color": "#a9bfe0",
-   "look": "Blue square pedestrian-crossing sign: 7 stripes. Switzerland only.",
+   "look": "Blue square pedestrian-crossing sign: 7 stripes on a tall sign. Switzerland and Liechtenstein only.",
    "countries": [
-    "CH"
+    "CH",
+    "LI"
    ]
   },
   {
@@ -49,14 +50,15 @@
     "AL",
     "BA",
     "CZ",
-    "EE",
     "FI",
     "FR",
+    "IE",
+    "IS",
     "IT",
-    "LI",
-    "LU",
+    "LV",
     "MC",
     "MK",
+    "MT",
     "NL",
     "RO",
     "RS",
@@ -69,11 +71,15 @@
    "id": "s5-belt",
    "label": "5 stripes, person wears a belt",
    "color": "#43a85e",
-   "look": "Blue square pedestrian-crossing sign: 5 stripes, person wears a belt. Germany, Hungary, Croatia, Portugal.",
+   "look": "Blue square pedestrian-crossing sign: 5 stripes, person wears a belt. Portugal wears it high, Croatia, Bosnia, Montenegro and North Macedonia at a normal height, Germany and Luxembourg low, Hungary very low.",
    "countries": [
+    "BA",
     "DE",
     "HR",
     "HU",
+    "LU",
+    "ME",
+    "MK",
     "PT"
    ]
   },
@@ -88,9 +94,9 @@
   },
   {
    "id": "s5-touching",
-   "label": "5 stripes touching the white triangle",
+   "label": "5 or 6 stripes touching the white triangle",
    "color": "#205f36",
-   "look": "Blue square pedestrian-crossing sign: 5 stripes touching the white triangle. Denmark.",
+   "look": "Blue square pedestrian-crossing sign: 5 or 6 stripes, the outer ones touching the white triangle. Denmark.",
    "countries": [
     "DK"
    ]
@@ -127,10 +133,11 @@
    "id": "s3",
    "label": "3 stripes",
    "color": "#c9a6dd",
-   "look": "Blue square pedestrian-crossing sign: 3 stripes. Russia, Ukraine, Latvia, Lithuania.",
+   "look": "Blue square pedestrian-crossing sign: 3 stripes. Estonia with a neck; Lithuania, Ukraine, Russia and Belarus with a stiff figure.",
    "countries": [
+    "BY",
+    "EE",
     "LT",
-    "LV",
     "RU",
     "UA"
    ]
@@ -139,15 +146,18 @@
    "id": "s2-dashed",
    "label": "2 dashed lines",
    "color": "#ff5a36",
-   "look": "Blue square pedestrian-crossing sign: 2 dashed lines. Belgium, Austria, Greece, Montenegro (Serbia and North Macedonia sometimes).",
+   "look": "Blue square pedestrian-crossing sign: 2 dashed lines. Belgium (square head), Austria (hat), Greece and Cyprus (neck). In Slovenia, Croatia, Bosnia, Serbia, Montenegro and North Macedonia next to signs with stripes.",
    "countries": [
     "AT",
+    "BA",
     "BE",
     "CY",
     "GR",
+    "HR",
     "ME",
     "MK",
-    "RS"
+    "RS",
+    "SI"
    ]
   },
   {
@@ -163,11 +173,10 @@
    "id": "snone",
    "label": "No blue square sign",
    "color": "#ffef00",
-   "look": "Blue square pedestrian-crossing sign: No blue square sign. UK and Ireland use zebra crossings with Belisha beacons instead.",
+   "look": "Blue square pedestrian-crossing sign: No blue square sign. The UK never has it. Ireland mostly uses a yellow diamond, and a blue sign now and then.",
    "countries": [
     "GB",
-    "IE",
-    "MT"
+    "IE"
    ]
   }
  ],
@@ -184,7 +193,7 @@
   {
    "id": "s7",
    "label": "7 stripes",
-   "look": "Blue square pedestrian-crossing sign: 7 stripes. Switzerland only.",
+   "look": "Blue square pedestrian-crossing sign: 7 stripes on a tall sign. Switzerland and Liechtenstein only.",
    "factors": {
     "s7": 1,
     "*": 0
@@ -202,7 +211,7 @@
   {
    "id": "s5-belt",
    "label": "5 stripes, person wears a belt",
-   "look": "Blue square pedestrian-crossing sign: 5 stripes, person wears a belt. Germany, Hungary, Croatia, Portugal.",
+   "look": "Blue square pedestrian-crossing sign: 5 stripes, person wears a belt. Portugal wears it high, Croatia, Bosnia, Montenegro and North Macedonia at a normal height, Germany and Luxembourg low, Hungary very low.",
    "factors": {
     "s5-belt": 1,
     "*": 0
@@ -219,8 +228,8 @@
   },
   {
    "id": "s5-touching",
-   "label": "5 stripes touching the white triangle",
-   "look": "Blue square pedestrian-crossing sign: 5 stripes touching the white triangle. Denmark.",
+   "label": "5 or 6 stripes touching the white triangle",
+   "look": "Blue square pedestrian-crossing sign: 5 or 6 stripes, the outer ones touching the white triangle. Denmark.",
    "factors": {
     "s5-touching": 1,
     "*": 0
@@ -256,7 +265,7 @@
   {
    "id": "s3",
    "label": "3 stripes",
-   "look": "Blue square pedestrian-crossing sign: 3 stripes. Russia, Ukraine, Latvia, Lithuania.",
+   "look": "Blue square pedestrian-crossing sign: 3 stripes. Estonia with a neck; Lithuania, Ukraine, Russia and Belarus with a stiff figure.",
    "factors": {
     "s3": 1,
     "*": 0
@@ -265,7 +274,7 @@
   {
    "id": "s2-dashed",
    "label": "2 dashed lines",
-   "look": "Blue square pedestrian-crossing sign: 2 dashed lines. Belgium, Austria, Greece, Montenegro (Serbia and North Macedonia sometimes).",
+   "look": "Blue square pedestrian-crossing sign: 2 dashed lines. Belgium (square head), Austria (hat), Greece and Cyprus (neck). In Slovenia, Croatia, Bosnia, Serbia, Montenegro and North Macedonia next to signs with stripes.",
    "factors": {
     "s2-dashed": 1,
     "*": 0
@@ -283,7 +292,7 @@
   {
    "id": "snone",
    "label": "No blue square sign",
-   "look": "Blue square pedestrian-crossing sign: No blue square sign. UK and Ireland use zebra crossings with Belisha beacons instead.",
+   "look": "Blue square pedestrian-crossing sign: No blue square sign. The UK never has it. Ireland mostly uses a yellow diamond, and a blue sign now and then.",
    "factors": {
     "snone": 1,
     "*": 0

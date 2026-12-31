@@ -1,4 +1,4 @@
-import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult, MapsDto, RefMapDto, UsageDto, PhotoLibrary, PhotoQuestion, TrainingDto, TrainingJob } from "./types";
+import type { AppConfig, CaseItem, CountryDetail, CountrySummary, Guide, GuideMeta, SettingsDto, ImageItem, RoundSpec, GuessResult, MapsDto, RefMapDto, UsageDto, PhotoLibrary, PhotoQuestion, TrainingDto, TrainingJob, TrainingSummary } from "./types";
 
 export class ApiError extends Error {
   status: number;
@@ -74,6 +74,7 @@ export const api = {
   fetchPhotos: () => req<{ fetched: number; failed: string[]; total: number; missing: number; note?: string }>("/photos/fetch", { method: "POST" }),
   photoDrill: (set: string, continent?: string) =>
     req<PhotoQuestion>(`/drill/photo?set=${encodeURIComponent(set)}${continent ? `&continent=${encodeURIComponent(continent)}` : ""}`),
+  trainings: () => req<TrainingSummary[]>("/trainings"),
   training: (id: string) => req<TrainingDto>(`/training/${id}`),
   trainingPictures: (id: string) => req<TrainingJob>(`/training/${id}/pictures`),
   fetchTrainingPictures: (id: string) => req<TrainingJob>(`/training/${id}/pictures`, { method: "POST" }),

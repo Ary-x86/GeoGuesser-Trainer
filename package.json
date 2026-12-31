@@ -16,7 +16,11 @@
     "assets:maps": "python3 scripts/fetch_maps.py",
     "assets:music": "python3 scripts/fetch_music.py",
     "assets:bollards": "npm run training-pics -w server -- bollards",
-    "assets:poles": "npm run training-pics -w server -- poles"
+    "assets:poles": "npm run training-pics -w server -- poles",
+    "assets:poles-europe": "npm run training-pics -w server -- poles-europe",
+    "assets:crossings": "npm run training-pics -w server -- crossings",
+    "assets:lines": "npm run training-pics -w server -- lines",
+    "assets:plates": "npm run training-pics -w server -- plates"
   },
   "devDependencies": {
     "concurrently": "^9.2.0"

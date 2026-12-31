@@ -5,11 +5,13 @@ order: 6
 icon: road
 ---
 
+To see them one by one, use the [road line training](/lines). It follows Lennli's German video, with English cards, pictures and a quiz.
+
 ## Centre line colour
 
 | Centre line | Where |
 |---|---|
-| **Yellow** | USA, Canada, Mexico, most of Latin America (not Chile), Norway, Finland (some), Thailand, Taiwan, Malaysia (some), Japan (no-overtaking), Brazil |
+| **Yellow** | USA, Canada, Mexico, most of Latin America (not Chile), Norway, Finland (some), Thailand, Taiwan, Cambodia, Japan (no-overtaking), Brazil |
 | **White** | Almost all of Europe, Chile, Australia, New Zealand, Africa, most of Asia |
 
 ## Edge line colour
@@ -32,6 +34,7 @@ icon: road
 
 - **Double yellow** centre: USA, Brazil, Taiwan.
 - **Double yellow with a dashed white between**: Uruguay.
+- **Yellow or orange next to white**: Argentina, Uruguay, the Philippines, New Zealand (rare).
 - **Double white** centre: Australia, Greece, Malaysia.
 - **Double yellow at the kerb**: UK, Hong Kong, Singapore (no parking).
 

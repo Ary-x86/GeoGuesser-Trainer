@@ -44,7 +44,6 @@
    "color": "#f3af61",
    "look": "A share of vehicles carry yellow plates.",
    "countries": [
-    "HK",
     "IN",
     "JP",
     "PS",
@@ -76,6 +75,8 @@
    "countries": [
     "BW",
     "GB",
+    "HK",
+    "IM",
     "KE",
     "LK",
     "RW",

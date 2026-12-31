@@ -1,0 +1,706 @@
+{
+ "id": "poles-europe",
+ "title": "European pole training",
+ "video": {
+  "id": "LxWFy5o3dDg",
+  "title": "Geoguessr Tips: Guide to European Utility Poles",
+  "channel": "zi8gzag",
+  "channelUrl": "https://www.youtube.com/@zi8gzag",
+  "seconds": 1268,
+  "more": [
+   {"label": "His document with every pole", "url": "https://docs.google.com/document/d/1_H5ignyvO42ACFfr7n02o0x2EyPYUhD-vgMNbnQANe4/"},
+   {"label": "Part two: the rest of the world", "url": "https://youtu.be/zGnTEFPtmA4"}
+  ]
+ },
+ "steps": [
+  {
+   "id": "intro",
+   "title": "Before you start",
+   "countries": [],
+   "kind": "note",
+   "t": [0, 74],
+   "tell": "Europe is a continent of concrete poles, but every region has its own style.",
+   "points": [
+    "This is part one of his two-part series. Part two, the rest of the world, is the other pole training here.",
+    "Poles are one of the biggest clues in no-move games. Learn them and you pull ahead of other players.",
+    "The video is mainly for less experienced players, but he found things that he had never heard anyone talk about.",
+    "His map uses brown for wooden poles and grey for concrete. Europe is mostly grey.",
+    "Some regions are very recognisable. In others you will have to lean more on other clues.",
+    "He put every pole in a document, sorted by country, with links to the places."
+   ],
+   "extra": ["Every picture on the next cards has a link to the exact spot in Street View. Those spots come from his document."],
+   "pics": [{"id": "intro-map", "t": 64, "box": [0, 0.02, 0.81, 0.96], "caption": "His map of pole types: brown is wood, grey is concrete."}]
+  },
+  {
+   "id": "united-kingdom",
+   "title": "United Kingdom",
+   "countries": ["GB"],
+   "t": [74, 96],
+   "tell": "Wooden poles with pegs up the sides, and often a yellow warning sticker.",
+   "points": [
+    "The United Kingdom mostly uses wooden poles.",
+    "Many have pegs that run up the sides, to climb on. Other countries do this too, but here it is common.",
+    "They often carry a yellow warning sticker, the same as in Ireland."
+   ],
+   "lookalikes": [{"code": "IE", "how": "The same wood, pegs and stickers. The sticker is more common in Ireland."}],
+   "extra": [
+    "Plonk It says the sticker is the way to tell the two apart, so zoom in on it. A sticker wrapped all the way around the pole is Northern Ireland.",
+    "Also from Plonk It: in Birmingham most poles and signposts have a band of yellow tape or paint."
+   ],
+   "pics": [
+    {"id": "uk-pegs", "t": 80, "box": [0.38, 0.11, 0.26, 0.84], "caption": "Pegs up both sides of a wooden pole.", "quiz": true, "also": ["IE"], "avoid": ["FI", "GR", "LV", "NO", "SE", "SI"], "place": {"pano": "sBf-z1LhdtUXQUtV5BpxqA", "lat": 52.656112, "lng": -0.429731, "heading": 124, "pitch": 16}},
+    {"id": "uk-street", "t": 76, "box": [0.34, 0.2, 0.32, 0.72], "caption": "The same pole from further away.", "place": {"pano": "sBf-z1LhdtUXQUtV5BpxqA", "lat": 52.656112, "lng": -0.429731, "heading": 124, "pitch": 16}},
+    {"id": "uk-field", "t": 88, "box": [0.3, 0.1, 0.34, 0.86], "caption": "A wooden pole with a warning sticker.", "quiz": true, "also": ["IE"], "avoid": ["EE", "FI", "GR", "HU", "LV", "NO", "SE", "SI"], "place": {"pano": "H-efSq_t2Udu4YPDpapPRg", "lat": 52.714731, "lng": -0.300317, "heading": 46, "pitch": 6}},
+    {"id": "uk-road", "t": 92, "box": [0.32, 0.1, 0.34, 0.8], "caption": "The same pole in the landscape.", "place": {"pano": "H-efSq_t2Udu4YPDpapPRg", "lat": 52.714731, "lng": -0.300317, "heading": 46, "pitch": 6}}
+   ]
+  },
+  {
+   "id": "ireland",
+   "title": "Ireland",
+   "countries": ["IE"],
+   "t": [96, 118],
+   "tell": "The same wooden pole, with the yellow sticker on about half of them.",
+   "points": [
+    "Irish poles have yellow warning stickers too, on about half of all poles.",
+    "He finds the sticker more common in Ireland than in Great Britain.",
+    "Tips like these count most in games where you can't move. When you can move, signs give you more."
+   ],
+   "lookalikes": [{"code": "GB", "how": "Has it too, but less often."}],
+   "extra": ["Plonk It adds that both countries now and then have a metal crossbar near the top, held up by two diagonal supports."],
+   "pics": [
+    {"id": "ireland-sticker", "t": 100, "box": [0.24, 0.24, 0.34, 0.7], "caption": "The yellow warning sticker on a wooden pole.", "quiz": true, "also": ["GB"], "avoid": ["FI", "GR", "LV", "NO", "RO", "SE", "SI"], "place": {"pano": "RhOJxMOjQyf4jCvpqzuXCg", "lat": 53.431023, "lng": -6.797028, "heading": 37, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "france",
+   "title": "France",
+   "countries": ["FR"],
+   "t": [118, 211],
+   "tell": "A blue sticker means France. Nobody else has it.",
+   "points": [
+    "France has a good mix. There are wooden poles, but most are concrete.",
+    "The most common one is the sectioned pole, also called a waffle pole. The sections are short and run all the way up.",
+    "Poles often have a small blue sticker, most of all the wooden ones. France is the only country that does this, so it is a free round.",
+    "There is also a solid block of concrete, which he calls an ugly pole.",
+    "French poles often have metal brackets wrapped around them. Few countries in Europe do that as often. Belgium is another.",
+    "One top is mostly found in France. He hasn't seen it in many other countries.",
+    "The other French top looks like the bar of a lat pull-down machine. You see it in many French-speaking countries too, such as Senegal and probably Madagascar."
+   ],
+   "trick": "Blue sticker, les Bleus.",
+   "lookalikes": [
+    {"code": "BE", "how": "Shares the brackets and the top. Look for a square pole with a line of dots."},
+    {"code": "ES", "how": "Shares the sectioned pole and the top, but never has the blue sticker."},
+    {"code": "PT", "how": "Its sections are taller, with a round hole in them."}
+   ],
+   "extra": [
+    "Plonk It confirms the blue mark. It is really a small plate, and it sits on almost all wooden and metal poles, but less often on the sectioned ones.",
+    "His document also lists a hollow concrete pole, a sectioned one with round holes and a holey pole for France. They are rarer."
+   ],
+   "pics": [
+    {"id": "france-brackets", "t": 128, "box": [0.34, 0.17, 0.28, 0.76], "caption": "A sectioned pole with metal brackets around it.", "quiz": true, "avoid": ["BE", "BG", "CZ", "ES", "PT", "RS", "SK"], "place": {"pano": "AgIWYNNplNKxN96wlm0Rgw", "lat": 49.229497, "lng": 3.456172, "heading": 270, "pitch": 6}},
+    {"id": "france-blue", "t": 148, "box": [0.28, 0.11, 0.24, 0.82], "caption": "A wooden pole with the blue sticker.", "quiz": true, "place": {"pano": "AfLsvkxD7LpSLLg9inCZrQ", "lat": 49.745336, "lng": 2.65096, "heading": 0, "pitch": 2}},
+    {"id": "france-blue-close", "t": 144, "box": [0.28, 0.11, 0.22, 0.8], "caption": "The blue sticker from closer by.", "quiz": true, "place": {"pano": "AfLsvkxD7LpSLLg9inCZrQ", "lat": 49.745336, "lng": 2.65096, "heading": 0, "pitch": 2}},
+    {"id": "france-block", "t": 164, "box": [0.33, 0.11, 0.3, 0.72], "caption": "The solid block of concrete.", "quiz": true, "avoid": ["BE", "EE", "ES", "LT", "PT", "RU", "UA"], "place": {"pano": "DNXb3yez4DV_m7bcrba-tA", "lat": 49.746667, "lng": 2.645531, "heading": 222, "pitch": 15}},
+    {"id": "france-block-street", "t": 160, "box": [0.33, 0.11, 0.3, 0.78], "caption": "The same block, with the wires on top.", "place": {"pano": "DNXb3yez4DV_m7bcrba-tA", "lat": 49.746667, "lng": 2.645531, "heading": 222, "pitch": 15}},
+    {"id": "france-top", "t": 180, "box": [0.36, 0.2, 0.28, 0.72], "caption": "The top that is mostly French.", "quiz": true, "avoid": ["BE", "ES"], "place": {"pano": "mIoiJkKk3b8_eX7sMzrMlw", "lat": 43.501175, "lng": -0.494246, "heading": 87, "pitch": 9}},
+    {"id": "france-pull-down", "t": 200, "box": [0.3, 0.28, 0.32, 0.62], "caption": "The pull-down bar: the French top that you see in other countries too.", "quiz": true, "also": ["BE", "ES"], "place": {"pano": "FfxZXPLTQdYtzvvwGWyMmQ", "lat": 43.489826, "lng": -0.61154, "heading": 72, "pitch": 9}}
+   ]
+  },
+  {
+   "id": "belgium",
+   "title": "Belgium",
+   "countries": ["BE"],
+   "t": [211, 260],
+   "tell": "Square concrete with a line of dots all the way up.",
+   "points": [
+    "The first pole is square, concrete, and has small dots all the way up. It looks like a pole from Thailand.",
+    "The second one has short holes that go right through. He calls it a holey pole, and it is rounder than holey poles elsewhere in Europe.",
+    "You can see that second one in France too, but it may be more common in Belgium.",
+    "Together these two are probably most of the poles in Belgium.",
+    "The French pull-down top is here too. It can look a little different, because it has many variations.",
+    "His examples come from Wallonia, the French-speaking south."
+   ],
+   "trick": "Dots like the holes in a waffle iron, going up.",
+   "lookalikes": [
+    {"code": "FR", "how": "Has the round holes and the top as well. The square pole with dots says Belgium."},
+    {"code": "PL", "how": "Its holes stop before the top and the bottom."},
+    {"code": "HU", "how": "Thinner, with long holes that go into the ground."}
+   ],
+   "extra": [
+    "Plonk It agrees: the square one with tiny holes is the most common, and it often has small metal bands around it. The one with oval holes comes second."
+   ],
+   "pics": [
+    {"id": "belgium-dots", "t": 220, "box": [0.36, 0.11, 0.26, 0.84], "caption": "Square, with dots all the way up.", "quiz": true, "avoid": ["FR"], "place": {"pano": "chzX1-eOlVAFSh8nCnCb_A", "lat": 50.695528, "lng": 3.471364, "heading": 349, "pitch": 12}},
+    {"id": "belgium-dots-road", "t": 216, "box": [0.32, 0.2, 0.32, 0.74], "caption": "The same pole along the road.", "quiz": true, "avoid": ["ES", "FR", "PT"], "place": {"pano": "chzX1-eOlVAFSh8nCnCb_A", "lat": 50.695528, "lng": 3.471364, "heading": 349, "pitch": 12}},
+    {"id": "belgium-holes", "t": 232, "box": [0.36, 0.13, 0.28, 0.82], "caption": "The rounder pole with short holes.", "quiz": true, "also": ["FR"], "avoid": ["HU", "PL", "PT", "RO"], "place": {"pano": "8eveTHXuLRDypza9qtJKtA", "lat": 50.696766, "lng": 3.472827, "heading": 233, "pitch": 4}},
+    {"id": "belgium-holes-top", "t": 236, "box": [0.33, 0.13, 0.32, 0.8], "caption": "The holes run up to the top.", "quiz": true, "also": ["FR"], "avoid": ["HU", "PL", "PT", "RO"], "place": {"pano": "8eveTHXuLRDypza9qtJKtA", "lat": 50.696766, "lng": 3.472827, "heading": 233, "pitch": 4}},
+    {"id": "belgium-top", "t": 260, "box": [0.3, 0.28, 0.32, 0.6], "caption": "The French top, here in Belgium.", "place": {"pano": "Cmjmv2HoQQ9t1jwQFtSnpA", "lat": 51.08413, "lng": 3.060581, "heading": 113, "pitch": 1}}
+   ]
+  },
+  {
+   "id": "spain",
+   "title": "Spain",
+   "countries": ["ES"],
+   "t": [260, 311],
+   "tell": "The French top on a sectioned concrete pole. It may be more common here than in France.",
+   "points": [
+    "Spain uses the same top as France. He calls it French because so many former French colonies have it, but it is probably most common in Spain.",
+    "It usually sits on a sectioned concrete pole.",
+    "He could not find a real difference between the Spanish and the French sectioned pole.",
+    "Big metal mesh poles are quite common, often in the distance. Spain likes them more than most countries."
+   ],
+   "trick": "Don't trust the name: the French top speaks Spanish most of the time.",
+   "lookalikes": [
+    {"code": "FR", "how": "The same pole and top. A blue sticker decides it."},
+    {"code": "PT", "how": "Taller sections with a see-through hole."},
+    {"code": "IT", "how": "Big mesh poles too, but its small poles are round."}
+   ],
+   "extra": [
+    "From Plonk It: a mesh pole with rectangles instead of triangles points to the southern half of Spain, most of all Murcia and the south of Alicante."
+   ],
+   "pics": [
+    {"id": "spain-top", "t": 264, "box": [0.3, 0.28, 0.32, 0.6], "caption": "The French top on a Spanish pole.", "quiz": true, "also": ["FR", "BE"], "place": {"pano": "LDjmQy_w71K7in_9Hkzc5Q", "lat": 41.741985, "lng": -4.349225, "heading": 85, "pitch": 4}},
+    {"id": "spain-sections", "t": 288, "box": [0.28, 0.17, 0.32, 0.74], "caption": "The sectioned concrete pole.", "quiz": true, "also": ["FR"], "avoid": ["BE", "BG", "PT"], "place": {"pano": "Kduely60uqSkWINLVjP2dA", "lat": 42.041358, "lng": -0.375373, "heading": 289, "pitch": 0}},
+    {"id": "spain-mesh", "t": 300, "box": [0.38, 0.2, 0.3, 0.5], "caption": "A big metal mesh pole in the distance.", "place": {"pano": "WnrxqR0dwcLcgRo7qOi_YA", "lat": 42.002342, "lng": -1.213805, "heading": 245, "pitch": 3}}
+   ]
+  },
+  {
+   "id": "portugal",
+   "title": "Portugal",
+   "countries": ["PT"],
+   "t": [311, 366],
+   "tell": "Sections with a round hole in them, like in Brazil.",
+   "points": [
+    "Portugal has very similar poles to Brazil, which is no surprise.",
+    "The most common one is thick. It has sections, and inside each section a round hole.",
+    "The second one is built the same way, but it is much thinner and the holes are smaller.",
+    "The third is a standard wooden pole.",
+    "From what he looked at, these three are nearly all of Portugal. There will be exceptions.",
+    "Very rarely you meet the thick one in France or Belgium. He recently had both, so don't bet everything on it."
+   ],
+   "trick": "Portugal and Brazil share a language and a pole.",
+   "lookalikes": [
+    {"code": "ES", "how": "Short sections, without the see-through hole."},
+    {"code": "FR", "how": "Short sections that run all the way up."},
+    {"code": "BG", "how": "Has a sectioned pole now and then, but it is rare."}
+   ],
+   "extra": ["Plonk It says the same: very tall steps, often with a small see-through hole. In Spain and France the steps are short."],
+   "pics": [
+    {"id": "portugal-thick", "t": 320, "box": [0.32, 0.11, 0.26, 0.84], "caption": "The thick one: sections with round holes.", "quiz": true, "avoid": ["BE", "ES", "FR"], "place": {"pano": "tChvqZ3GzyJPWgqABos4Ig", "lat": 41.027367, "lng": -8.4518, "heading": 208, "pitch": 8}},
+    {"id": "portugal-road", "t": 324, "box": [0.32, 0.12, 0.3, 0.84], "caption": "The same pole from the road.", "quiz": true, "avoid": ["BE", "ES", "FR"], "place": {"pano": "tChvqZ3GzyJPWgqABos4Ig", "lat": 41.027367, "lng": -8.4518, "heading": 208, "pitch": 8}},
+    {"id": "portugal-thin", "t": 344, "box": [0.33, 0.12, 0.28, 0.8], "caption": "The thin one with small holes.", "quiz": true, "avoid": ["BE", "BG", "ES", "FR"], "place": {"pano": "Q7P8tTseFlIa-B9drD-RiA", "lat": 41.02788, "lng": -8.451202, "heading": 64, "pitch": 8}},
+    {"id": "portugal-wood", "t": 360, "box": [0.36, 0.11, 0.28, 0.82], "caption": "The standard wooden pole.", "place": {"pano": "8BretjkS-vxGU6-TvkS2_w", "lat": 41.028301, "lng": -8.450746, "heading": 326, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "italy",
+   "title": "Italy",
+   "countries": ["IT"],
+   "t": [366, 452],
+   "tell": "Few poles. The top has two brackets and six bulbs.",
+   "points": [
+    "Italy doesn't use many poles. He almost gave it another colour on his map.",
+    "The most common one is round concrete. He calls it the pole of the world, because it is the standard almost everywhere.",
+    "So a round pole can't give you Italy, except against Spain or Portugal, where it is rare.",
+    "Standalone wooden poles are quite common too.",
+    "What he calls the Italian top has a lower bracket and an upper bracket, with six bulbs.",
+    "You will meet that same top in North Macedonia, Serbia and Albania.",
+    "Big metal mesh poles are very common. That may be why there are so few poles near the towns."
+   ],
+   "trick": "Six bulbs on two shelves, like espresso cups.",
+   "lookalikes": [
+    {"code": "MK", "how": "Has the same top. Cyrillic settles it."},
+    {"code": "RS", "how": "Has the same top."},
+    {"code": "AL", "how": "Has the same top."}
+   ],
+   "extra": ["Plonk It adds that wooden poles in Italy often have a small white sticker."],
+   "pics": [
+    {"id": "italy-round", "t": 384, "box": [0.32, 0.2, 0.32, 0.74], "caption": "The round concrete pole.", "place": {"pano": "tyQOoHg2mXKp2NaLX7jPAA", "lat": 42.848281, "lng": 12.666948, "heading": 110, "pitch": 17}},
+    {"id": "italy-wood", "t": 408, "box": [0.36, 0.15, 0.3, 0.77], "caption": "A wooden pole on its own.", "place": {"pano": "tyQOoHg2mXKp2NaLX7jPAA", "lat": 42.848281, "lng": 12.666948, "heading": 296, "pitch": 9}},
+    {"id": "italy-top", "t": 416, "box": [0.22, 0.13, 0.42, 0.62], "caption": "The Italian top: two brackets and six bulbs.", "quiz": true, "also": ["MK", "RS", "AL"], "place": {"pano": "9y7xlfmW-lmErWLwbbQrZA", "lat": 42.849246, "lng": 12.666196, "heading": 275, "pitch": 22}},
+    {"id": "italy-top-road", "t": 424, "box": [0.3, 0.3, 0.34, 0.64], "caption": "The same top from the road.", "quiz": true, "also": ["MK", "RS", "AL"], "place": {"pano": "9y7xlfmW-lmErWLwbbQrZA", "lat": 42.849246, "lng": 12.666196, "heading": 275, "pitch": 22}},
+    {"id": "italy-mesh", "t": 440, "box": [0.32, 0.2, 0.32, 0.72], "caption": "A big metal mesh pole.", "place": {"pano": "Z6nSDAmvFcRsig8DdXfjnA", "lat": 44.833275, "lng": 10.56633, "heading": 151, "pitch": 10}}
+   ]
+  },
+  {
+   "id": "nordics",
+   "title": "Norway, Sweden and Finland",
+   "countries": ["NO", "SE", "FI"],
+   "t": [452, 494],
+   "tell": "Thin wooden poles standing on their own.",
+   "points": [
+    "Norway, Sweden and Finland all use thin wooden poles that stand alone.",
+    "Some lean against each other in an A. That is probably most common in Finland, then in Sweden, but all three have them.",
+    "None of these countries has many poles.",
+    "Denmark is not part of this: it hardly has any poles at all."
+   ],
+   "lookalikes": [
+    {"code": "LV", "how": "Also wood, but with a few big hooks that take turns left and right."},
+    {"code": "GB", "how": "Look for pegs and yellow stickers."},
+    {"code": "EE", "how": "Half of its poles are concrete."}
+   ],
+   "extra": [
+    "A small black metal cap on top is typical of the Nordic countries. Estonia has caps too. This and the next tip come from Plonk It.",
+    "The street lamp can tell the three apart. Norway: on the side with one thick bolt. Sweden: a bit below the top with two bolts. Finland: at the very top with two bolts."
+   ],
+   "pics": [
+    {"id": "norway-wood", "t": 460, "box": [0.3, 0.26, 0.28, 0.62], "caption": "Norway.", "quiz": true, "country": "NO", "avoid": ["EE", "GB", "GR", "HR", "IE", "LV", "SI"], "place": {"pano": "kbuFBCMKskg-Ygh09HgCrQ", "lat": 63.281708, "lng": 9.840314, "heading": 111, "pitch": 9}},
+    {"id": "sweden-wood", "t": 472, "box": [0.34, 0.16, 0.32, 0.7], "caption": "Sweden.", "quiz": true, "country": "SE", "avoid": ["EE", "GB", "GR", "HR", "IE", "LV", "SI"], "place": {"pano": "gjTj3KFGLsVwIfqTw1s98g", "lat": 63.092342, "lng": 17.016648, "heading": 79, "pitch": 7}},
+    {"id": "finland-aframe", "t": 484, "box": [0.27, 0.2, 0.3, 0.74], "caption": "Finland: two poles leaning into an A.", "quiz": true, "country": "FI", "avoid": ["EE", "HU", "LT", "LV", "SI"], "place": {"pano": "OpH_DeVR_7atQ4b7npYh5g", "lat": 62.942729, "lng": 29.322376, "heading": 293, "pitch": -1}}
+   ]
+  },
+  {
+   "id": "czechia",
+   "title": "Czechia",
+   "countries": ["CZ"],
+   "t": [494, 554],
+   "tell": "Two poles side by side that touch, or a top that floats above the pole.",
+   "points": [
+    "Czechia uses the round concrete pole.",
+    "In Czechia and Slovakia it often has metal brackets around it. That helps against the other countries in the region.",
+    "The detached top is a good one to spot: three bulbs on a frame that stands above the pole.",
+    "That top is mostly Czech, Slovak and Albanian. You can see it from far away.",
+    "Two poles right next to each other, touching, for no clear reason: that is Czechia or Slovakia."
+   ],
+   "trick": "Once one country, still standing side by side: the double pole.",
+   "lookalikes": [{"code": "SK", "how": "Exactly the same poles."}, {"code": "AL", "how": "Has the detached top as well, but not the pairs."}],
+   "extra": [
+    "From Plonk It: a concrete pole with a trident whose two arms point up is rare, but only Czechia and Slovakia have it.",
+    "Plonk It also saw the detached top in Serbia and Romania now and then."
+   ],
+   "pics": [
+    {"id": "czechia-brackets", "t": 504, "box": [0.38, 0.11, 0.26, 0.76], "caption": "A round pole with metal brackets.", "quiz": true, "also": ["SK"], "avoid": ["AL", "BE", "BG", "FR", "IT", "MK", "RO", "RS"], "place": {"pano": "-xW8mUxZm6N5KJYXT-G6gw", "lat": 50.133724, "lng": 14.336313, "heading": 33, "pitch": 12}},
+    {"id": "czechia-round", "t": 496, "box": [0.34, 0.2, 0.3, 0.72], "caption": "The same pole along the street.", "place": {"pano": "-xW8mUxZm6N5KJYXT-G6gw", "lat": 50.133724, "lng": 14.336313, "heading": 33, "pitch": 12}},
+    {"id": "czechia-detached", "t": 516, "box": [0.3, 0.13, 0.3, 0.8], "caption": "The detached top with three bulbs.", "quiz": true, "also": ["SK", "AL"], "avoid": ["RO", "RS"], "place": {"pano": "EH66DhFogxksUDSjT-A7VA", "lat": 50.003172, "lng": 15.045855, "heading": 39, "pitch": 2}},
+    {"id": "czechia-double", "t": 540, "box": [0.36, 0.13, 0.28, 0.78], "caption": "Two poles that touch.", "quiz": true, "also": ["SK"], "place": {"pano": "zJxcH2V-exzsMtDJSG3GZw", "lat": 49.385086, "lng": 15.369955, "heading": 293, "pitch": 7}},
+    {"id": "czechia-double-close", "t": 544, "box": [0.36, 0.11, 0.28, 0.8], "caption": "The pair from closer by.", "quiz": true, "also": ["SK"], "place": {"pano": "zJxcH2V-exzsMtDJSG3GZw", "lat": 49.385086, "lng": 15.369955, "heading": 293, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "slovakia",
+   "title": "Slovakia",
+   "countries": ["SK"],
+   "t": [554, 575],
+   "tell": "The same poles as Czechia. Wood may be a little more common.",
+   "points": [
+    "These are the exact same clues as in Czechia. The two are famously hard to tell apart.",
+    "He thinks Slovakia uses slightly more wooden poles, but calls that a guess and asks for corrections."
+   ],
+   "lookalikes": [{"code": "CZ", "how": "The same poles, with a little less wood."}],
+   "extra": [
+    "Plonk It agrees that wooden poles, and the white concrete supports under them, are somewhat more common in Slovakia.",
+    "Also from Plonk It: yellow circles painted on concrete poles, usually with a number inside, point to the Nitra and Trnava regions."
+   ],
+   "pics": [
+    {"id": "slovakia-round", "t": 556, "box": [0.34, 0.15, 0.3, 0.74], "caption": "The round pole.", "place": {"pano": "OfOZBVl-LeR3cwvGNByCqw", "lat": 48.564055, "lng": 19.14557, "heading": 44, "pitch": 8}},
+    {"id": "slovakia-detached", "t": 558, "box": [0.36, 0.2, 0.3, 0.68], "caption": "The detached top.", "quiz": true, "also": ["CZ", "AL"], "avoid": ["RO", "RS"], "place": {"pano": "uWlmwiEFKjaRWUvhn5Zhjw", "lat": 48.459913, "lng": 19.716954, "heading": 291, "pitch": 7}},
+    {"id": "slovakia-double", "t": 560, "box": [0.36, 0.11, 0.28, 0.84], "caption": "Two poles that touch.", "quiz": true, "also": ["CZ"], "place": {"pano": "6XfahMqMnaL6lphEJElOLA", "lat": 48.385741, "lng": 20.031132, "heading": 302, "pitch": 7}},
+    {"id": "slovakia-wood", "t": 568, "box": [0.36, 0.1, 0.3, 0.82], "caption": "A wooden pole.", "place": {"pano": "iVIzoQYfZyJtaBVTuvvlXw", "lat": 48.565142, "lng": 19.14784, "heading": 69, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "hungary",
+   "title": "Hungary",
+   "countries": ["HU"],
+   "t": [575, 628],
+   "tell": "Thin, with holes that run into the ground.",
+   "points": [
+    "Hungarian poles have holes all the way down. The last hole disappears into the ground.",
+    "That is the difference with Poland, where the pole is solid at the top and at the bottom.",
+    "There is a thicker version that you can look right through. That one is probably more common in Romania.",
+    "There are quite some wooden poles, often in an A, sometimes standing alone.",
+    "He often sees a very short street light on the pole, but isn't sure how reliable that is."
+   ],
+   "trick": "Hungry poles: the holes eat their way into the ground.",
+   "lookalikes": [
+    {"code": "PL", "how": "The holes stop above the ground."},
+    {"code": "RO", "how": "Usually the thick version, often with yellow paint."},
+    {"code": "BE", "how": "Rounder, with short holes."}
+   ],
+   "extra": ["Plonk It describes the Hungarian holes as fairly thin. In Romania they are either much wider or much taller."],
+   "pics": [
+    {"id": "hungary-thin", "t": 580, "box": [0.33, 0.11, 0.3, 0.74], "caption": "The thin holey pole.", "place": {"pano": "F3Kh78ydSRgmEyxE3UbU4g", "lat": 47.482187, "lng": 20.000708, "heading": 69, "pitch": 9}},
+    {"id": "hungary-thin-base", "t": 584, "box": [0.38, 0.1, 0.2, 0.78], "caption": "The holes go into the ground.", "quiz": true, "avoid": ["BE", "FR", "PT", "RO"], "place": {"pano": "F3Kh78ydSRgmEyxE3UbU4g", "lat": 47.482187, "lng": 20.000708, "heading": 69, "pitch": 9}},
+    {"id": "hungary-thick", "t": 608, "box": [0.35, 0.11, 0.26, 0.85], "caption": "The thicker version.", "quiz": true, "also": ["RO"], "avoid": ["BE", "FR", "PT"], "place": {"pano": "EDsbiKmZ87Y0AuICp_DOkA", "lat": 47.480709, "lng": 19.997423, "heading": 90, "pitch": 7}},
+    {"id": "hungary-thick-side", "t": 612, "box": [0.4, 0.11, 0.24, 0.8], "caption": "From the side you can look right through it.", "place": {"pano": "EDsbiKmZ87Y0AuICp_DOkA", "lat": 47.480709, "lng": 19.997423, "heading": 90, "pitch": 7}},
+    {"id": "hungary-thick-road", "t": 600, "box": [0.32, 0.13, 0.28, 0.82], "caption": "The thick pole in the street.", "quiz": true, "also": ["RO"], "avoid": ["BE", "FR", "PL", "PT"], "place": {"pano": "EDsbiKmZ87Y0AuICp_DOkA", "lat": 47.480709, "lng": 19.997423, "heading": 90, "pitch": 7}},
+    {"id": "hungary-aframe", "t": 620, "box": [0.36, 0.15, 0.32, 0.8], "caption": "Wooden poles in an A.", "place": {"pano": "SHGlLk-nJ9KG-sdaUirdcg", "lat": 47.480922, "lng": 19.997905, "heading": 263, "pitch": 10}},
+    {"id": "hungary-light", "t": 624, "box": [0.38, 0.11, 0.34, 0.82], "caption": "The short street light."}
+   ]
+  },
+  {
+   "id": "russia",
+   "title": "Russia",
+   "countries": ["RU"],
+   "t": [628, 667],
+   "tell": "Square concrete with a metal bar on top.",
+   "points": [
+    "Russia almost always uses square concrete poles.",
+    "There is normally a metal bar at the top.",
+    "Round ones exist and he sees them now and then, but square is the one to know."
+   ],
+   "trick": "Red Square, square poles.",
+   "lookalikes": [
+    {"code": "UA", "how": "The same poles, with round ones a bit more often."},
+    {"code": "LT", "how": "Square too, but with many tiny bulbs on top."},
+    {"code": "EE", "how": "Square mixed with wood."}
+   ],
+   "extra": ["Plonk It adds that poles often stand in a concrete support block, and that striped black and white guards around poles are common along highways."],
+   "pics": [
+    {"id": "russia-square", "t": 636, "box": [0.34, 0.2, 0.3, 0.76], "caption": "Square concrete poles in a field.", "quiz": true, "also": ["UA"], "avoid": ["EE", "LT", "LV"], "place": {"pano": "K6mWoBYEfOUaf5ClCsLQ_w", "lat": 55.92285, "lng": 49.053198, "heading": 133, "pitch": 4}},
+    {"id": "russia-square-close", "t": 648, "box": [0.4, 0.1, 0.22, 0.85], "caption": "One from closer by.", "quiz": true, "also": ["UA"], "avoid": ["BE", "EE", "FR", "LT", "LV"], "place": {"pano": "K6mWoBYEfOUaf5ClCsLQ_w", "lat": 55.92285, "lng": 49.053198, "heading": 133, "pitch": 4}},
+    {"id": "russia-round", "t": 660, "box": [0.3, 0.1, 0.32, 0.82], "caption": "A round one.", "place": {"pano": "8CLoIAMZYE8Uv0Vzr0LnPw", "lat": 54.028037, "lng": 51.896027, "heading": 206, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "estonia",
+   "title": "Estonia",
+   "countries": ["EE"],
+   "t": [667, 710],
+   "tell": "Square concrete and wood, about half and half, and a lot of A shapes.",
+   "points": [
+    "The concrete pole is square, like in Russia, often with supports at the bottom.",
+    "Wood and concrete are an even mix, maybe with slightly more concrete.",
+    "Poles that lean into an A are exceptionally common in all three Baltic countries. He guesses at least half of the poles.",
+    "Estonia has them in concrete and in wood."
+   ],
+   "trick": "A for the Baltic alphabet: poles that lean into an A.",
+   "lookalikes": [
+    {"code": "LV", "how": "Mostly wood, with hooks that take turns."},
+    {"code": "LT", "how": "Mostly concrete, with many tiny bulbs."},
+    {"code": "RU", "how": "Square concrete without so many A shapes."}
+   ],
+   "extra": [
+    "Plonk It sees it slightly differently: round wooden poles are the most common, with a fair amount of square concrete. Most wooden poles have a small metal cap."
+   ],
+   "pics": [
+    {"id": "estonia-square", "t": 672, "box": [0.4, 0.11, 0.24, 0.75], "caption": "A square concrete pole.", "place": {"pano": "PxJMb26-BWkCj9pnz1dUyQ", "lat": 58.963857, "lng": 25.687692, "heading": 171, "pitch": 7}},
+    {"id": "estonia-wood", "t": 680, "box": [0.3, 0.15, 0.32, 0.76], "caption": "A wooden pole.", "place": {"pano": "QAkTqU3TstarSUHOQ4j2vw", "lat": 59.127731, "lng": 25.204577, "heading": 301, "pitch": 16}},
+    {"id": "estonia-aframe", "t": 696, "box": [0.42, 0.1, 0.28, 0.82], "caption": "A wooden A.", "quiz": true, "also": ["LV"], "avoid": ["FI", "HU", "LT", "NO", "SE"], "place": {"pano": "I3dmGKT9o6PBvH1BUL-MOA", "lat": 59.128274, "lng": 25.204379, "heading": 198, "pitch": 9}},
+    {"id": "estonia-concrete-aframe", "t": 692, "box": [0.12, 0.22, 0.26, 0.6], "caption": "A concrete A.", "quiz": true, "also": ["LT"], "avoid": ["LV", "RU", "UA"], "place": {"pano": "I3dmGKT9o6PBvH1BUL-MOA", "lat": 59.128274, "lng": 25.204379, "heading": 198, "pitch": 9}}
+   ]
+  },
+  {
+   "id": "latvia",
+   "title": "Latvia",
+   "countries": ["LV"],
+   "t": [710, 752],
+   "tell": "Wood with a few big hooks that take turns left and right.",
+   "points": [
+    "Latvia is the odd one out: a former Soviet country that mostly uses wooden poles.",
+    "The top has three or four hooks that alternate between left and right.",
+    "Other countries have alternating hooks too, but in Latvia they sit far apart.",
+    "You find them all over Latvia, and only rarely in Estonia or Lithuania. So be a little careful.",
+    "There are standard wooden A shapes as well."
+   ],
+   "trick": "L for left: left, right, left up the pole.",
+   "lookalikes": [
+    {"code": "EE", "how": "Half concrete, and the hooks are rare."},
+    {"code": "LT", "how": "Concrete with many small bulbs."},
+    {"code": "BG", "how": "Alternating hooks on concrete, and they look different."},
+    {"code": "ME", "how": "Has similar hooks now and then."}
+   ],
+   "extra": ["Plonk It calls the same hook shape the thing to look for in Latvia."],
+   "pics": [
+    {"id": "latvia-hooks", "t": 720, "box": [0.33, 0.2, 0.26, 0.7], "caption": "Three hooks: left, right, left.", "quiz": true, "avoid": ["BG", "EE", "HR", "LT", "ME"], "place": {"pano": "XGFj1eQni9yWT1MAlVq91A", "lat": 57.015931, "lng": 24.99362, "heading": 42, "pitch": 3}},
+    {"id": "latvia-hooks-2", "t": 732, "box": [0.33, 0.22, 0.26, 0.7], "caption": "Another one along the road.", "quiz": true, "avoid": ["BG", "EE", "HR", "LT", "ME"], "place": {"pano": "XGFj1eQni9yWT1MAlVq91A", "lat": 57.015931, "lng": 24.99362, "heading": 42, "pitch": 3}},
+    {"id": "latvia-aframe", "t": 744, "box": [0.36, 0.18, 0.26, 0.74], "caption": "A wooden A.", "quiz": true, "also": ["EE"], "avoid": ["FI", "HU", "LT", "NO", "SE"], "place": {"pano": "RL0u3KYm_rqFUaZQ_Ib50Q", "lat": 56.85289, "lng": 25.336353, "heading": 350, "pitch": 3}}
+   ]
+  },
+  {
+   "id": "lithuania",
+   "title": "Lithuania",
+   "countries": ["LT"],
+   "t": [752, 798],
+   "tell": "Square concrete with a crowd of tiny bulbs on top.",
+   "points": [
+    "Lithuania uses the same square concrete style as Estonia and Russia.",
+    "The difference is at the top: very small bulbs, and many of them.",
+    "Concrete A shapes are common. He shows a crossing full of them.",
+    "On top of those there is often a metal attachment. That is quite common in Lithuania, though others can have it."
+   ],
+   "trick": "Lithuania, little lights.",
+   "lookalikes": [{"code": "EE", "how": "Mixed with wood, and fewer bulbs."}, {"code": "RU", "how": "A simple metal bar on top."}, {"code": "LV", "how": "Wood."}],
+   "extra": ["Plonk It adds that metal number tags on poles are mostly found in the east of Lithuania."],
+   "pics": [
+    {"id": "lithuania-bulbs", "t": 768, "box": [0.32, 0.2, 0.32, 0.74], "caption": "Many small bulbs at the top.", "quiz": true, "avoid": ["EE", "LV", "RU", "UA"], "place": {"pano": "rZSh2LSjRGkMTjiP4jctyw", "lat": 55.446157, "lng": 23.741521, "heading": 150, "pitch": 15}},
+    {"id": "lithuania-bulbs-house", "t": 760, "box": [0.32, 0.18, 0.3, 0.76], "caption": "Another pole with the small bulbs.", "quiz": true, "avoid": ["EE", "LV", "RU", "UA"], "place": {"pano": "rZSh2LSjRGkMTjiP4jctyw", "lat": 55.446157, "lng": 23.741521, "heading": 150, "pitch": 15}},
+    {"id": "lithuania-aframes", "t": 776, "box": [0.2, 0.2, 0.6, 0.74], "caption": "A crossing full of concrete A shapes.", "quiz": true, "also": ["EE"], "avoid": ["LV", "RU", "UA"], "place": {"pano": "TzCJ5OO-u196vQV7JpM7IA", "lat": 55.535406, "lng": 24.11241, "heading": 278, "pitch": 8}},
+    {"id": "lithuania-metal-top", "t": 784, "box": [0.35, 0.11, 0.44, 0.85], "caption": "The metal attachment on top of a concrete A.", "quiz": true, "avoid": ["EE", "LV", "RU", "UA"], "place": {"pano": "NEE1CkZWBsFYjX3Q-fLIlg", "lat": 55.449998, "lng": 23.742044, "heading": 99, "pitch": 20}},
+    {"id": "lithuania-field", "t": 796, "box": [0.34, 0.34, 0.26, 0.6], "caption": "The small bulbs again, in a field."}
+   ]
+  },
+  {
+   "id": "ukraine",
+   "title": "Ukraine",
+   "countries": ["UA"],
+   "t": [798, 821],
+   "tell": "The same as Russia, often with a white painted bottom.",
+   "points": [
+    "He calls the poles exactly the same as in Russia: square concrete.",
+    "Round ones turn up a bit more often than in Russia.",
+    "In the former Soviet countries the bottom of the pole is often painted white. Ukraine is a country where you will see that a lot."
+   ],
+   "lookalikes": [{"code": "RU", "how": "The same poles, with fewer round ones."}, {"code": "RO", "how": "White bottoms too, but holey poles."}],
+   "extra": ["Plonk It adds a rare one: poles with a red band only stand in and around the city of Kryvyi Rih."],
+   "pics": [
+    {"id": "ukraine-square", "t": 800, "box": [0.36, 0.11, 0.28, 0.82], "caption": "A square concrete pole.", "quiz": true, "also": ["RU"], "avoid": ["EE", "LT", "LV"], "place": {"pano": "7CpiSIS_tXBTx_y7cC7slA", "lat": 48.031986, "lng": 37.762018, "heading": 335, "pitch": 16}},
+    {"id": "ukraine-round", "t": 808, "box": [0.36, 0.1, 0.26, 0.86], "caption": "A round one.", "place": {"pano": "VTt9lJnDd2-aFK-JfF0JiA", "lat": 48.437036, "lng": 22.69906, "heading": 307, "pitch": 8}},
+    {"id": "ukraine-white", "t": 816, "box": [0.32, 0.1, 0.28, 0.8], "caption": "The bottom painted white.", "quiz": true, "avoid": ["AL", "BG", "EE", "LT", "LV", "ME", "MK", "RO", "RU"], "place": {"pano": "VTt9lJnDd2-aFK-JfF0JiA", "lat": 48.437036, "lng": 22.69906, "heading": 307, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "poland",
+   "title": "Poland",
+   "countries": ["PL"],
+   "t": [821, 843],
+   "tell": "Holes in the middle only. The top and the bottom are solid.",
+   "points": [
+    "Polish poles have holes too, but they never reach the top or the bottom, as far as he knows.",
+    "Seeing that gap in another country would be very rare, so it is a very good way to get Poland."
+   ],
+   "trick": "Poland keeps its feet dry: no holes near the ground.",
+   "lookalikes": [{"code": "HU", "how": "The holes go into the ground."}, {"code": "RO", "how": "The holes go into the ground, and the pole is thicker."}],
+   "extra": [
+    "Plonk It is a bit more careful: the holes often stop before the bottom.",
+    "Also from Plonk It: yellow markings on poles are mostly found in the west and the south, black ones mostly in the southeast and parts of the north."
+   ],
+   "pics": [
+    {"id": "poland-holes", "t": 832, "box": [0.34, 0.12, 0.26, 0.82], "caption": "Solid at the bottom, holes in the middle.", "quiz": true, "place": {"pano": "syMucjcKpln9ayOJA8Udpg", "lat": 52.54243, "lng": 18.834301, "heading": 72, "pitch": 11}},
+    {"id": "poland-holes-road", "t": 828, "box": [0.36, 0.16, 0.26, 0.78], "caption": "The same pole along the road.", "quiz": true, "avoid": ["BE", "FR"], "place": {"pano": "syMucjcKpln9ayOJA8Udpg", "lat": 52.54243, "lng": 18.834301, "heading": 72, "pitch": 11}}
+   ]
+  },
+  {
+   "id": "romania",
+   "title": "Romania",
+   "countries": ["RO"],
+   "t": [843, 904],
+   "tell": "Thick holey poles, often with yellow paint or a yellow sticker.",
+   "points": [
+    "Romania uses the thick holey pole more than Hungary does. The two countries are still hard to tell apart.",
+    "There is often yellow paint or a yellow sticker on the side of the pole. Others have it too, but it is most common here.",
+    "The thin version exists as well. Its holes also go down to the ground, so you know it isn't Poland.",
+    "In cities the standard round pole without holes is common, mixed with holey ones.",
+    "In the countryside you more often see holey poles only.",
+    "Romania paints the bottom of many poles white, and of trees too."
+   ],
+   "trick": "A thick pole in a yellow shirt, like the Romanian football team.",
+   "lookalikes": [
+    {"code": "HU", "how": "Thinner on average, without the yellow."},
+    {"code": "PL", "how": "The holes stop above the ground."},
+    {"code": "BG", "how": "Mostly plain round poles."}
+   ],
+   "extra": ["Plonk It confirms the sticker: an extremely large yellow one is specific to Romania."],
+   "pics": [
+    {"id": "romania-thick", "t": 856, "box": [0.32, 0.1, 0.32, 0.86], "caption": "The thick holey pole.", "quiz": true, "also": ["HU"], "avoid": ["BE", "FR", "PT"], "place": {"pano": "--51QMwRMHfldhwKcMdFxQ", "lat": 46.716147, "lng": 23.63026, "heading": 131, "pitch": 9}},
+    {"id": "romania-sticker", "t": 860, "box": [0.38, 0.1, 0.24, 0.86], "caption": "Yellow on the side of the pole.", "quiz": true, "avoid": ["BG", "HU", "PL"], "place": {"pano": "--51QMwRMHfldhwKcMdFxQ", "lat": 46.716147, "lng": 23.63026, "heading": 131, "pitch": 9}},
+    {"id": "romania-thin", "t": 880, "box": [0.41, 0.17, 0.17, 0.66], "caption": "The thin version.", "quiz": true, "also": ["HU"], "avoid": ["BE", "FR", "PL", "PT"], "place": {"pano": "NM-n3GZQ-HVOCw4FBlB6RQ", "lat": 46.716082, "lng": 23.630911, "heading": 305, "pitch": 4}},
+    {"id": "romania-city", "t": 892, "box": [0.36, 0.13, 0.26, 0.8], "caption": "The round pole of the city.", "place": {"pano": "Qgjgt9BhPxrUYBS6312vZA", "lat": 46.782209, "lng": 23.630959, "heading": 61, "pitch": 10}}
+   ]
+  },
+  {
+   "id": "bulgaria",
+   "title": "Bulgaria",
+   "countries": ["BG"],
+   "t": [904, 975],
+   "tell": "Mostly plain round concrete. One top is only Bulgarian.",
+   "points": [
+    "The standard pole is round concrete, so poles help less here than elsewhere.",
+    "One pole is unique: concrete with alternating bulbs. They take turns like in Latvia, but look very different.",
+    "In the middle of towns you often see smaller metal mesh poles. Turkey, next door, uses a lot of these too, so don't mix them up.",
+    "A sectioned pole exists as well, but isn't common at all."
+   ],
+   "lookalikes": [
+    {"code": "LV", "how": "Alternating too, but on wood."},
+    {"code": "RS", "how": "Small mesh poles in towns as well."},
+    {"code": "RO", "how": "Look for holes and yellow paint."}
+   ],
+   "extra": [
+    "Plonk It confirms the unique top: three large insulators, shaped like hooks that point up, taking turns.",
+    "His document thanks a player called Trabota for that tip."
+   ],
+   "pics": [
+    {"id": "bulgaria-round", "t": 904, "box": [0.38, 0.11, 0.24, 0.82], "caption": "The round concrete pole.", "place": {"pano": "2QUG5IombYumzabJ5LKNwQ", "lat": 43.222414, "lng": 25.750909, "heading": 179, "pitch": 8}},
+    {"id": "bulgaria-hooks", "t": 928, "box": [0.4, 0.17, 0.26, 0.6], "caption": "The unique one: large alternating hooks on concrete.", "quiz": true, "avoid": ["HR", "LV", "ME"], "place": {"pano": "j8C3q8E4Y01z5-3Z11Fa-g", "lat": 43.152359, "lng": 26.149155, "heading": 319, "pitch": 6}},
+    {"id": "bulgaria-mesh", "t": 944, "box": [0.34, 0.11, 0.34, 0.82], "caption": "A small mesh pole in a town.", "place": {"pano": "Nmr-PXLCyKTdoyyR0VDNtQ", "lat": 43.059385, "lng": 26.675156, "heading": 297, "pitch": 12}},
+    {"id": "bulgaria-sections", "t": 968, "box": [0.36, 0.1, 0.24, 0.86], "caption": "The rare sectioned pole.", "place": {"pano": "PJWqZyK6Wx89_BZMGSLuOA", "lat": 43.060491, "lng": 26.67668, "heading": 246, "pitch": 5}}
+   ]
+  },
+  {
+   "id": "greece",
+   "title": "Greece",
+   "countries": ["GR"],
+   "t": [975, 1025],
+   "tell": "Very tall wooden poles in a strong brown.",
+   "points": [
+    "Greek poles are wooden and often remarkably tall. You see it all over the country.",
+    "Not every pole is that tall, so don't rely on it too much. But if you think \"that is a tall pole\", you may be in Greece.",
+    "They tend to have a strong brown colour."
+   ],
+   "trick": "Tall as a temple column.",
+   "lookalikes": [
+    {"code": "MK", "how": "Can be tall as well. Check the alphabet: both are not Latin, but they are different."},
+    {"code": "SI", "how": "Wood too, in a green alpine landscape."}
+   ],
+   "extra": ["From Plonk It: many Greek poles have five upright insulators, or a metal frame on top shaped a bit like a harp. Cyprus uses the same poles."],
+   "pics": [
+    {"id": "greece-tall", "t": 984, "box": [0.32, 0.14, 0.28, 0.78], "caption": "A very tall wooden pole.", "quiz": true, "avoid": ["BG", "EE", "FI", "GB", "HR", "HU", "IE", "LV", "MK", "NO", "SE", "SI", "SK", "UA"], "place": {"pano": "C77V0uQZ5Oaj_MVaOmjfQg", "lat": 40.92883, "lng": 23.971102, "heading": 205, "pitch": 9}},
+    {"id": "greece-tall-2", "t": 996, "box": [0.32, 0.2, 0.28, 0.74], "caption": "The same pole from further back.", "quiz": true, "avoid": ["BG", "EE", "FI", "GB", "HR", "HU", "IE", "LV", "MK", "NO", "SE", "SI", "SK", "UA"], "place": {"pano": "C77V0uQZ5Oaj_MVaOmjfQg", "lat": 40.92883, "lng": 23.971102, "heading": 205, "pitch": 9}},
+    {"id": "greece-brown", "t": 1012, "box": [0.32, 0.24, 0.28, 0.68], "caption": "The strong brown colour.", "quiz": true, "avoid": ["BG", "EE", "FI", "GB", "HR", "HU", "IE", "LV", "MK", "NO", "SE", "SI", "SK", "UA"], "place": {"pano": "EvCT2_zg3VphzM51DP4weA", "lat": 40.928626, "lng": 23.970607, "heading": 0, "pitch": 0}}
+   ]
+  },
+  {
+   "id": "north-macedonia",
+   "title": "North Macedonia",
+   "countries": ["MK"],
+   "t": [1025, 1062],
+   "tell": "A mix of everything, so poles don't help much.",
+   "points": [
+    "Wooden poles here can be abnormally tall too, so height alone doesn't separate it from Greece.",
+    "The standard round concrete pole is quite common.",
+    "Metal mesh poles as well.",
+    "And the Italian top turns up here.",
+    "His conclusion: a mixed country, where you can't use poles that well."
+   ],
+   "lookalikes": [
+    {"code": "GR", "how": "Tall wood is more common there."},
+    {"code": "IT", "how": "The same top, in a country with few poles."},
+    {"code": "RS", "how": "The same top, with more metal mesh."}
+   ],
+   "pics": [
+    {"id": "macedonia-wood", "t": 1028, "box": [0.38, 0.22, 0.2, 0.7], "caption": "A tall wooden pole.", "place": {"pano": "TqtXHPJ8hUX_HvGFIAKUtw", "lat": 41.718709, "lng": 21.772981, "heading": 3, "pitch": 13}},
+    {"id": "macedonia-round", "t": 1040, "box": [0.36, 0.28, 0.24, 0.56], "caption": "The round concrete pole.", "place": {"pano": "JS-XdOG6ZTkA1y6_Tc_PpQ", "lat": 41.719043, "lng": 21.772883, "heading": 114, "pitch": 7}},
+    {"id": "macedonia-mesh", "t": 1048, "box": [0.42, 0.28, 0.24, 0.6], "caption": "Metal mesh.", "place": {"pano": "ONOjRFhUNYfWYODqrcuyxQ", "lat": 41.719307, "lng": 21.772945, "heading": 52, "pitch": 13}},
+    {"id": "macedonia-italian", "t": 1060, "box": [0.34, 0.3, 0.28, 0.58], "caption": "The Italian top with its two brackets.", "quiz": true, "also": ["IT", "RS", "AL"], "place": {"pano": "e_jo65V8jCLiXfCPUgIRtw", "lat": 41.78071, "lng": 21.90358, "heading": 187, "pitch": 2}}
+   ]
+  },
+  {
+   "id": "albania",
+   "title": "Albania",
+   "countries": ["AL"],
+   "t": [1062, 1099],
+   "tell": "The Czech floating top, far from Czechia.",
+   "points": [
+    "The standard round concrete pole is probably the main one.",
+    "Standalone wooden poles are decently common.",
+    "There is an odd standalone metal pole. He saw it quite a few times and isn't sure whether it is only Albanian.",
+    "Albania shares the detached metal top with Czechia and Slovakia. You can spot it from a distance."
+   ],
+   "lookalikes": [
+    {"code": "CZ", "how": "The same top, in a very different landscape."},
+    {"code": "ME", "how": "Thinner poles, without that top."},
+    {"code": "IT", "how": "Shares the top with two brackets."}
+   ],
+   "extra": ["From Plonk It: if you doubt between Albania and Montenegro and see the detached top, guess Albania."],
+   "pics": [
+    {"id": "albania-round", "t": 1064, "box": [0.38, 0.1, 0.26, 0.86], "caption": "The round concrete pole.", "place": {"pano": "XV0t6k3PqlOGua46QqZu8w", "lat": 41.362085, "lng": 19.832846, "heading": 295, "pitch": 17}},
+    {"id": "albania-wood", "t": 1072, "box": [0.38, 0.3, 0.22, 0.6], "caption": "A wooden pole.", "place": {"pano": "j33mbP-hf1txofjKhJS09A", "lat": 41.275518, "lng": 19.852544, "heading": 11, "pitch": 3}},
+    {"id": "albania-metal", "t": 1080, "box": [0.3, 0.12, 0.3, 0.8], "caption": "The odd metal pole.", "quiz": true, "avoid": ["BG", "ES", "IT", "ME", "MK", "RS"], "place": {"pano": "RDD0oV0lJ8K1VpDyjLK69w", "lat": 41.361418, "lng": 19.831483, "heading": 273, "pitch": -4}},
+    {"id": "albania-detached", "t": 1092, "box": [0.27, 0.13, 0.3, 0.74], "caption": "The detached top.", "quiz": true, "also": ["CZ", "SK"], "avoid": ["RO", "RS"], "place": {"pano": "Orw_x5Nns3QAs82mBRNwFg", "lat": 40.451331, "lng": 19.497234, "heading": 181, "pitch": 6}}
+   ]
+  },
+  {
+   "id": "montenegro",
+   "title": "Montenegro",
+   "countries": ["ME"],
+   "t": [1099, 1140],
+   "tell": "The standard pole, a little thinner.",
+   "points": [
+    "Montenegro uses the standard round pole, but he finds it a bit thinner than in the countries before.",
+    "Metal mesh poles turn up sometimes, and they are often rusty.",
+    "You can even see hooks that look like the Latvian ones.",
+    "So none of these tips is 100% certain. European borders are close together and the culture is shared."
+   ],
+   "lookalikes": [
+    {"code": "AL", "how": "Thicker poles, and the detached top."},
+    {"code": "LV", "how": "The same hooks, but on wood and everywhere."},
+    {"code": "HR", "how": "Also a bit thin."}
+   ],
+   "pics": [
+    {"id": "montenegro-round", "t": 1104, "box": [0.38, 0.15, 0.26, 0.76], "caption": "The round pole, a little thinner.", "place": {"pano": "YMY7ZIDPg9vHD8pySXKWrA", "lat": 42.455767, "lng": 19.236109, "heading": 351, "pitch": 11}},
+    {"id": "montenegro-mesh", "t": 1120, "box": [0.36, 0.25, 0.24, 0.62], "caption": "A rusty mesh pole.", "place": {"pano": "p-0vKrU8-cdCTqfULYPEag", "lat": 42.457515, "lng": 19.234028, "heading": 67, "pitch": 10}},
+    {"id": "montenegro-hooks", "t": 1128, "box": [0.36, 0.18, 0.26, 0.72], "caption": "Hooks that look Latvian."}
+   ]
+  },
+  {
+   "id": "croatia",
+   "title": "Croatia",
+   "countries": ["HR"],
+   "t": [1140, 1162],
+   "tell": "The standard pole again, maybe a bit thinner. Wood often has a support.",
+   "points": [
+    "Croatian poles also tend to be a bit thinner, but he is less sure about that than for Montenegro.",
+    "The round concrete pole is the standard.",
+    "Wooden poles often have a support that leans against them."
+   ],
+   "lookalikes": [
+    {"code": "SI", "how": "More wood, fewer poles."},
+    {"code": "RS", "how": "Thicker, with brackets and mesh."},
+    {"code": "ME", "how": "Thin round poles as well."}
+   ],
+   "extra": ["Plonk It adds that wooden poles in Croatia often have alternating hooks, a bit like in Latvia."],
+   "pics": [
+    {"id": "croatia-round", "t": 1148, "box": [0.36, 0.12, 0.3, 0.82], "caption": "The round concrete pole.", "place": {"pano": "x8yRW6qzD3or1JZ2QI6PuA", "lat": 45.580678, "lng": 17.953373, "heading": 74, "pitch": 16}},
+    {"id": "croatia-wood", "t": 1160, "box": [0.38, 0.1, 0.28, 0.6], "caption": "A wooden pole with a support.", "place": {"pano": "GtT7LrHnti0NybhhasPg1g", "lat": 45.667863, "lng": 17.826565, "heading": 185, "pitch": 6}}
+   ]
+  },
+  {
+   "id": "serbia",
+   "title": "Serbia",
+   "countries": ["RS"],
+   "t": [1162, 1218],
+   "tell": "Round concrete, plus more metal mesh than its neighbours.",
+   "points": [
+    "The standard round pole again. Metal brackets around it are fairly common.",
+    "Small metal mesh poles are quite common, most of all in northern towns. He calls that last part a guess.",
+    "He almost coloured Serbia as a mix of metal and concrete, but concrete is quite a bit more common.",
+    "The Italian top is here as well.",
+    "So are the large mesh poles."
+   ],
+   "lookalikes": [
+    {"code": "BG", "how": "Small mesh poles too."},
+    {"code": "MK", "how": "Shares the top and the mix."},
+    {"code": "HR", "how": "Thinner poles, less metal."}
+   ],
+   "pics": [
+    {"id": "serbia-round", "t": 1164, "box": [0.34, 0.12, 0.26, 0.82], "caption": "A round pole with brackets.", "place": {"pano": "Kn2N9179KmdVASbB_ek8Ag", "lat": 44.726, "lng": 20.50725, "heading": 299, "pitch": 4}},
+    {"id": "serbia-mesh", "t": 1172, "box": [0.37, 0.14, 0.26, 0.74], "caption": "A small mesh pole in a town.", "place": {"pano": "d_luxRLdckKRXk5VHwWW1w", "lat": 45.257309, "lng": 19.765669, "heading": 194, "pitch": 6}},
+    {"id": "serbia-italian", "t": 1208, "box": [0.3, 0.26, 0.32, 0.6], "caption": "The Italian top.", "quiz": true, "also": ["IT", "MK", "AL"], "place": {"pano": "aFptrtYefL11KWyd1C8kdg", "lat": 44.733678, "lng": 20.615475, "heading": 107, "pitch": 8}},
+    {"id": "serbia-pylon", "t": 1212, "box": [0.34, 0.32, 0.26, 0.48], "caption": "A large mesh pole.", "place": {"pano": "v948ddTwa-7QzppH4KqEJQ", "lat": 43.746781, "lng": 21.456369, "heading": 179, "pitch": 5}}
+   ]
+  },
+  {
+   "id": "slovenia",
+   "title": "Slovenia",
+   "countries": ["SI"],
+   "t": [1218, 1240],
+   "tell": "More wood than its neighbours, and few poles.",
+   "points": [
+    "Slovenia has the same standard pole, but wooden ones are more common.",
+    "That makes it the odd one out in this part of Europe.",
+    "It doesn't use many poles to begin with.",
+    "A wooden pole that looks eastern European: consider Slovenia, but don't trust it blindly."
+   ],
+   "lookalikes": [{"code": "HR", "how": "Mostly round concrete."}, {"code": "GR", "how": "Much taller wood, in a dry landscape."}],
+   "pics": [
+    {"id": "slovenia-round", "t": 1224, "box": [0.32, 0.2, 0.3, 0.66], "caption": "The round concrete pole.", "place": {"pano": "vpqYxeWx9PrQYuhhCzY3Ow", "lat": 45.947272, "lng": 14.818139, "heading": 132, "pitch": 19}},
+    {"id": "slovenia-wood", "t": 1228, "box": [0.28, 0.24, 0.3, 0.66], "caption": "A wooden pole.", "place": {"pano": "k8RmpJZ8mW-c2kuGLYO4-w", "lat": 45.953752, "lng": 14.737794, "heading": 240, "pitch": 9}}
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "The rest of Europe",
+   "countries": [],
+   "kind": "note",
+   "t": [1240, 1268],
+   "tell": "Part two covers the rest of the world.",
+   "points": ["That was Europe, by far the biggest continent in his document.", "He calls part two essential viewing. You will find it here as its own training."],
+   "extra": [
+    "The countries he skips, from Plonk It. Germany: a wide mix, and wooden poles often have a white rectangular sticker. Round concrete ones are almost only in the former East.",
+    "Austria: mostly round wooden poles. Luxembourg: the French top is the most common. Cyprus: tall dark wood, like Greece.",
+    "The Netherlands and Denmark have hardly any poles in the street. Seeing none for a long time is a clue too."
+   ],
+   "pics": []
+  }
+ ]
+}

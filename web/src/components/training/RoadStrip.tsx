@@ -1,13 +1,13 @@
 import { useEffect, useRef } from "react";
 import clsx from "clsx";
 import type { TrainingStep } from "../../lib/types";
-import { MiniPost } from "../MiniPost";
-import { MiniPole } from "../MiniPole";
+import { trainingInfo } from "../../lib/trainings";
+import { StopArt } from "../StopArt";
 
 /** Every stop of the training beside a road, in the order of the video. Seen ones light up. */
 export function RoadStrip({ training, steps, current, seen, onPick }: { training: string; steps: TrainingStep[]; current?: string; seen?: Set<string>; onPick: (id: string) => void }) {
   const box = useRef<HTMLDivElement>(null);
-  const poles = training === "poles";
+  const { art } = trainingInfo(training);
   // Keep the current stop in view without moving the page itself.
   useEffect(() => {
     const el = box.current;
@@ -25,7 +25,7 @@ export function RoadStrip({ training, steps, current, seen, onPick }: { training
               return (
                 <li key={s.id} className="relative flex flex-1 justify-center">
                   {/* Every pole has its crossarm at the same height, so the wire can run on. */}
-                  {poles && i < steps.length - 1 && (
+                  {art === "pole" && i < steps.length - 1 && (
                     <svg viewBox="0 0 100 10" preserveAspectRatio="none" className="pointer-events-none absolute top-[9px] left-1/2 h-[9px] w-full" aria-hidden>
                       <path d="M0 1Q50 14 100 1" fill="none" stroke="#7f8fa8" strokeOpacity="0.55" strokeWidth="1" vectorEffect="non-scaling-stroke" />
                     </svg>
@@ -39,11 +39,7 @@ export function RoadStrip({ training, steps, current, seen, onPick }: { training
                     className="group relative flex cursor-pointer flex-col items-center px-0.5"
                   >
                     {here && <span className="pointer-events-none absolute inset-x-[-14px] top-0 bottom-0 bg-[radial-gradient(closest-side,rgb(242_165_65/0.38),transparent)]" aria-hidden />}
-                    {poles ? (
-                      <MiniPole id={s.id} className={clsx("relative h-[72px] w-[32px] transition duration-300 group-hover:opacity-100", lit ? "opacity-100" : "opacity-35")} />
-                    ) : (
-                      <MiniPost id={s.id} className={clsx("relative h-[72px] w-[26px] transition duration-300 group-hover:opacity-100", lit ? "opacity-100" : "opacity-30", here && "scale-y-110 origin-bottom")} />
-                    )}
+                    <StopArt art={art} id={s.id} className={clsx("relative transition duration-300 group-hover:opacity-100", lit ? "opacity-100" : "opacity-35", here && art === "post" && "scale-y-110 origin-bottom")} />
                   </button>
                   {s.chapter && (
                     <button type="button" onClick={() => onPick(s.id)} className="absolute top-[calc(100%+24px)] left-1/2 -translate-x-3 cursor-pointer text-[13px] whitespace-nowrap text-haze hover:text-paper hover:underline">

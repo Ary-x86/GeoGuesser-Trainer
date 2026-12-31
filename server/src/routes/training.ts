@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { getTraining, startTrainingPictures, trainingJob, trainingPicUrl, type Training } from "../knowledge/training.js";
+import { getTraining, startTrainingPictures, trainingJob, trainingPicUrl, trainingSummaries, type Training } from "../knowledge/training.js";
 
 export const training = Router();
 
@@ -8,6 +8,8 @@ training.param("training", (req, res, next, id: string) => {
   if (!res.locals.training) return res.status(404).json({ error: "This training is missing from the knowledge folder." });
   next();
 });
+
+training.get("/trainings", (_req, res) => res.json(trainingSummaries()));
 
 training.get("/training/:training", (_req, res) => {
   const t: Training = res.locals.training;

@@ -7,7 +7,7 @@ icon: milestone
 
 Bollards (delineator posts) are small, but in Europe they often decide the country by themselves. The coloured reflector usually sits on the side facing your direction of travel.
 
-To learn them one by one with pictures, use the bollard basic training (under Play in the menu). It follows zi8gzag's bollard video country by country and ends with a quiz.
+To learn them one by one with pictures, use the bollard basic training (under Play, Basic trainings, in the menu). It follows zi8gzag's bollard video country by country and ends with a quiz.
 
 ## Europe
 

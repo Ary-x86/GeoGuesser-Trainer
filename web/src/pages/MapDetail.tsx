@@ -9,6 +9,7 @@ import { Empty, Panel, Segmented, Spinner } from "../components/ui";
 import { WorldMap, type GeoShape } from "../components/WorldMap";
 import { MetaBadge, META_EXPLAINER } from "../components/kind";
 import { api } from "../lib/api";
+import { TRAININGS, TRAININGS_FOR } from "../lib/trainings";
 import type { PhotoItem, RefMapDto } from "../lib/types";
 
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
@@ -59,16 +60,11 @@ export default function MapDetail() {
         <h1 className="font-display text-3xl leading-tight md:text-[2.3rem]">{m.title}</h1>
         <p className="mt-2 text-lg text-paper/90">{m.question}</p>
         <p className="mt-2 text-haze">{m.summary}</p>
-        {m.category === "bollards" && (
-          <Link to="/bollards" className="mt-3 inline-block text-tide hover:underline">
-            Learn them one by one in the bollard basic training
+        {(TRAININGS_FOR[m.id] || TRAININGS_FOR[m.category])?.map((t) => (
+          <Link key={t.id} to={TRAININGS[t.id].path} className="mt-3 block w-fit text-tide hover:underline">
+            {t.text}
           </Link>
-        )}
-        {m.category === "poles" && (
-          <Link to="/poles" className="mt-3 inline-block text-tide hover:underline">
-            Learn them one by one in the utility pole basic training
-          </Link>
-        )}
+        ))}
         {m.kind === "coverage" && (
           <p className="mt-3 flex items-start gap-2 text-sm text-haze">
             <MetaBadge className="mt-0.5 shrink-0" /> {META_EXPLAINER}

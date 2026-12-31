@@ -7,7 +7,7 @@ icon: zap
 
 Poles are everywhere, rarely change, and often differ between neighbours. They are the best friend of no-move players.
 
-Want to see them first? The [utility pole basic training](/poles) walks past the poles of 44 countries outside Europe and the Australian states, with pictures and a quiz.
+Want to see them first? The [European pole training](/poles-europe) covers 28 countries, and the [utility pole basic training](/poles) 44 countries outside Europe and the Australian states. Both have pictures and a quiz.
 
 ## Concrete with holes
 

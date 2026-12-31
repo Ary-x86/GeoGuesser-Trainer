@@ -3,12 +3,13 @@ import { NavLink, Outlet, useLocation } from "react-router";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { AnimatePresence, motion } from "motion/react";
 import clsx from "clsx";
-import { BookOpen, Camera, Compass, Crosshair, Earth, FolderOpen, House, Layers, Map as MapIcon, Menu, Milestone, ScanEye, Settings2, UtilityPole, X, Images } from "lucide-react";
+import { BookOpen, Camera, Compass, Crosshair, Earth, FolderOpen, House, Layers, Map as MapIcon, Menu, ScanEye, Settings2, Signpost, X, Images } from "lucide-react";
 import { MusicDock } from "./MusicDock";
 import { Wordmark } from "./Logo";
 import { audio } from "../lib/audio/engine";
+import { TRAININGS, TRAINING_IDS } from "../lib/trainings";
 
-const NAV: { group?: string; items: { to: string; label: string; icon: typeof House; end?: boolean }[] }[] = [
+const NAV: { group?: string; items: { to: string; label: string; icon: typeof House; end?: boolean; /** Other pages that belong to this item. */ also?: string[] }[] }[] = [
   {
     items: [
       { to: "/", label: "Home", icon: House, end: true },
@@ -21,8 +22,7 @@ const NAV: { group?: string; items: { to: string; label: string; icon: typeof Ho
       { to: "/train", label: "Train", icon: Crosshair },
       { to: "/drill", label: "Clue drills", icon: Layers },
       { to: "/photos", label: "Photo trainer", icon: Images },
-      { to: "/bollards", label: "Bollard training", icon: Milestone },
-      { to: "/poles", label: "Pole training", icon: UtilityPole },
+      { to: "/trainings", label: "Basic trainings", icon: Signpost, also: TRAINING_IDS.map((id) => TRAININGS[id].path) },
     ],
   },
   {
@@ -53,12 +53,15 @@ function Brand() {
 }
 
 function NavList({ onNavigate }: { onNavigate?: () => void }) {
+  const section = `/${useLocation().pathname.split("/")[1]}`;
   return (
     <nav className="flex flex-col gap-4">
       {NAV.map((sec, i) => (
         <div key={i} className="flex flex-col gap-0.5">
           {sec.group && <div className="font-label px-3 pb-1 text-[12px] text-haze/70">{sec.group}</div>}
-          {sec.items.map(({ to, label, icon: Icon, end }) => (
+          {sec.items.map(({ to, label, icon: Icon, end, also }) => {
+            const inside = !!also?.includes(section);
+            return (
         <NavLink
           key={to}
           to={to}
@@ -70,20 +73,21 @@ function NavList({ onNavigate }: { onNavigate?: () => void }) {
           className={({ isActive }) =>
             clsx(
               "group relative flex items-center gap-3 rounded-xl px-3 text-[15px] transition",
-              isActive ? "bg-dusk-2 text-paper" : "text-haze hover:bg-dusk/80 hover:text-paper",
+              isActive || inside ? "bg-dusk-2 text-paper" : "text-haze hover:bg-dusk/80 hover:text-paper",
               "py-2",
             )
           }
         >
           {({ isActive }) => (
             <>
-              {isActive && <motion.span layoutId="nav-bar" className="absolute top-2 bottom-2 left-0 w-[3px] rounded-full bg-sun" />}
-              <Icon size={18} className={clsx(isActive ? "text-sun" : "text-haze group-hover:text-paper")} />
+              {(isActive || inside) && <motion.span layoutId="nav-bar" className="absolute top-2 bottom-2 left-0 w-[3px] rounded-full bg-sun" />}
+              <Icon size={18} className={clsx(isActive || inside ? "text-sun" : "text-haze group-hover:text-paper")} />
               {label}
             </>
           )}
         </NavLink>
-          ))}
+            );
+          })}
         </div>
       ))}
     </nav>

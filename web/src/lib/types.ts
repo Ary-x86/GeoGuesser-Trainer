@@ -308,7 +308,7 @@ export interface TrainingPic {
   caption: string;
   quiz?: boolean;
   country?: string;
-  /** Countries that use the same bollard or pole: also right. */
+  /** Countries where it looks the same: also right. */
   also?: string[];
   /** Too close to call from this picture: never offered as a wrong answer. */
   avoid?: string[];
@@ -343,6 +343,16 @@ export interface TrainingJob {
   progress: number;
   total: number;
   error: string | null;
+  missing: number;
+}
+/** One line per training for the list of all of them. */
+export interface TrainingSummary {
+  id: string;
+  /** Ids of the cards, in order. */
+  steps: string[];
+  quiz: number;
+  seconds: number;
+  /** Pictures that aren't on this computer yet. */
   missing: number;
 }
 export interface TrainingDto {

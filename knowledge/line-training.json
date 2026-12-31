@@ -1,0 +1,501 @@
+{
+ "id": "lines",
+ "title": "Road line training",
+ "video": {
+  "id": "hbD3NMB19cA",
+  "title": "Straßenlinien / Road Lines - Geoguessr Tutorial (Deutsch)",
+  "channel": "Lennli",
+  "channelUrl": "https://www.youtube.com/@Lennli",
+  "seconds": 866,
+  "more": [{"label": "In English: road lines by GeoPeter", "url": "https://youtu.be/gPyysmdT2T4"}]
+ },
+ "steps": [
+  {
+   "id": "intro",
+   "title": "The big rule",
+   "countries": [],
+   "kind": "note",
+   "t": [0, 88],
+   "tell": "Europe is white, the Americas are yellow, and the rest is a mix.",
+   "points": [
+    "Look at two things: the lines at the edge of the road and the line in the middle.",
+    "The middle line is normally white in Europe and yellow in North and South America.",
+    "In Asia and Africa it is much more mixed, so there is no simple rule.",
+    "Australia basically always has white lines.",
+    "Lennli finds road lines one of the best tips for beginners. Experienced players may still pick up a trick or two."
+   ],
+   "extra": [
+    "The video is in German. YouTube can translate the subtitles: turn them on, open the settings, and choose Auto-translate.",
+    "Lennli is a professional player who reached the top 8 of the first GeoGuessr World Cup."
+   ],
+   "pics": []
+  },
+  {
+   "id": "north-america",
+   "title": "United States and Canada",
+   "countries": ["US", "CA"],
+   "chapter": "The Americas",
+   "t": [88, 134],
+   "tell": "Yellow in the middle. Double leans to the United States, single to Canada.",
+   "points": [
+    "Both countries have single and double yellow lines.",
+    "Single lines are a bit more common in Canada than in the United States. Use it as a hint, not as proof.",
+    "Nova Scotia is the exception in Canada. Double lines are very common there, and you almost never see a single one."
+   ],
+   "trick": "Two countries, two habits: the States double up, Canada keeps it single.",
+   "lookalikes": [
+    {"code": "FI", "how": "The same forests, and sometimes a yellow middle line."},
+    {"code": "NO", "how": "Often yellow in the middle, with an orange tint."}
+   ],
+   "extra": [
+    "Plonk It agrees and orders the east of Canada: double lines are most common in Nova Scotia, then in Québec and on Prince Edward Island.",
+    "GeoPeter adds that rumble strips along the road are more common in the United States."
+   ],
+   "pics": [
+    {"id": "us-double", "t": 100.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A double yellow line in the United States.", "quiz": true, "country": "US", "avoid": ["AR", "CO", "MX", "UY"]},
+    {"id": "canada-single", "t": 110, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A single yellow line in Canada.", "quiz": true, "country": "CA", "avoid": ["AR", "CO", "MX", "UY"]},
+    {"id": "nova-scotia-double", "t": 124.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Double yellow in Nova Scotia, Canada.", "quiz": true, "country": "CA", "avoid": ["AR", "CO", "MX", "UY"]}
+   ]
+  },
+  {
+   "id": "mexico",
+   "title": "Mexico",
+   "countries": ["MX"],
+   "t": [134, 146],
+   "tell": "A single yellow line, in a very different landscape.",
+   "points": ["Single yellow lines are very common in Mexico too.", "The landscape tells it apart from Canada right away."],
+   "lookalikes": [{"code": "US", "how": "More double lines."}],
+   "extra": ["Plonk It calls this the typical Mexican road: solid white at the edges and one unbroken yellow line in the middle."],
+   "pics": [
+    {"id": "mexico-single", "t": 138.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A single yellow line.", "quiz": true, "avoid": ["AR", "CO", "US", "UY"]}
+   ]
+  },
+  {
+   "id": "south-america",
+   "title": "Colombia, Ecuador, Peru, Bolivia and Brazil",
+   "countries": ["CO", "EC", "PE", "BO", "BR"],
+   "t": [134, 170],
+   "tell": "Yellow in the middle, single or double. Not much more to learn.",
+   "points": ["All of these can have yellow middle lines.", "Single and double are mixed everywhere, so that doesn't help to choose between them."],
+   "lookalikes": [{"code": "CL", "how": "All white, almost everywhere."}, {"code": "UY", "how": "Yellow and white next to each other."}],
+   "extra": [
+    "From Plonk It: Peru always has white lines at the edge, also on mountain roads without a middle line. Bolivia can mix yellow and white in the middle."
+   ],
+   "pics": [
+    {"id": "peru-yellow", "t": 150, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A yellow middle line in Peru.", "quiz": true, "country": "PE", "avoid": ["AR", "MX", "US", "UY"]}
+   ]
+  },
+  {
+   "id": "chile",
+   "title": "Chile",
+   "countries": ["CL"],
+   "t": [160, 230],
+   "tell": "All white. Or, in some parks, all yellow.",
+   "points": [
+    "One country in South America basically never has yellow in the middle: Chile. It looks almost European.",
+    "In some national parks every line is yellow, at the edges and in the middle. Three yellow lines like that in South America are only Chile.",
+    "So all white or all yellow both fit Chile.",
+    "Be careful with all white, because Argentina and Uruguay often have white middle lines too."
+   ],
+   "trick": "Chile doesn't mix its colours.",
+   "lookalikes": [{"code": "AR", "how": "Can be white, but also yellow, or both."}, {"code": "UY", "how": "White, or yellow with white."}],
+   "extra": [
+    "Plonk It says the same, and adds that all yellow also belongs to areas with a lot of snow. All yellow on concrete points to Magallanes, in the far south."
+   ],
+   "pics": [
+    {"id": "chile-white", "t": 180, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A double white line.", "quiz": true, "avoid": ["AR", "GR", "MY", "PL", "UY"]},
+    {"id": "chile-white-2", "t": 229.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "White at the edges and in the middle.", "quiz": true, "avoid": ["AR", "GR", "MY", "PL", "UY"]},
+    {"id": "chile-park", "t": 191.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "All yellow in a national park.", "quiz": true}
+   ]
+  },
+  {
+   "id": "argentina",
+   "title": "Argentina",
+   "countries": ["AR"],
+   "t": [205, 239],
+   "tell": "A mix: yellow, white, or both next to each other.",
+   "points": [
+    "Argentina has yellow middle lines, but white ones are common too.",
+    "White and yellow next to each other in South America is almost only Uruguay and Argentina."
+   ],
+   "parts": [[205, 239], [150, 160]],
+   "lookalikes": [{"code": "UY", "how": "The same mix, plus a triple line that Argentina doesn't have."}, {"code": "CL", "how": "Never mixes yellow and white."}],
+   "extra": ["GeoPeter adds that the mix of a solid yellow line with a dashed white one also exists in New Zealand and the Philippines."],
+   "pics": [
+    {"id": "argentina-double-yellow", "t": 158, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Double yellow.", "quiz": true, "avoid": ["CO", "MX", "US", "UY"]},
+    {"id": "argentina-white-yellow", "t": 224.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Only white lines, also in Argentina."}
+   ]
+  },
+  {
+   "id": "uruguay",
+   "title": "Uruguay",
+   "countries": ["UY"],
+   "t": [230, 281],
+   "tell": "Yellow, white, yellow: only Uruguay in South America.",
+   "points": [
+    "White middle lines are common in Uruguay.",
+    "So is yellow next to white, like in Argentina.",
+    "The one to remember is yellow, white, yellow. In South America that is only Uruguay.",
+    "The Philippines are the only other country with something like it."
+   ],
+   "trick": "A white filling between two yellow slices: a sandwich from Uruguay.",
+   "lookalikes": [{"code": "AR", "how": "Yellow and white, but not three lines."}, {"code": "PH", "how": "A similar mix, in the tropics."}],
+   "extra": ["Plonk It confirms it: double yellow with white dashes in between is not seen anywhere else in the Americas."],
+   "pics": [
+    {"id": "uruguay-three", "t": 262, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Yellow, white, yellow.", "quiz": true, "avoid": ["AR", "PH"]},
+    {"id": "uruguay-close", "t": 253.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The three lines from close by.", "quiz": true, "avoid": ["AR", "PH"]},
+    {"id": "uruguay-yellow-white-yellow", "t": 248.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Yellow next to white.", "quiz": true, "also": ["AR"], "avoid": ["PH"]},
+    {"id": "uruguay-white", "t": 234, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "White only."}
+   ]
+  },
+  {
+   "id": "southern-africa",
+   "title": "South Africa, Lesotho, Eswatini and Botswana",
+   "countries": ["ZA", "LS", "SZ", "BW"],
+   "chapter": "Yellow edges",
+   "t": [281, 321],
+   "tell": "Yellow lines at the edge of the road.",
+   "points": [
+    "This is one of the most useful tips for a new player.",
+    "In Africa, a yellow edge line means one of these four countries.",
+    "When there is an edge line and it isn't yellow, you can rule all four out.",
+    "When there is no edge line at all, you can't rule anything out. South Africa has roads like that too."
+   ],
+   "parts": [[281, 321], [345, 370]],
+   "trick": "The edge of Africa has an edge of gold.",
+   "lookalikes": [{"code": "AE", "how": "The same yellow edge, but they drive on the right."}, {"code": "AU", "how": "Never a yellow edge line."}],
+   "extra": [
+    "GeoPeter's shortcut: a yellow edge and driving on the left is southern Africa. Driving on the right is the Middle East.",
+    "GeoPeter also points to triple middle lines in Lesotho and Eswatini. Plonk It adds that Namibia uses the same yellow edge."
+   ],
+   "pics": [
+    {"id": "south-africa-edge", "t": 296.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "South Africa.", "quiz": true, "country": "ZA", "avoid": ["AE"]},
+    {"id": "eswatini-edge", "t": 306, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Eswatini.", "quiz": true, "country": "SZ", "avoid": ["AE"]},
+    {"id": "botswana-edge", "t": 315.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Botswana.", "quiz": true, "country": "BW", "avoid": ["AE"]},
+    {"id": "botswana-edge-2", "t": 320.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Botswana again, with yellow on both sides.", "quiz": true, "country": "BW", "avoid": ["AE"]},
+    {"id": "south-africa-none", "t": 354, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "South Africa without edge lines."},
+    {"id": "south-africa-none-2", "t": 363.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Another road without them."}
+   ]
+  },
+  {
+   "id": "middle-east",
+   "title": "The Emirates, Qatar, Jordan, Israel and Palestine",
+   "countries": ["AE", "QA", "JO", "IL", "PS"],
+   "t": [319, 370],
+   "tell": "The same yellow edge, but outside Africa.",
+   "points": [
+    "Outside Africa, solid yellow edge lines belong to this group.",
+    "The same rule applies: an edge line in another colour rules them out, and no edge line tells you nothing."
+   ],
+   "trick": "Desert sand blown to the side of the road.",
+   "lookalikes": [{"code": "ZA", "how": "The same edge, but they drive on the left."}],
+   "extra": [
+    "From Plonk It: Oman belongs to this group as well. In Qatar the edge is usually white, and yellow is rarer.",
+    "Yellow at the edge and yellow in the middle is only the Emirates, also according to Plonk It."
+   ],
+   "pics": [
+    {"id": "israel-edge", "t": 344.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A thick yellow edge line in Israel.", "quiz": true, "country": "IL", "avoid": ["ZA"]},
+    {"id": "israel-edge-2", "t": 349.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The same road, further on.", "quiz": true, "country": "IL", "avoid": ["ZA"]},
+    {"id": "jordan-edge", "t": 334.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Jordan.", "quiz": true, "country": "JO", "avoid": ["ZA"]},
+    {"id": "uae-edge", "t": 330, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The Emirates. The yellow is faint here."}
+   ]
+  },
+  {
+   "id": "norway",
+   "title": "Norway",
+   "countries": ["NO"],
+   "chapter": "Europe",
+   "t": [370, 500],
+   "tell": "Yellow in the middle on big roads, long dashes at the edge on small ones.",
+   "points": [
+    "Two countries in Europe often have yellow middle lines, and both can look like North America. Norway is one of them.",
+    "On smaller roads without a middle line, the edge almost always has long dashes.",
+    "So long dashes at the side point to Norway, and short ones to Sweden.",
+    "Many countries in Europe can have dashed edges, so it is never 100% certain."
+   ],
+   "trick": "Norway is long, and so are its dashes.",
+   "lookalikes": [
+    {"code": "SE", "how": "Short dashes, and never yellow."},
+    {"code": "FI", "how": "Solid edge lines."},
+    {"code": "US", "how": "Also yellow in the middle."}
+   ],
+   "extra": ["Plonk It adds that the Norwegian yellow has a clear orange tint."],
+   "pics": [
+    {"id": "norway-yellow", "t": 397.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A yellow middle line.", "quiz": true, "avoid": ["AR", "CO", "FI", "MX", "US", "UY"]},
+    {"id": "norway-long", "t": 430, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A small road with long dashes at the edge.", "quiz": true, "avoid": ["EE", "SE"]},
+    {"id": "norway-long-close", "t": 439.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "One long dash from close by.", "quiz": true, "avoid": ["EE", "SE"]}
+   ]
+  },
+  {
+   "id": "finland",
+   "title": "Finland",
+   "countries": ["FI"],
+   "t": [389, 440],
+   "tell": "No dashes at the edge. The middle can be yellow.",
+   "points": [
+    "Finland can have yellow middle lines, single or double. Never forget that when you think of North America.",
+    "Usually the middle is white. Yellow mostly appears when several lines come together.",
+    "Dashes at the side of the road rule Finland out."
+   ],
+   "trick": "Finns finish the line: it is solid.",
+   "lookalikes": [
+    {"code": "SE", "how": "Short dashes at the edge."},
+    {"code": "NO", "how": "Long dashes on small roads."},
+    {"code": "US", "how": "Yellow without the white dashes next to it."}
+   ],
+   "extra": [
+    "GeoPeter calls a yellow line with white dashes next to it a sure sign of Finland within the Nordic countries.",
+    "Plonk It confirms that the edges are always solid. The Åland islands are the exception, with dashes like in Sweden."
+   ],
+   "pics": [
+    {"id": "finland-double-yellow", "t": 406, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "White and yellow next to each other.", "quiz": true, "avoid": ["AR", "NO", "US", "UY"]},
+    {"id": "finland-double-yellow-2", "t": 402, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The same road.", "quiz": true, "avoid": ["AR", "NO", "US", "UY"]},
+    {"id": "finland-white", "t": 420.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The usual one: white, with solid edges."}
+   ]
+  },
+  {
+   "id": "sweden",
+   "title": "Sweden",
+   "countries": ["SE"],
+   "t": [440, 527],
+   "tell": "Short dashes at the edge, and everything white.",
+   "points": [
+    "Swedish roads almost always have short dashes at the side.",
+    "The middle line is white.",
+    "Estonia often has short dashes too, and the two are easy to mix up."
+   ],
+   "parts": [[440, 527], [380, 398]],
+   "trick": "S for Sweden, S for short.",
+   "lookalikes": [
+    {"code": "NO", "how": "Long dashes."},
+    {"code": "EE", "how": "Short dashes, but more tarmac outside them."},
+    {"code": "FI", "how": "Solid edge lines."}
+   ],
+   "extra": ["Plonk It says the same: the dashes are clearly shorter than in Norway, and all lines are white."],
+   "pics": [
+    {"id": "sweden-short", "t": 458.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Short dashes on both sides.", "quiz": true, "avoid": ["EE", "NO"]},
+    {"id": "sweden-short-side", "t": 473.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The dashes sit close to the edge.", "quiz": true, "avoid": ["EE", "NO"]},
+    {"id": "sweden-white", "t": 387.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A white middle line in the forest."}
+   ]
+  },
+  {
+   "id": "estonia",
+   "title": "Estonia",
+   "countries": ["EE"],
+   "t": [458, 527],
+   "tell": "Short dashes with room to spare.",
+   "points": [
+    "Estonia often has short dashes at the edge, just like Sweden.",
+    "The difference is the space outside them. In Estonia there is clearly more tarmac between the dashes and the grass.",
+    "Lennli calls this a slightly advanced tip, and not 100% certain. When the landscape already tells you, trust that."
+   ],
+   "trick": "Estonia leaves extra space.",
+   "lookalikes": [{"code": "SE", "how": "The dashes sit almost on the edge."}],
+   "pics": [
+    {"id": "estonia-short", "t": 468.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Dashes with a strip of road outside them.", "quiz": true, "avoid": ["NO", "SE"]},
+    {"id": "estonia-short-side", "t": 506.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The space next to the dashes.", "quiz": true, "avoid": ["NO", "SE"]},
+    {"id": "estonia-short-close", "t": 511.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "From close by.", "quiz": true, "avoid": ["NO", "SE"]}
+   ]
+  },
+  {
+   "id": "greece",
+   "title": "Greece",
+   "countries": ["GR"],
+   "t": [527, 588],
+   "tell": "Double white in a warm, dry place.",
+   "points": [
+    "Not every country in Europe has a double white middle line.",
+    "In the Mediterranean it is especially common in Greece. If it looks warm and you see one, Greece is a very good guess."
+   ],
+   "trick": "Two white columns, side by side.",
+   "lookalikes": [{"code": "PL", "how": "Double white under a grey sky."}, {"code": "CL", "how": "Double white in South America."}],
+   "extra": ["Plonk It confirms it: slightly faded, solid double white lines set Greece apart from most of the Mediterranean."],
+   "pics": [
+    {"id": "greece-double-white", "t": 545.2, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A double white line in Greece.", "quiz": true, "avoid": ["CL", "PL"]},
+    {"id": "greece-double-white-2", "t": 583.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The same road.", "quiz": true, "avoid": ["CL", "PL"]}
+   ]
+  },
+  {
+   "id": "poland",
+   "title": "Poland, Denmark and Germany",
+   "countries": ["PL", "DK", "DE"],
+   "t": [527, 588],
+   "tell": "Double white further north.",
+   "points": [
+    "Outside the Mediterranean, Poland is where you find double white middle lines most often.",
+    "Denmark has them fairly often too, and Germany has them as well."
+   ],
+   "lookalikes": [{"code": "GR", "how": "The same line in a warm landscape."}],
+   "extra": ["Plonk It calls double lines a good clue for Poland and very common in Denmark. In Denmark the edge lines are often made of small white squares."],
+   "pics": [
+    {"id": "poland-double-white", "t": 564.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A double white line in Poland.", "quiz": true, "country": "PL", "avoid": ["CL", "GR", "MY"]},
+    {"id": "poland-double-white-2", "t": 574, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The other way along the same road.", "quiz": true, "country": "PL", "avoid": ["CL", "GR", "MY"]}
+   ]
+  },
+  {
+   "id": "ireland",
+   "title": "Ireland",
+   "countries": ["IE"],
+   "t": [582, 610],
+   "tell": "Dashed yellow at the edge.",
+   "points": [
+    "Solid yellow edges belong to southern Africa and the Middle East. Dashed yellow edges are basically only Ireland.",
+    "New Zealand has them too, but rarely, and it looks very different.",
+    "So a dashed yellow edge means Ireland and not the United Kingdom."
+   ],
+   "trick": "Ireland hides a little gold along the road, in pieces.",
+   "lookalikes": [{"code": "NZ", "how": "Has it now and then, mostly in towns."}],
+   "extra": ["GeoPeter adds that the Irish edge is sometimes solid yellow. In the United Kingdom yellow lines at the side only mean no parking."],
+   "pics": [
+    {"id": "ireland-dashed-yellow", "t": 588.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Dashed yellow along the side.", "quiz": true, "avoid": ["NZ"]},
+    {"id": "ireland-dashed-close", "t": 607, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "From close by.", "quiz": true, "avoid": ["NZ"]}
+   ]
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "countries": ["AU"],
+   "chapter": "Oceania",
+   "t": [605, 662],
+   "tell": "Only white, against the yellow edges of South Africa.",
+   "points": [
+    "Beginners often mix up Australia and South Africa.",
+    "Australia normally has only white lines. The edge is white, and the middle is white, dashed or double.",
+    "South Africa and its neighbours have a yellow edge, if they have one at all. You never find that in Australia.",
+    "Without edge lines the lines can't decide. A poorer road surface then leans a little to South Africa."
+   ],
+   "lookalikes": [{"code": "ZA", "how": "Yellow at the edge."}, {"code": "NZ", "how": "Sometimes yellow in the middle."}],
+   "extra": ["Plonk It knows one exception: all yellow lines in the Australian Alps, for example around Mount Kosciuszko."],
+   "pics": [
+    {"id": "australia-white", "t": 626.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "White at the edges and in the middle.", "quiz": true, "avoid": ["AR", "CL", "NZ"]},
+    {"id": "australia-white-2", "t": 631.7, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The same road.", "quiz": true, "avoid": ["AR", "CL", "NZ"]},
+    {"id": "south-africa-no-edge", "t": 651.5, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "South Africa without edge lines, for comparison."}
+   ]
+  },
+  {
+   "id": "new-zealand",
+   "title": "New Zealand",
+   "countries": ["NZ"],
+   "t": [658, 684],
+   "tell": "White like Australia, but the middle can be yellow.",
+   "points": [
+    "New Zealand normally has white lines too, so most roads don't separate it from Australia.",
+    "Now and then the middle line is yellow. It is rare, but it rules out Australia."
+   ],
+   "trick": "Yellow like a kiwi inside.",
+   "lookalikes": [{"code": "AU", "how": "Never yellow, except in a few alpine spots."}, {"code": "AR", "how": "The same mix of yellow and white."}],
+   "pics": [
+    {"id": "nz-yellow", "t": 676.3, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A yellow middle line.", "quiz": true, "avoid": ["AR", "FI", "US", "UY"]},
+    {"id": "nz-yellow-2", "t": 671.3, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Yellow with white dashes next to it.", "quiz": true, "avoid": ["AR", "FI", "US", "UY"]},
+    {"id": "nz-white", "t": 666.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The usual one: all white."}
+   ]
+  },
+  {
+   "id": "philippines",
+   "title": "Philippines",
+   "countries": ["PH"],
+   "chapter": "Southeast Asia",
+   "t": [684, 755],
+   "tell": "Concrete slabs, and orange next to white.",
+   "points": [
+    "Roads made of concrete slabs are very common here and in Thailand.",
+    "The middle line can be white and yellow next to each other. In the example the yellow is more like orange.",
+    "It can also be just white."
+   ],
+   "trick": "Philippine lines are painted at sunset.",
+   "lookalikes": [
+    {"code": "TH", "how": "Concrete too, but only yellow in the middle."},
+    {"code": "UY", "how": "Yellow and white as well, on the other side of the world."}
+   ],
+   "extra": ["Plonk It confirms the orange tint, and says that yellow with white isn't common in any other country in East Asia."],
+   "pics": [
+    {"id": "philippines-slabs", "t": 701, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A road of concrete slabs.", "quiz": true, "also": ["TH"], "avoid": ["CO", "ID"]},
+    {"id": "philippines-slabs-close", "t": 696.1, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The slabs from above.", "quiz": true, "also": ["TH"], "avoid": ["CO", "ID"]},
+    {"id": "philippines-orange", "t": 745.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "Orange next to white.", "quiz": true, "avoid": ["AR", "TH", "UY"]},
+    {"id": "philippines-white", "t": 750.5, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "White only."}
+   ]
+  },
+  {
+   "id": "thailand",
+   "title": "Thailand",
+   "countries": ["TH"],
+   "t": [700, 765],
+   "tell": "Concrete slabs, and yellow in the middle.",
+   "points": ["Together with the Philippines, Thailand has the most concrete roads.", "The middle line is normally only yellow."],
+   "lookalikes": [
+    {"code": "PH", "how": "Orange with white, or just white."},
+    {"code": "KH", "how": "Yellow too, and concrete is rarer."},
+    {"code": "MY", "how": "Only white."}
+   ],
+   "extra": ["Plonk It adds that the concrete in Thailand often shows a pattern of large squares."],
+   "pics": [
+    {"id": "thailand-slabs", "t": 715.9, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A concrete road.", "quiz": true, "also": ["PH"], "avoid": ["CO", "ID"]},
+    {"id": "thailand-yellow", "t": 755.5, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A faded yellow middle line."}
+   ]
+  },
+  {
+   "id": "indonesia",
+   "title": "Indonesia",
+   "countries": ["ID"],
+   "t": [715, 745],
+   "tell": "Both colours, even on the same island.",
+   "points": [
+    "Indonesia has yellow and white middle lines. Both can appear on one island.",
+    "Concrete slabs exist as well, but clearly less often than in the Philippines or Thailand.",
+    "South America can look the same as Southeast Asia, and yellow middle lines exist in both. So the lines alone aren't enough."
+   ],
+   "lookalikes": [{"code": "MY", "how": "Never yellow in the middle."}],
+   "extra": ["Plonk It adds that yellow is a recent change. In older Generation 3 coverage it is rarer."],
+   "pics": [
+    {"id": "indonesia-yellow", "t": 725.8, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A road with yellow in the middle."},
+    {"id": "indonesia-white", "t": 740.6, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A white middle line on the same island."}
+   ]
+  },
+  {
+   "id": "cambodia",
+   "title": "Cambodia",
+   "countries": ["KH"],
+   "t": [755, 772],
+   "tell": "Mostly yellow in the middle.",
+   "points": ["Cambodia usually has yellow middle lines, but white ones exist too."],
+   "lookalikes": [{"code": "TH", "how": "Yellow too, so look for other clues."}],
+   "extra": ["From Plonk It: edge lines are rather rare in Cambodia. When they are there, they are solid white."],
+   "pics": [
+    {"id": "cambodia-yellow", "t": 765.4, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A yellow middle line.", "quiz": true, "also": ["TH"], "avoid": ["CO", "ID", "MX", "PH", "US"]}
+   ]
+  },
+  {
+   "id": "malaysia",
+   "title": "Malaysia",
+   "countries": ["MY"],
+   "t": [765, 811],
+   "tell": "Only white. Double white means Malaysia.",
+   "points": [
+    "Malaysia is the most consistent country in Southeast Asia: every line is white.",
+    "A yellow middle line therefore decides between Indonesia and Malaysia.",
+    "A double white middle line in Southeast Asia can basically only be Malaysia. There are few exceptions."
+   ],
+   "trick": "Two white lines for the Twin Towers.",
+   "lookalikes": [{"code": "ID", "how": "White or yellow, and rarely double white."}, {"code": "TH", "how": "Yellow."}],
+   "extra": ["Plonk It agrees: no other country in Southeast Asia does this."],
+   "pics": [
+    {"id": "malaysia-double-white", "t": 775.3, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "A double white middle line.", "quiz": true, "avoid": ["CL", "GR", "PL"]},
+    {"id": "malaysia-double-white-2", "t": 800, "box": [0.5335, 0.0974, 0.4133, 0.5], "caption": "The same in a bend.", "quiz": true, "avoid": ["CL", "GR", "PL"]}
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Before you go",
+   "countries": [],
+   "kind": "note",
+   "t": [811, 866],
+   "tell": "Good rules, with exceptions.",
+   "points": [
+    "The video only covers the countries where road lines really help. In the others they tell you little.",
+    "Most of these tips have exceptions, because the real world doesn't follow rules."
+   ],
+   "extra": ["GeoPeter's short video, in English, repeats the most important ones. The link is under the video on the start page."],
+   "pics": []
+  }
+ ]
+}

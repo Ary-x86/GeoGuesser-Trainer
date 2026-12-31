@@ -297,7 +297,11 @@ function Study({ lib }: { lib: PhotoLibrary | null }) {
           <Link to="/poles" className="text-tide hover:underline">
             utility pole basic training
           </Link>{" "}
-          explains them country by country.
+          and the{" "}
+          <Link to="/poles-europe" className="text-tide hover:underline">
+            European pole training
+          </Link>{" "}
+          explain them country by country.
         </p>
       )}
       {set === "power" && (

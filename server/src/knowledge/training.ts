@@ -23,7 +23,7 @@ export interface TrainingPic {
   quiz?: boolean;
   /** Needed when a stop covers several countries. */
   country?: string;
-  /** Countries that use the same bollard or pole: also counted as right. */
+  /** Countries where it looks the same: also counted as right. */
   also?: string[];
   /** Too close to call from this picture: never offered as a wrong answer. */
   avoid?: string[];
@@ -45,7 +45,7 @@ export interface TrainingStep {
   chapter?: string;
   kind?: "note";
   t: [number, number];
-  /** When the video comes back to a country later. */
+  /** When the video comes back to a country: every part, with t first. */
   parts?: [number, number][];
   /** The one thing to remember. */
   tell: string;
@@ -65,7 +65,14 @@ export interface Training {
   steps: TrainingStep[];
 }
 
-const FILES: Record<string, string> = { bollards: "bollard-training.json", poles: "pole-training.json" };
+const FILES: Record<string, string> = {
+  bollards: "bollard-training.json",
+  poles: "pole-training.json",
+  "poles-europe": "pole-europe-training.json",
+  crossings: "crossing-training.json",
+  lines: "line-training.json",
+  plates: "plate-training.json",
+};
 const trainings = new Map<string, Training>();
 
 export function loadTraining() {
@@ -77,6 +84,15 @@ export function loadTraining() {
   return [...trainings.values()].reduce((n, t) => n + t.steps.length, 0);
 }
 export const getTraining = (id: string) => trainings.get(id);
+/** For the list of all trainings: just enough to show how far the player got. */
+export const trainingSummaries = () =>
+  [...trainings.values()].map((t) => ({
+    id: t.id,
+    steps: t.steps.map((s) => s.id),
+    quiz: t.steps.flatMap((s) => s.pics).filter((p) => p.quiz).length,
+    seconds: t.video.seconds,
+    missing: missingPics(t).length,
+  }));
 
 const picDir = (t: Training) => path.join(PHOTO_DIR, t.id);
 const picFile = (t: Training, id: string) => path.join(picDir(t), `${id}.webp`);
@@ -165,7 +181,7 @@ export async function startTrainingPictures(t: Training) {
       await run(cmd, [arg]).catch(() => {
         throw new Error(`${cmd} isn't installed. The pictures are cut out of the YouTube video, which needs yt-dlp and ffmpeg.`);
       });
-    // Next to the data, not in the system temp folder: that is often small, and a video can be 400 MB.
+    // Next to the data, not in the system temp folder: that is often small, and a long video can be more than 1 GB.
     fs.mkdirSync(picDir(t), { recursive: true });
     dir = fs.mkdtempSync(path.join(picDir(t), ".video-"));
     const file = await downloadVideo(t.video.id, dir, (progress) => set({ progress }));

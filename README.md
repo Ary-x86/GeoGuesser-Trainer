@@ -28,6 +28,11 @@ Street View spot you capture and explain it the way a strong player would.
 - **Photo trainer.** Real Street View pictures of utility poles from over 90 countries, stop signs from ALTO and PARE to ARRÊT, قف and 止まれ, 16 writing systems from Thai to Georgian, and roads where the power lines are buried. The country atlas and the pole, power-line, stop-sign and script maps show them too. Two more sets cover plants and landscape (sagebrush, Joshua trees, wax palms, larches, araucaria…) and road details (bollards, signs, road surfaces). Most are cropped from the moment in a video where a strong player explains them, with a link to hear it. Study them as a gallery, or drill one category or all of them mixed: "whose poles are these?", "which script is this?", "where is this script written?", "in Denmark, are power lines overhead or buried?".
 - **Bollard basic training.** One walk past 32 countries' bollards, built from [zi8gzag's bollard video](https://www.youtube.com/watch?v=zvx2qZdGU-M), which is embedded on the page: watch it first. Go through the countries in the order of the video, each with pictures, what to look for and a memory trick, then take the "where is this bollard from?" quiz with four choices or on the map.
 - **Utility pole basic training.** The same walk for the poles of 44 countries outside Europe, plus a card for each Australian state with its own pole, built from [zi8gzag's pole video](https://www.youtube.com/watch?v=zGnTEFPtmA4). Nearly every picture links to the exact spot in Street View, and the quiz also asks for the region when the pole gives it away.
+- **Four more basic trainings**, built the same way, each around one video that you watch first:
+  - **European poles**: 28 countries, from [zi8gzag's guide to European poles](https://www.youtube.com/watch?v=LxWFy5o3dDg).
+  - **Pedestrian crossing signs**: 45 countries in and around Europe, from [Harrier's guide](https://www.youtube.com/watch?v=DKHCRoHYfpo), with sign drawings collected by [GeoHints](https://geohints.com/).
+  - **Road lines**: 36 countries, from [Lennli's tutorial](https://www.youtube.com/watch?v=hbD3NMB19cA). The video is in German, the cards are in English.
+  - **License plates**: 84 countries, from [zi8gzag's complete guide](https://www.youtube.com/watch?v=lHpLDVH6lP4).
 
 **Build**
 
@@ -68,7 +73,7 @@ the repo:
 |---|---|---|
 | `npm run assets:maps` | zi8gzag's slides as images for the "original slide" view (`data/maps/`) | `pdftoppm` (poppler), Pillow |
 | `npm run assets:bollards` | Pictures for the bollard training, cut out of the video (`data/photos/bollards/`, 2 MB kept). The button on the page does the same | `yt-dlp`, `ffmpeg` |
-| `npm run assets:poles` | The same for the pole training (`data/photos/poles/`, 5 MB kept). If YouTube refuses the download, get the video yourself and add its path: `npm run assets:poles -- path/to/video.mp4` | `yt-dlp`, `ffmpeg` |
+| `npm run assets:poles` | The same for the pole training (`data/photos/poles/`, 5 MB kept). Also `assets:poles-europe`, `assets:crossings`, `assets:lines` (1 to 3 MB kept each) and `assets:plates` (2 MB kept, but the video is a 1.4 GB download). If YouTube refuses the download, get the video yourself and add its path: `npm run assets:poles -- path/to/video.mp4` | `yt-dlp`, `ffmpeg` |
 | `npm run assets:music` | "Neon Skylines" by Karl Casey @ White Bat Audio (`data/music/`) | `yt-dlp`, `ffmpeg` |
 
 `npm run assets` fetches the maps and the music. Without them the maps still work (they are drawn from data) and the

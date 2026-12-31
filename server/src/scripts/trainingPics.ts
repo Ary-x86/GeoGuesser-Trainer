@@ -1,6 +1,6 @@
 /**
- * Cut the pictures of a training from the command line: npm run assets:poles -- [video file],
- * or assets:bollards. With a file that is already on disk nothing is downloaded.
+ * Cut the pictures of a training from the command line: npm run assets:poles -- [video file].
+ * The other names are in package.json. With a file that is already on disk nothing is downloaded.
  */
 import path from "node:path";
 import { cutPictures, getTraining, loadTraining, startTrainingPictures, trainingJob } from "../knowledge/training.js";

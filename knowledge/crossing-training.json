@@ -1,0 +1,802 @@
+{
+ "id": "crossings",
+ "title": "Pedestrian crossing sign training",
+ "video": {
+  "id": "DKHCRoHYfpo",
+  "title": "MOST IMPORTANT PEDESTRIAN CROSSING SIGNS IN EUROPE! | A Complete Guide - GeoGuessr Tips",
+  "channel": "Harrier",
+  "channelUrl": "https://www.youtube.com/@HarrierGeoGuessr",
+  "seconds": 2160,
+  "more": [{"label": "GeoHints: signs per country", "url": "https://geohints.com/"}]
+ },
+ "steps": [
+  {
+   "id": "intro",
+   "title": "How to read the sign",
+   "countries": [],
+   "kind": "note",
+   "t": [0, 169],
+   "tell": "Colour, stripes, person. Look at them in that order.",
+   "points": [
+    "Most crossing signs are blue with a white triangle. The video is about those, plus a few exceptions.",
+    "Look at the triangle first. It can be white or yellow.",
+    "Count the black stripes under the person. That separates many countries that look alike otherwise.",
+    "Then the person. The head can float above the body or sit on a neck. Arms and legs differ in shape and thickness.",
+    "Check for a hat and for a belt. They decide a lot of fifty-fifty situations.",
+    "Rare exceptions exist, most of all in the Balkans and Slovakia. Nothing here is certain every single time.",
+    "Designs can change over the years, so be more careful as the video gets older.",
+    "Other countries with a European past can use the same signs.",
+    "Some signs have a bright yellow frame. That may point to certain countries, but it hasn't been researched, so the video leaves it out."
+   ],
+   "extra": ["Most drawings in the video come from GeoHints, a site that collects signs per country. Harrier thanks them at the start and at the end."],
+   "pics": [
+    {"id": "parts", "t": 28, "box": [0.0, 0.0, 1.0, 1.0], "caption": "The parts of the sign that you can compare."},
+    {"id": "backgrounds", "t": 140, "box": [0.0, 0.0, 1.0, 1.0], "caption": "Three kinds of background. The blue one is what this training is about."}
+   ]
+  },
+  {
+   "id": "iceland",
+   "title": "Iceland",
+   "countries": ["IS"],
+   "chapter": "The ones you can't mistake",
+   "t": [169, 184],
+   "tell": "A yellow triangle. Only Iceland has it.",
+   "points": [
+    "A yellow triangle on a blue sign can only be Iceland.",
+    "It is by far the most common version there.",
+    "The version with a white triangle and five stripes exists too. It can be identical to the ones in Denmark and Finland."
+   ],
+   "parts": [[169, 184], [284, 300], [1558, 1566]],
+   "trick": "Iceland wants to see the sun, so it paints the triangle yellow.",
+   "lookalikes": [{"code": "DK", "how": "The same person in a white triangle."}, {"code": "IE", "how": "Yellow too, but a diamond instead of a blue square."}],
+   "pics": [
+    {"id": "iceland-yellow", "t": 180, "box": [0.0078, 0.025, 0.5188, 0.9278], "caption": "The yellow triangle.", "quiz": true},
+    {"id": "iceland-five", "t": 295, "box": [0.0125, 0.2361, 0.1437, 0.25], "caption": "The white version with five stripes.", "quiz": true, "also": ["FI", "DK", "FO"]}
+   ]
+  },
+  {
+   "id": "poland",
+   "title": "Poland",
+   "countries": ["PL"],
+   "t": [180, 190],
+   "tell": "One thick solid line instead of stripes.",
+   "points": ["One thick straight line behind the legs: that can only be Poland.", "Other countries without stripes have dashed lines. Poland's line is solid."],
+   "parts": [[180, 190], [1473, 1487]],
+   "trick": "Poland is a pole lying on the ground.",
+   "lookalikes": [{"code": "BE", "how": "Two dashed lines and a square head."}, {"code": "AT", "how": "Two dashed lines and a hat."}],
+   "pics": [{"id": "poland-line", "t": 1487, "box": [0.8406, 0.0194, 0.0906, 0.1611], "caption": "The solid line.", "quiz": true}]
+  },
+  {
+   "id": "spain-andorra",
+   "title": "Spain and Andorra",
+   "countries": ["ES", "AD"],
+   "t": [184, 205],
+   "tell": "Eight stripes.",
+   "points": [
+    "Eight stripes mean Spain or Andorra.",
+    "Spain is also the only country where you now and then see more than eight. Harrier found one with twelve.",
+    "Spain has a lot of rare versions. One freak example even has seven.",
+    "An eight-stripe sign has been found in Portugal, but that is extremely rare."
+   ],
+   "parts": [[184, 205], [434, 457], [1899, 1963]],
+   "trick": "Ocho! Spain counts to eight, and Andorra counts along.",
+   "lookalikes": [{"code": "PT", "how": "Five stripes and a belt."}, {"code": "CH", "how": "Seven stripes on a tall sign."}],
+   "pics": [
+    {"id": "spain-eight", "t": 190, "box": [0.0094, 0.025, 0.5312, 0.9444], "caption": "Eight stripes under the person.", "quiz": true, "country": "ES", "avoid": ["PT"]},
+    {"id": "spain-eight-side", "t": 455, "box": [0.3766, 0.3556, 0.2469, 0.4389], "caption": "The same sign in the comparison with Portugal and France.", "quiz": true, "country": "ES", "avoid": ["PT"]},
+    {"id": "spain-twelve", "t": 1949, "box": [0.0328, 0.2778, 0.3812, 0.6778], "caption": "Twelve stripes. Only Spain does this.", "quiz": true, "country": "ES", "avoid": ["PT"]},
+    {"id": "spain-seven", "t": 1907, "box": [0.6781, 0.4444, 0.1656, 0.3], "caption": "A freak version with seven stripes."}
+   ]
+  },
+  {
+   "id": "switzerland",
+   "title": "Switzerland and Liechtenstein",
+   "countries": ["CH", "LI"],
+   "t": [205, 214],
+   "tell": "A tall blue rectangle with seven stripes.",
+   "points": [
+    "The sign is taller than it is wide. Everywhere else it is square.",
+    "There are seven stripes.",
+    "Zoom in and you also see a fancy hat and shoes.",
+    "It should only be in Switzerland and Liechtenstein."
+   ],
+   "parts": [[205, 214], [1884, 1902]],
+   "trick": "A sign as tall as the Alps, with a stripe for each day of the week.",
+   "lookalikes": [{"code": "ES", "how": "Eight stripes on a square sign."}, {"code": "AT", "how": "No stripes, but dashed lines."}],
+   "extra": ["From Plonk It: the crossings themselves are painted yellow in Switzerland and Liechtenstein. In Europe nobody else does that."],
+   "pics": [
+    {"id": "switzerland-seven", "t": 210, "box": [0.0031, 0.0333, 0.375, 0.9306], "caption": "Tall sign, seven stripes, a hat.", "quiz": true, "country": "CH"}
+   ]
+  },
+  {
+   "id": "ireland",
+   "title": "Ireland",
+   "countries": ["IE"],
+   "t": [211, 223],
+   "tell": "A yellow diamond, if there is a sign at all.",
+   "points": [
+    "A yellow diamond with a walking person is rare in Europe. When you see one, it is Ireland.",
+    "Ireland can have a blue sign as well. The person on it has a short neck.",
+    "The United Kingdom never has the blue sign, so it separates the two."
+   ],
+   "parts": [[211, 223], [601, 634], [1677, 1702]],
+   "lookalikes": [{"code": "GB", "how": "Only a red triangle."}, {"code": "IS", "how": "Yellow inside a blue square."}],
+   "extra": ["From Plonk It: crossings in Ireland, like in the United Kingdom, often have black and white posts with a yellow ball on top instead of a sign."],
+   "pics": [
+    {"id": "ireland-diamond", "t": 220, "box": [0.0, 0.0556, 0.4938, 0.8889], "caption": "The yellow diamond.", "quiz": true},
+    {"id": "ireland-blue", "t": 615, "box": [0.6703, 0.4778, 0.1969, 0.35], "caption": "The blue sign, here with a yellow frame.", "quiz": true}
+   ]
+  },
+  {
+   "id": "norway",
+   "title": "Norway",
+   "countries": ["NO"],
+   "chapter": "The Nordics",
+   "t": [223, 284],
+   "tell": "Four stripes and square legs.",
+   "points": [
+    "Norway normally has four stripes. Five is possible, but rare.",
+    "The person is neutral, with thick legs that end square, without shoes. Few signs combine thick legs with square ends.",
+    "There are two uncommon versions with a fancy hat, with four or five stripes. They aren't common, but not rare either.",
+    "No other Nordic country has that hat."
+   ],
+   "parts": [[223, 284], [1566, 1616], [1808, 1870]],
+   "trick": "Norway's legs are cut straight, like planks from its forests.",
+   "lookalikes": [
+    {"code": "SE", "how": "Four stripes too, but a man or a woman with shoes."},
+    {"code": "BG", "how": "Four stripes, in a very different part of Europe."}
+   ],
+   "pics": [
+    {"id": "norway-square-legs", "t": 245, "box": [0.0281, 0.2889, 0.2562, 0.45], "caption": "Four stripes, square legs.", "quiz": true},
+    {"id": "norway-large", "t": 1613, "box": [0.5828, 0.2611, 0.4125, 0.7222], "caption": "The square ends of the legs, larger.", "quiz": true},
+    {"id": "norway-hat", "t": 275, "box": [0.0031, 0.2056, 0.2812, 0.5278], "caption": "The uncommon version with a hat.", "quiz": true, "avoid": ["BG", "CZ", "SK"]},
+    {"id": "norway-hat-small", "t": 275, "box": [0.2844, 0.4389, 0.2031, 0.3889], "caption": "Another one with a hat.", "quiz": true, "avoid": ["BG", "CZ", "DE", "SK"]}
+   ]
+  },
+  {
+   "id": "sweden",
+   "title": "Sweden",
+   "countries": ["SE"],
+   "t": [230, 284],
+   "tell": "Four stripes, a man or a woman, and shoes.",
+   "points": [
+    "Sweden always has four stripes. With five you can rule it out.",
+    "There is a version with a man and one with a woman. Norway and Finland use a neutral person.",
+    "The person wears shoes and pretty much never a hat."
+   ],
+   "parts": [[230, 284], [1570, 1586]],
+   "trick": "Sweden shares the job: a man on one sign, a woman on the next.",
+   "lookalikes": [{"code": "NO", "how": "Square legs, no shoes."}, {"code": "FI", "how": "Five stripes."}],
+   "pics": [
+    {"id": "sweden-man", "t": 245, "box": [0.3078, 0.2889, 0.1688, 0.3], "caption": "The man.", "quiz": true},
+    {"id": "sweden-woman", "t": 245, "box": [0.4797, 0.4583, 0.1594, 0.2833], "caption": "The woman in a skirt.", "quiz": true}
+   ]
+  },
+  {
+   "id": "finland",
+   "title": "Finland",
+   "countries": ["FI"],
+   "t": [230, 350],
+   "tell": "Five stripes. With a neck it is only Finland.",
+   "points": [
+    "Finland always has five stripes.",
+    "The older version has a neck between head and body. With five stripes that is unique to Finland.",
+    "The newer version has a loose, large head, and legs close together. Iceland and Denmark can have exactly the same one."
+   ],
+   "parts": [[230, 350], [1646, 1692]],
+   "trick": "Finns finish the job: they attach the head.",
+   "lookalikes": [
+    {"code": "SE", "how": "Four stripes."},
+    {"code": "DK", "how": "Five or six stripes, never a neck with five."},
+    {"code": "EE", "how": "A neck as well, but three stripes."}
+   ],
+   "extra": ["From Plonk It: on the Åland islands you can meet the Swedish design with four stripes."],
+   "pics": [
+    {"id": "finland-neck", "t": 245, "box": [0.8219, 0.4389, 0.1688, 0.3], "caption": "The older version with a neck.", "quiz": true},
+    {"id": "finland-new", "t": 245, "box": [0.6594, 0.2889, 0.1594, 0.2833], "caption": "The newer version, shared with its neighbours.", "quiz": true, "also": ["IS", "DK", "FO"]}
+   ]
+  },
+  {
+   "id": "denmark",
+   "title": "Denmark and the Faroe Islands",
+   "countries": ["DK", "FO"],
+   "t": [284, 341],
+   "tell": "Six stripes. The only one in the north.",
+   "points": [
+    "Denmark has two versions, with five or with six stripes.",
+    "Six is unique in the Nordics. You find it on the Faroe Islands too, and maybe in Greenland.",
+    "The five-stripe version can be identical to the new Finnish one: a big loose head and legs close together."
+   ],
+   "parts": [[284, 341], [1646, 1662], [1868, 1890]],
+   "lookalikes": [{"code": "FI", "how": "Always five stripes."}, {"code": "SK", "how": "Has a rare six-stripe sign."}],
+   "extra": ["Plonk It has one more check for the version with five stripes: the outer two touch the edge of the white triangle."],
+   "pics": [
+    {"id": "denmark-six", "t": 295, "box": [0.4797, 0.4944, 0.1437, 0.2556], "caption": "Six stripes.", "quiz": true, "country": "DK", "avoid": ["SK"]},
+    {"id": "denmark-six-large", "t": 1886, "box": [0.0063, 0.3556, 0.3469, 0.6167], "caption": "The same sign, larger.", "quiz": true, "country": "DK", "avoid": ["SK"]},
+    {"id": "denmark-five", "t": 295, "box": [0.3312, 0.2361, 0.1437, 0.25], "caption": "Five stripes and a loose head.", "quiz": true, "country": "DK", "also": ["FI", "IS"]}
+   ]
+  },
+  {
+   "id": "estonia",
+   "title": "Estonia",
+   "countries": ["EE"],
+   "chapter": "The Baltics",
+   "t": [350, 434],
+   "tell": "Three stripes and a neck.",
+   "points": [
+    "Estonia has three stripes, and the head sits on a neck.",
+    "It is the only Baltic country with a neck.",
+    "The blue often looks lighter than elsewhere. Take that with a pinch of salt, because new coverage can change it."
+   ],
+   "parts": [[350, 434], [1515, 1546]],
+   "lookalikes": [{"code": "LT", "how": "Three stripes with a robot."}, {"code": "LV", "how": "Five stripes."}],
+   "pics": [{"id": "estonia-neck", "t": 365, "box": [0.0563, 0.3833, 0.2, 0.35], "caption": "Three stripes, a neck, and light blue.", "quiz": true}]
+  },
+  {
+   "id": "latvia",
+   "title": "Latvia",
+   "countries": ["LV"],
+   "t": [350, 434],
+   "tell": "Five stripes and very long legs.",
+   "points": [
+    "Latvia is the only Baltic country with five stripes.",
+    "The legs are very long compared to the body. No other European country has that.",
+    "There is a small white line at the top of the right leg."
+   ],
+   "parts": [[350, 434], [1727, 1744]],
+   "trick": "Latvia, long legs.",
+   "lookalikes": [{"code": "EE", "how": "Three stripes."}, {"code": "FR", "how": "Five stripes too, with a long stride instead of long legs."}],
+   "pics": [{"id": "latvia-legs", "t": 365, "box": [0.4047, 0.3833, 0.2, 0.35], "caption": "The long legs.", "quiz": true}]
+  },
+  {
+   "id": "lithuania",
+   "title": "Lithuania, Ukraine, Russia and Belarus",
+   "countries": ["LT", "UA", "RU", "BY"],
+   "t": [350, 434],
+   "tell": "Three stripes and a robot.",
+   "points": [
+    "Three stripes with a stiff, robotic person whose head floats above the body.",
+    "Ukraine, Russia and Belarus have the same sign as Lithuania. There can be slight differences inside the countries.",
+    "So three stripes always means the east: Estonia with a neck, the others with the robot."
+   ],
+   "parts": [[350, 434], [1515, 1558]],
+   "trick": "Three stripes and a robot, straight from a Soviet factory.",
+   "lookalikes": [{"code": "EE", "how": "Three stripes, but a human shape with a neck."}, {"code": "LV", "how": "Five stripes."}],
+   "extra": ["From Plonk It: Russian crossing signs commonly have a bright yellow border, and the crossings are painted in white and yellow."],
+   "pics": [
+    {"id": "lithuania-robot", "t": 365, "box": [0.7281, 0.3833, 0.2, 0.35], "caption": "Lithuania.", "quiz": true, "country": "LT"},
+    {"id": "lithuania-large", "t": 1550, "box": [0.5687, 0.2333, 0.425, 0.7556], "caption": "The robot, larger.", "quiz": true, "country": "LT"},
+    {"id": "ukraine-robot", "t": 425, "box": [0.0547, 0.3694, 0.2, 0.3556], "caption": "Ukraine.", "quiz": true, "country": "UA"},
+    {"id": "russia-robot", "t": 425, "box": [0.7234, 0.3694, 0.2, 0.3556], "caption": "Russia.", "quiz": true, "country": "RU"}
+   ]
+  },
+  {
+   "id": "portugal",
+   "title": "Portugal",
+   "countries": ["PT"],
+   "chapter": "Western Europe",
+   "t": [434, 472],
+   "tell": "Five stripes and a belt that sits high.",
+   "points": [
+    "Portugal has five stripes, and the person wears a belt: a white line across the waist.",
+    "The belt sits higher than on any other sign.",
+    "A Portuguese sign with eight stripes, or with five and no belt, does exist, but both are rare."
+   ],
+   "parts": [[434, 472], [1760, 1808]],
+   "trick": "Portugal pulls its trousers up high.",
+   "lookalikes": [{"code": "ES", "how": "Eight stripes, no belt."}, {"code": "HR", "how": "The belt at a normal height."}, {"code": "HU", "how": "The belt very low."}],
+   "extra": ["São Tomé and Príncipe uses the same sign as Portugal. That example is from the end of the video."],
+   "pics": [
+    {"id": "portugal-belt", "t": 455, "box": [0.0312, 0.3556, 0.2469, 0.4389], "caption": "The high belt.", "quiz": true, "avoid": ["BA", "GR", "ME", "MK"]}
+   ]
+  },
+  {
+   "id": "france",
+   "title": "France and Monaco",
+   "countries": ["FR", "MC"],
+   "t": [434, 601],
+   "tell": "Five stripes, limbs like breadsticks, and a big step.",
+   "points": [
+    "France has five stripes and never a belt or a hat.",
+    "Arms and legs are thick and rounded at the ends, like breadsticks.",
+    "The step is wide. That is the best way to tell it from Italy."
+   ],
+   "parts": [[434, 601], [1702, 1727]],
+   "trick": "Baguettes for legs, and in a hurry.",
+   "lookalikes": [
+    {"code": "NL", "how": "Thin limbs with square ends and a small step."},
+    {"code": "IT", "how": "Thicker arms, and legs like open scissors."},
+    {"code": "DE", "how": "Always a hat or a belt."}
+   ],
+   "pics": [{"id": "france-stride", "t": 455, "box": [0.7266, 0.3556, 0.2469, 0.4389], "caption": "The wide step.", "quiz": true, "country": "FR"}]
+  },
+  {
+   "id": "netherlands",
+   "title": "Netherlands",
+   "countries": ["NL"],
+   "t": [472, 533],
+   "tell": "Skinny arms and legs with square ends.",
+   "points": ["Five stripes, and a person who is much skinnier than the French one.", "Arms and legs end square instead of round.", "The step is short."],
+   "parts": [[472, 533], [1744, 1762]],
+   "trick": "Straight and narrow, like a Dutch canal.",
+   "lookalikes": [{"code": "FR", "how": "Rounded breadsticks and a big step."}, {"code": "NO", "how": "Square ends too, but thick legs and four stripes."}],
+   "pics": [{"id": "netherlands-skinny", "t": 495, "box": [0.0703, 0.3583, 0.2375, 0.4222], "caption": "Skinny, with square ends.", "quiz": true}]
+  },
+  {
+   "id": "belgium",
+   "title": "Belgium",
+   "countries": ["BE"],
+   "t": [472, 533],
+   "tell": "A square head and two dashed lines.",
+   "points": [
+    "Belgium has no stripes at all, but two dashed lines.",
+    "The person looks like a Roblox figure, with a square head.",
+    "Nobody else in Europe uses this design."
+   ],
+   "parts": [[472, 533], [1451, 1473]],
+   "trick": "A head like a block of Belgian chocolate.",
+   "lookalikes": [
+    {"code": "AT", "how": "Dashed lines too, but with a hat and shoes."},
+    {"code": "GR", "how": "Dashed lines and a neck."},
+    {"code": "SI", "how": "Dashed lines and long feet."}
+   ],
+   "pics": [{"id": "belgium-square", "t": 495, "box": [0.7016, 0.35, 0.2453, 0.4361], "caption": "The square head.", "quiz": true}]
+  },
+  {
+   "id": "germany",
+   "title": "Germany and Luxembourg",
+   "countries": ["DE", "LU"],
+   "t": [522, 570],
+   "tell": "A hat or a low belt. One of the two is always there.",
+   "points": [
+    "Germany and Luxembourg use the same two designs.",
+    "One wears a hat and takes a very long step. The other has a low belt and no hat.",
+    "A person without either is not from here.",
+    "Harrier isn't sure whether one of the two is more common."
+   ],
+   "parts": [[522, 570], [1760, 1860]],
+   "lookalikes": [
+    {"code": "FR", "how": "Never a hat or a belt."},
+    {"code": "CZ", "how": "A hat too, but with real shoes and a smaller step."},
+    {"code": "HU", "how": "The belt is even lower."}
+   ],
+   "pics": [
+    {"id": "germany-hat", "t": 545, "box": [0.6906, 0.3583, 0.1313, 0.2278], "caption": "The hat and the long step.", "quiz": true, "country": "DE", "avoid": ["CZ", "SK"]},
+    {"id": "germany-belt", "t": 545, "box": [0.8266, 0.5694, 0.1281, 0.2278], "caption": "The low belt.", "quiz": true, "country": "DE", "also": ["SK"], "avoid": ["BA", "GR", "HR", "ME", "MK"]},
+    {"id": "luxembourg-hat", "t": 545, "box": [0.0516, 0.3583, 0.1313, 0.2278], "caption": "The same hat in Luxembourg.", "quiz": true, "country": "LU", "avoid": ["CZ", "SK"]},
+    {"id": "luxembourg-belt", "t": 545, "box": [0.1875, 0.5694, 0.1281, 0.2278], "caption": "The same belt in Luxembourg.", "quiz": true, "country": "LU", "also": ["SK"], "avoid": ["BA", "GR", "HR", "ME", "MK"]}
+   ]
+  },
+  {
+   "id": "italy",
+   "title": "Italy, San Marino and Malta",
+   "countries": ["IT", "SM", "MT"],
+   "t": [554, 601],
+   "tell": "The plain one: five stripes, legs like open scissors.",
+   "points": [
+    "Five stripes, no belt, no hat. This is the standard version of the sign.",
+    "The arms are thick, and so are the legs.",
+    "The legs open like a pair of scissors, less wide than in France.",
+    "Italy, San Marino and Malta share it with a long list of countries in the Balkans, and with Romania and Turkey."
+   ],
+   "parts": [[554, 601], [1616, 1646]],
+   "trick": "An Italian tailor holds the scissors.",
+   "lookalikes": [
+    {"code": "FR", "how": "A wider step and thinner limbs."},
+    {"code": "AL", "how": "The same sign."},
+    {"code": "AT", "how": "No stripes, but dashed lines."}
+   ],
+   "extra": ["From Plonk It: San Marino also has crossings painted blue, with signs hanging above them."],
+   "pics": [
+    {"id": "italy-scissors", "t": 575, "box": [0.0516, 0.3556, 0.2375, 0.4222], "caption": "The scissors.", "quiz": true, "country": "IT", "also": ["AL", "ME", "MK", "RS", "BA", "RO", "TR", "SI", "GR"]}
+   ]
+  },
+  {
+   "id": "austria",
+   "title": "Austria",
+   "countries": ["AT"],
+   "t": [554, 601],
+   "tell": "Dashed lines, a hat and shoes.",
+   "points": ["Austria never has stripes. It uses two dashed lines, like Belgium.", "The person wears a hat and shoes."],
+   "parts": [[554, 601], [795, 860], [1499, 1515]],
+   "trick": "Dressed up for a walk in the mountains.",
+   "lookalikes": [
+    {"code": "BE", "how": "A square head."},
+    {"code": "SI", "how": "Long feet and no hat."},
+    {"code": "CH", "how": "A hat as well, but seven stripes on a tall sign."}
+   ],
+   "extra": ["Plonk It adds that every neighbour of Austria uses stripes. Slovenia is the one to watch, because it also has the dashed version."],
+   "pics": [{"id": "austria-hat", "t": 575, "box": [0.7281, 0.35, 0.2406, 0.4278], "caption": "Hat, shoes and dashed lines.", "quiz": true, "avoid": ["ME"]}]
+  },
+  {
+   "id": "united-kingdom",
+   "title": "United Kingdom",
+   "countries": ["GB"],
+   "t": [601, 648],
+   "tell": "Never a blue sign.",
+   "points": ["The United Kingdom doesn't have the blue sign at all.", "It does have a triangle with a red edge. You can probably find that one in Ireland too."],
+   "parts": [[601, 648], [1692, 1702]],
+   "lookalikes": [{"code": "IE", "how": "Yellow diamonds, and now and then a blue sign."}],
+   "extra": ["From Plonk It: look for black and white posts with a yellow ball on top. They mark most crossings."],
+   "pics": [{"id": "uk-red", "t": 615, "box": [0.0437, 0.3278, 0.3312, 0.5056], "caption": "The red triangle.", "quiz": true, "also": ["IE"], "avoid": ["GR"]}]
+  },
+  {
+   "id": "czechia",
+   "title": "Czechia",
+   "countries": ["CZ"],
+   "chapter": "Central and eastern Europe",
+   "t": [648, 731],
+   "tell": "Always a fancy hat, in a large triangle.",
+   "points": [
+    "The person always wears a fancy hat.",
+    "The triangle fills most of the sign.",
+    "The feet stand on the stripes.",
+    "This should be the only type in Czechia. A belt or a bare head rules it out."
+   ],
+   "parts": [[648, 731], [1808, 1868]],
+   "trick": "Czech the hat.",
+   "lookalikes": [{"code": "SK", "how": "A smaller triangle, a simpler hat, and feet that float."}, {"code": "DE", "how": "A longer step, and no real shoes."}],
+   "extra": ["Plonk It adds that a Czech sign with the stripes squeezed together, like in Slovakia, exists but is very rare."],
+   "pics": [
+    {"id": "czechia-hat", "t": 665, "box": [0.0203, 0.3444, 0.2719, 0.4833], "caption": "The fancy hat and the large triangle.", "quiz": true, "avoid": ["DE", "LU", "NO", "SK"]}
+   ]
+  },
+  {
+   "id": "slovakia",
+   "title": "Slovakia",
+   "countries": ["SK"],
+   "t": [648, 795],
+   "tell": "A small triangle and a farmer's hat. And a lot of odd ones.",
+   "points": [
+    "The triangle is smaller than in Czechia, with more blue around it.",
+    "The hat is often simpler, like the hat of a farmer or a worker.",
+    "The feet float above the stripes instead of standing on them.",
+    "Slovakia has the widest range of signs in Europe, most of them rare: with a low belt, with a bare head, even with six stripes.",
+    "Between Czechia and Slovakia: a low belt or a bare head means Slovakia.",
+    "The quality is often worse too. The person can look round and plump instead of neat."
+   ],
+   "parts": [[648, 795], [860, 926], [1808, 1890]],
+   "trick": "The farmer has a small field: a small triangle.",
+   "lookalikes": [
+    {"code": "CZ", "how": "Large triangle, fancy hat, feet on the stripes."},
+    {"code": "HU", "how": "A belt almost every time."},
+    {"code": "HR", "how": "A belt too, but never a hat."}
+   ],
+   "extra": ["Plonk It sees the belt as one of two major designs in Slovakia, so it may be less rare than the video says."],
+   "pics": [
+    {"id": "slovakia-farmer", "t": 665, "box": [0.3344, 0.3333, 0.1656, 0.2944], "caption": "The simple hat in a small triangle.", "quiz": true, "avoid": ["CZ"]},
+    {"id": "slovakia-purple", "t": 665, "box": [0.5031, 0.5333, 0.1625, 0.2889], "caption": "The same on a darker sign.", "quiz": true, "avoid": ["CZ"]},
+    {"id": "slovakia-green", "t": 875, "box": [0.8281, 0.4389, 0.1406, 0.25], "caption": "The low belt.", "quiz": true, "also": ["DE", "LU"], "avoid": ["BA", "GR", "HR", "HU", "ME", "MK"]},
+    {"id": "slovakia-six", "t": 1886, "box": [0.7438, 0.3611, 0.1812, 0.3222], "caption": "A rare one with six stripes."},
+    {"id": "slovakia-rare", "t": 735, "box": [0.1906, 0.25, 0.6188, 0.5389], "caption": "Slovak signs collected by GeoHints."}
+   ]
+  },
+  {
+   "id": "hungary",
+   "title": "Hungary",
+   "countries": ["HU"],
+   "t": [648, 812],
+   "tell": "The lowest belt of all.",
+   "points": [
+    "Hungary pretty much always has a belt, and it sits very low, right above the legs.",
+    "There are five stripes and normally no hat.",
+    "Rare versions have four stripes, or a hat and shoes. Those may be from older coverage.",
+    "The dashed version with long feet, which Croatia has, shouldn't exist here."
+   ],
+   "parts": [[648, 812], [860, 926], [1245, 1262], [1760, 1808]],
+   "trick": "Hungary lost weight: the belt slid down.",
+   "lookalikes": [
+    {"code": "HR", "how": "The belt sits higher."},
+    {"code": "RO", "how": "The same person without a belt."},
+    {"code": "SK", "how": "A belt is possible, but rarer."}
+   ],
+   "pics": [
+    {"id": "hungary-belt", "t": 665, "box": [0.6984, 0.3306, 0.2891, 0.5139], "caption": "The very low belt.", "quiz": true, "avoid": ["DE", "GR", "LU", "SK"]},
+    {"id": "hungary-rare", "t": 795, "box": [0.2297, 0.25, 0.5437, 0.5556], "caption": "Hungarian signs collected by GeoHints."}
+   ]
+  },
+  {
+   "id": "slovenia",
+   "title": "Slovenia",
+   "countries": ["SI"],
+   "t": [795, 860],
+   "tell": "No belt with stripes, or long feet with dashes.",
+   "points": [
+    "Slovenia has two versions: with stripes, or with two dashed lines.",
+    "With stripes the person pretty much never wears a belt, and looks like the Italian one.",
+    "With dashed lines the person has long feet, without shoes and without a hat."
+   ],
+   "parts": [[795, 860], [1483, 1500]],
+   "trick": "Slovenia: slippers instead of shoes.",
+   "lookalikes": [
+    {"code": "HR", "how": "A belt whenever there are stripes."},
+    {"code": "AT", "how": "Dashed lines with a hat and shoes."},
+    {"code": "IT", "how": "The same person with stripes."}
+   ],
+   "pics": [
+    {"id": "slovenia-five", "t": 815, "box": [0.3469, 0.3417, 0.1562, 0.2778], "caption": "Five stripes, no belt.", "quiz": true, "also": ["IT", "SM", "MT", "AL", "ME", "MK", "RS", "BA", "RO", "TR", "GR"]},
+    {"id": "slovenia-dashes", "t": 815, "box": [0.5016, 0.5556, 0.1531, 0.2722], "caption": "Dashed lines and long feet.", "quiz": true, "also": ["HR", "BA", "RS", "ME", "MK"], "avoid": ["CY", "GR"]}
+   ]
+  },
+  {
+   "id": "croatia",
+   "title": "Croatia",
+   "countries": ["HR"],
+   "t": [795, 942],
+   "tell": "Stripes come with a belt.",
+   "points": [
+    "When a Croatian sign has stripes, the person wears a belt.",
+    "The version with dashed lines and long feet exists too, the same as in Slovenia.",
+    "Never a hat. With a hat, between Slovakia, Hungary and Croatia, choose Slovakia.",
+    "Signs with dashed lines have more odd exceptions than signs with stripes."
+   ],
+   "parts": [[795, 942], [1483, 1500], [1793, 1808]],
+   "trick": "Croatia, cravat and belt: it is well dressed.",
+   "lookalikes": [
+    {"code": "SI", "how": "No belt with stripes."},
+    {"code": "HU", "how": "The belt sits lower, and no dashed version."},
+    {"code": "BA", "how": "Has the belt and also the version without."}
+   ],
+   "pics": [
+    {"id": "croatia-belt", "t": 815, "box": [0.6922, 0.3417, 0.1562, 0.2778], "caption": "Five stripes and a belt.", "quiz": true, "also": ["BA", "ME", "MK"], "avoid": ["DE", "GR", "LU", "SK"]},
+    {"id": "croatia-dashes", "t": 815, "box": [0.8438, 0.5639, 0.1531, 0.2722], "caption": "Dashed lines and long feet.", "quiz": true, "also": ["SI", "BA", "RS", "ME", "MK"], "avoid": ["CY", "GR"]}
+   ]
+  },
+  {
+   "id": "bosnia",
+   "title": "Bosnia and Herzegovina",
+   "countries": ["BA"],
+   "t": [926, 1006],
+   "tell": "All three: with a belt, without one, and with dashes.",
+   "points": [
+    "Bosnia has three versions: stripes with a belt, stripes without a belt, and dashed lines with long feet.",
+    "Croatia misses one of them. Stripes without a belt: Bosnia over Croatia.",
+    "Serbia misses another. A belt: Bosnia over Serbia.",
+    "The dashed version is the same in all three countries."
+   ],
+   "parts": [[926, 1006], [1119, 1135], [1483, 1500]],
+   "trick": "Bosnia sits in the middle, so it takes from both sides.",
+   "lookalikes": [{"code": "HR", "how": "Always a belt with stripes."}, {"code": "RS", "how": "Never a belt."}],
+   "pics": [
+    {"id": "bosnia-belt", "t": 945, "box": [0.0187, 0.325, 0.1313, 0.2278], "caption": "With a belt.", "quiz": true, "also": ["HR", "ME", "MK"], "avoid": ["DE", "GR", "LU", "SK"]},
+    {"id": "bosnia-five", "t": 945, "box": [0.1859, 0.325, 0.1281, 0.2278], "caption": "Without a belt.", "quiz": true, "also": ["IT", "SM", "MT", "AL", "ME", "MK", "RS", "RO", "TR", "SI", "GR"]},
+    {"id": "bosnia-dashes", "t": 945, "box": [0.0813, 0.5667, 0.1437, 0.2556], "caption": "Dashed lines.", "quiz": true, "also": ["SI", "HR", "RS", "ME", "MK"], "avoid": ["CY", "GR"]}
+   ]
+  },
+  {
+   "id": "serbia",
+   "title": "Serbia",
+   "countries": ["RS"],
+   "t": [942, 1022],
+   "tell": "Never a belt.",
+   "points": ["Serbia has stripes without a belt, or dashed lines with long feet.", "A belt rules it out, against Bosnia, Montenegro and North Macedonia."],
+   "parts": [[942, 1022], [1119, 1165], [1483, 1500]],
+   "trick": "Serbia goes beltless.",
+   "lookalikes": [{"code": "BA", "how": "Can have a belt."}, {"code": "RO", "how": "No belt either, but no dashed version."}, {"code": "BG", "how": "Four stripes."}],
+   "pics": [
+    {"id": "serbia-five", "t": 945, "box": [0.8047, 0.5611, 0.1484, 0.2639], "caption": "Five stripes, no belt.", "quiz": true, "also": ["IT", "SM", "MT", "AL", "ME", "MK", "BA", "RO", "TR", "SI", "GR"]},
+    {"id": "serbia-dashes", "t": 945, "box": [0.6578, 0.325, 0.15, 0.2667], "caption": "Dashed lines and long feet.", "quiz": true, "also": ["SI", "HR", "BA", "ME", "MK"], "avoid": ["CY", "GR"]}
+   ]
+  },
+  {
+   "id": "montenegro",
+   "title": "Montenegro and North Macedonia",
+   "countries": ["ME", "MK"],
+   "t": [1006, 1070],
+   "tell": "The same three types, and a lot of odd ones in Montenegro.",
+   "points": [
+    "These two share exactly the same types: with a belt, without one, and dashed lines.",
+    "Montenegro also has many rare versions. It is a good example of why you should be careful in the Balkans.",
+    "A belt rules out Albania and Serbia. Stripes without a belt rule out Croatia."
+   ],
+   "parts": [[1006, 1070], [1070, 1120], [1483, 1500]],
+   "lookalikes": [{"code": "AL", "how": "Never a belt."}, {"code": "RS", "how": "Never a belt."}, {"code": "BA", "how": "The same three types."}],
+   "pics": [
+    {"id": "montenegro-five", "t": 1025, "box": [0.1672, 0.325, 0.1484, 0.2667], "caption": "Montenegro, without a belt.", "quiz": true, "country": "ME", "also": ["IT", "SM", "MT", "AL", "RS", "BA", "RO", "TR", "SI", "GR"]},
+    {"id": "montenegro-belt", "t": 1025, "box": [0.0938, 0.5889, 0.15, 0.2667], "caption": "Montenegro, with a belt.", "quiz": true, "country": "ME", "also": ["HR", "BA"], "avoid": ["DE", "GR", "LU", "SK"]},
+    {"id": "montenegro-dashes", "t": 1025, "box": [0.0187, 0.325, 0.15, 0.2667], "caption": "Montenegro, dashed lines.", "quiz": true, "country": "ME", "also": ["SI", "HR", "BA", "RS"], "avoid": ["CY", "GR"]},
+    {"id": "macedonia-five", "t": 1025, "box": [0.8219, 0.325, 0.15, 0.2667], "caption": "North Macedonia, without a belt.", "quiz": true, "country": "MK", "also": ["IT", "SM", "MT", "AL", "RS", "BA", "RO", "TR", "SI", "GR"]},
+    {"id": "macedonia-belt", "t": 1025, "box": [0.7484, 0.5889, 0.15, 0.2667], "caption": "North Macedonia, with a belt.", "quiz": true, "country": "MK", "also": ["HR", "BA"], "avoid": ["DE", "GR", "LU", "SK"]},
+    {"id": "macedonia-dashes", "t": 1025, "box": [0.675, 0.325, 0.15, 0.2667], "caption": "North Macedonia, dashed lines.", "quiz": true, "country": "MK", "also": ["SI", "HR", "BA", "RS"], "avoid": ["CY", "GR"]},
+    {"id": "montenegro-rare", "t": 1045, "box": [0.2297, 0.2583, 0.5406, 0.5556], "caption": "Signs from Montenegro collected by GeoHints."}
+   ]
+  },
+  {
+   "id": "albania",
+   "title": "Albania",
+   "countries": ["AL"],
+   "t": [1054, 1120],
+   "tell": "The Italian sign.",
+   "points": [
+    "Albania has five stripes and never a belt.",
+    "It copies Italy in many things: the bollards and the black backs of signs are often the same too.",
+    "A belt between Albania and Montenegro means Montenegro."
+   ],
+   "trick": "Albania looks across the sea and copies Italy.",
+   "lookalikes": [
+    {"code": "IT", "how": "The same sign, the same bollards."},
+    {"code": "ME", "how": "Can have a belt."},
+    {"code": "HR", "how": "Always a belt with stripes."}
+   ],
+   "pics": [
+    {"id": "albania-five", "t": 1075, "box": [0.0266, 0.3278, 0.3, 0.5278], "caption": "Five stripes, no belt.", "quiz": true, "also": ["IT", "SM", "MT", "ME", "MK", "RS", "BA", "RO", "TR", "SI", "GR"]}
+   ]
+  },
+  {
+   "id": "romania",
+   "title": "Romania",
+   "countries": ["RO"],
+   "t": [1119, 1165],
+   "tell": "Five stripes, nothing else.",
+   "points": [
+    "Romania mostly has five stripes, without a belt and without a hat.",
+    "Dashed lines with long feet would be strange here. Think of Serbia or Bosnia then.",
+    "Against Hungary: no belt means Romania. That helps, because both have holey poles.",
+    "Against Slovakia: a belt or a hat means Slovakia."
+   ],
+   "parts": [[1119, 1165], [1245, 1290]],
+   "lookalikes": [{"code": "HU", "how": "A very low belt."}, {"code": "BG", "how": "Four stripes."}, {"code": "RS", "how": "The same, plus a dashed version."}],
+   "pics": [
+    {"id": "romania-five", "t": 1135, "box": [0.3531, 0.3222, 0.2844, 0.5056], "caption": "Five stripes, no belt.", "quiz": true, "also": ["IT", "SM", "MT", "AL", "ME", "MK", "RS", "BA", "TR", "SI", "GR"]}
+   ]
+  },
+  {
+   "id": "bulgaria",
+   "title": "Bulgaria",
+   "countries": ["BG"],
+   "t": [1149, 1262],
+   "tell": "Four stripes in the Balkans.",
+   "points": [
+    "Four stripes in the Balkans is Bulgaria, by far.",
+    "Often the person has a hat and shoes. A version without a hat is surprisingly common.",
+    "Five stripes should make you suspicious of Bulgaria.",
+    "Dashed lines or a belt would be strange here too.",
+    "Signs in the Balkans are often of poor quality, so take the details with a pinch of salt."
+   ],
+   "parts": [[1149, 1262], [1558, 1598]],
+   "trick": "Bulgaria tips its hat to the number four.",
+   "lookalikes": [
+    {"code": "NO", "how": "Four stripes too, at the other end of Europe."},
+    {"code": "RS", "how": "Five stripes or dashed lines."},
+    {"code": "RO", "how": "Five stripes."}
+   ],
+   "pics": [
+    {"id": "bulgaria-hat", "t": 1165, "box": [0.0328, 0.3333, 0.2531, 0.4444], "caption": "Four stripes, a hat and shoes.", "quiz": true, "avoid": ["NO"]},
+    {"id": "bulgaria-no-hat", "t": 1225, "box": [0.3469, 0.2333, 0.3063, 0.55], "caption": "Four stripes without a hat.", "quiz": true, "avoid": ["HU", "NO"]}
+   ]
+  },
+  {
+   "id": "turkey",
+   "title": "Turkey",
+   "countries": ["TR"],
+   "t": [1277, 1371],
+   "tell": "Five stripes, never a belt. And odd yellow ones.",
+   "points": [
+    "Turkey normally has stripes, five of them, and never a belt.",
+    "GeoHints found several other versions. It isn't clear how common they are.",
+    "Some of them are yellow. You won't see those in Greece."
+   ],
+   "lookalikes": [{"code": "GR", "how": "Mostly dashed lines and a neck."}, {"code": "BG", "how": "Four stripes."}],
+   "pics": [
+    {"id": "turkey-five", "t": 1295, "box": [0.0453, 0.3528, 0.2594, 0.4722], "caption": "Five stripes, no belt.", "quiz": true, "also": ["IT", "SM", "MT", "AL", "ME", "MK", "RS", "BA", "RO", "SI", "GR"]},
+    {"id": "turkey-rare", "t": 1355, "box": [0.2219, 0.2389, 0.5563, 0.5778], "caption": "Turkish signs collected by GeoHints."}
+   ]
+  },
+  {
+   "id": "greece",
+   "title": "Greece",
+   "countries": ["GR"],
+   "t": [1277, 1422],
+   "tell": "Dashed lines and a person with a neck.",
+   "points": [
+    "Most Greek signs have two dashed lines instead of stripes.",
+    "The person looks more human, with a neck and some face.",
+    "Signs with five stripes exist, and even some with a belt, but those are much rarer. Don't choose Croatia when everything else says Greece.",
+    "A red triangle with a yellow background is common too."
+   ],
+   "parts": [[1277, 1422], [1499, 1517]],
+   "trick": "A real person with a neck and a face, like a Greek statue.",
+   "lookalikes": [
+    {"code": "CY", "how": "A similar sign, but Cyprus drives on the left."},
+    {"code": "TR", "how": "Stripes."},
+    {"code": "SI", "how": "Dashed lines, long feet, no neck."}
+   ],
+   "pics": [
+    {"id": "greece-neck", "t": 1295, "box": [0.3641, 0.3472, 0.2719, 0.4833], "caption": "Dashed lines and a neck.", "quiz": true, "also": ["CY"]},
+    {"id": "greece-rare", "t": 1375, "box": [0.2344, 0.2389, 0.5312, 0.5556], "caption": "Greek signs collected by GeoHints."}
+   ]
+  },
+  {
+   "id": "cyprus",
+   "title": "Cyprus",
+   "countries": ["CY"],
+   "t": [1277, 1340],
+   "tell": "Black and white stripes in one sign, and driving on the left.",
+   "points": [
+    "One version has dashed lines and a neck, like in Greece.",
+    "The other is odd: you see the black stripes and the white ones, and the person wears a belt.",
+    "Harrier isn't sure how well Cyprus has been researched.",
+    "The easy way out: Cyprus drives on the left, Greece on the right."
+   ],
+   "parts": [[1277, 1340], [1499, 1517]],
+   "lookalikes": [{"code": "GR", "how": "Drives on the right."}],
+   "pics": [
+    {"id": "cyprus-dashes", "t": 1295, "box": [0.6625, 0.35, 0.1703, 0.3194], "caption": "Dashed lines, like in Greece.", "quiz": true, "also": ["GR"]},
+    {"id": "cyprus-white-stripes", "t": 1295, "box": [0.8266, 0.5111, 0.1484, 0.3194], "caption": "The odd one with black and white stripes.", "quiz": true}
+   ]
+  },
+  {
+   "id": "count-few",
+   "title": "None, three or four stripes",
+   "countries": [],
+   "chapter": "Count the stripes",
+   "kind": "note",
+   "t": [1422, 1616],
+   "tell": "Fewer than five stripes narrows it down fast.",
+   "points": [
+    "No stripes: a solid line is Poland. A square head is Belgium. A hat and shoes is Austria.",
+    "Still no stripes: long feet mean Slovenia, Croatia, Bosnia, Serbia, Montenegro or North Macedonia. A neck means Greece or Cyprus.",
+    "Three stripes: Estonia with a neck. The robot is Lithuania, Ukraine, Russia or Belarus.",
+    "Four stripes: a yellow triangle is Iceland, square legs are Norway, a man or a woman is Sweden. In the Balkans it is Bulgaria."
+   ],
+   "pics": [
+    {"id": "map-none", "t": 1487, "box": [0.5469, 0.2056, 0.4437, 0.7], "caption": "Where signs have no stripes."},
+    {"id": "map-three", "t": 1529, "box": [0.4344, 0.2639, 0.55, 0.6889], "caption": "Where signs have three stripes."},
+    {"id": "map-four", "t": 1592, "box": [0.5266, 0.2306, 0.4688, 0.75], "caption": "Where signs have four stripes."}
+   ]
+  },
+  {
+   "id": "count-five",
+   "title": "Five stripes",
+   "countries": [],
+   "kind": "note",
+   "t": [1616, 1868],
+   "tell": "The most common number. Now look at the person.",
+   "points": [
+    "No belt, no hat, legs like scissors: Italy, San Marino, Malta, Albania, Montenegro, North Macedonia, Serbia, Bosnia, Romania or Turkey.",
+    "A big loose head and legs close together: Finland, Iceland, Denmark, the Faroe Islands or Greenland.",
+    "A long step: France or Monaco. Long legs: Latvia. A long step with a neck: the old Finnish sign. A short neck and a yellow frame: Ireland.",
+    "A belt sits high in Portugal, at a normal height in Croatia, Bosnia, North Macedonia and Montenegro, low in Germany, Luxembourg and Slovakia, and very low in Hungary.",
+    "A fancy hat: Czechia, sometimes Norway. A hat with a long step: Germany or Luxembourg. A small triangle: Slovakia."
+   ],
+   "pics": [
+    {"id": "five-plain", "t": 1640, "box": [0.0, 0.1667, 1.0, 0.8333], "caption": "Five stripes without belt or hat."},
+    {"id": "five-belts", "t": 1775, "box": [0.0, 0.2, 1.0, 0.8], "caption": "Five stripes with a belt, from high to very low."},
+    {"id": "five-hats", "t": 1823, "box": [0.0, 0.1833, 1.0, 0.8056], "caption": "Five stripes with a hat."}
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Not there yet: Georgia, Kosovo and Moldova",
+   "countries": [],
+   "kind": "note",
+   "t": [1950, 2042],
+   "tell": "Three countries that may get coverage later.",
+   "points": [
+    "Georgia uses the same robot with three stripes as Ukraine, Russia and Lithuania.",
+    "Kosovo has the plain version with five stripes, as far as Harrier could find. No belt.",
+    "Moldova also has the plain version with five stripes."
+   ],
+   "pics": [
+    {"id": "georgia", "t": 1991, "box": [0.0469, 0.1056, 0.4469, 0.7944], "caption": "Georgia."},
+    {"id": "kosovo", "t": 2012, "box": [0.0219, 0.05, 0.4531, 0.8889], "caption": "Kosovo."},
+    {"id": "moldova", "t": 2033, "box": [0.0281, 0.0778, 0.475, 0.8444], "caption": "Moldova, here with a yellow frame."}
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "Before you go",
+   "countries": [],
+   "kind": "note",
+   "t": [2042, 2160],
+   "tell": "Use this to choose between European countries, not to find the continent.",
+   "points": [
+    "The same signs exist outside Europe, and they can be identical. São Tomé and Príncipe has the Portuguese one.",
+    "Other continents give you better clues than this sign.",
+    "Most of the work behind this comes from GeoHints. Have a look at their site, and report odd signs in their Discord.",
+    "This video replaces an older one by Harrier about the same signs."
+   ],
+   "pics": []
+  }
+ ]
+}

@@ -720,3 +720,41 @@ Checked against the Plonk It guides (`https://www.plonkit.net/<country>`):
   poles there. Rainbolt says about 95% (WIRED). The atlas now gives both.
 - **Not confirmed elsewhere,** so only his own observation: darker wood in Botswana, thinner poles on
   Borneo, the single band in Hawaii, double poles at 90 degrees in Ghana, painted stickers in Peru.
+
+## Four more basic trainings (2026-12-31)
+
+All four follow one video from start to finish. The pictures are frames of that video. What comes from
+somewhere else is in `extra` on the card, with its source.
+
+| File | Video | Cards | Pictures |
+|---|---|---|---|
+| `pole-europe-training.json` | [LxWFy5o3dDg](https://www.youtube.com/watch?v=LxWFy5o3dDg), zi8gzag | 28 | 99 |
+| `crossing-training.json` | [DKHCRoHYfpo](https://www.youtube.com/watch?v=DKHCRoHYfpo), Harrier | 39 | 83 |
+| `line-training.json` | [hbD3NMB19cA](https://www.youtube.com/watch?v=hbD3NMB19cA), Lennli (German) | 24 | 59 |
+| `plate-training.json` | [lHpLDVH6lP4](https://www.youtube.com/watch?v=lHpLDVH6lP4), zi8gzag 2 | 78 | 111 |
+
+Checked against the Plonk It guides, and for road lines also against
+[GeoPeter's video](https://www.youtube.com/watch?v=gPyysmdT2T4). Where they differ:
+
+- **Estonian poles.** He sees concrete and wood about half and half. Plonk It says round wood is the most
+  common. The card gives both.
+- **Slovakia's belt on crossing signs.** Rare according to Harrier, one of two major designs according to
+  Plonk It.
+- **Portugal's yellow strip** was dropped in 2020, not around 2022.
+- **Danish half yellow plates** are for vehicles used for work and privately ("parrot plates"), not
+  temporary ones.
+- **Yellow rear plates in Monaco** puzzle him. They are old French plates.
+- **Sri Lanka** has a rule: white and long in front, yellow and short at the back. He calls it mixed.
+- **Senegal's white plates with a blue strip** are a new Senegalese design, not only cars from Europe.
+
+The plate video shows blurred plates, so a card without a clear picture has no quiz question. That is why
+only 48 of the 111 pictures are in the quiz.
+
+Corrected in the atlas on the way:
+
+- Crossing signs: Latvia has five stripes, Estonia three. Liechtenstein has the tall Swiss sign with
+  seven. Luxembourg, Bosnia, Montenegro and North Macedonia can have a belt. Slovenia, Croatia and Bosnia
+  also have dashed lines. Malta has the plain sign with five stripes, Belarus three.
+- Plates: Malta and Hong Kong are mixed, Bermuda is long. Hong Kong and the Isle of Man have white in front
+  and yellow at the back. The guide no longer calls Sri Lanka yellow on both sides or Lesotho fully blue.
+- Road lines: Malaysia is no longer listed with yellow centre lines.

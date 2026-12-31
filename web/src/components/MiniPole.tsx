@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /**
- * Small drawings of the poles in the utility pole training, after the pictures in the video. All of
+ * Small drawings of the poles in the two pole trainings, after the pictures in the video. All of
  * them carry their wire at the same height, so a row of poles can be strung together.
  */
 const WOOD = "#8a6446";
@@ -15,12 +15,12 @@ const YELLOW = "#f3b32c";
 const ORANGE = "#ee7d2b";
 const GLASS = "#e9e4d8";
 
-type Top = "bar" | "wide" | "trident" | "one-side" | "same" | "alternate" | "arm" | "french" | "hook" | "bent" | "none" | "nibs" | "birds" | "metal-a" | "angle" | "spike" | "bulbs" | "long" | "two-bars" | "side-frame";
+type Top = "bar" | "wide" | "trident" | "one-side" | "same" | "alternate" | "arm" | "french" | "hook" | "bent" | "none" | "nibs" | "birds" | "metal-a" | "angle" | "spike" | "bulbs" | "long" | "two-bars" | "side-frame" | "float" | "hooks" | "metal-bar";
 interface Pole {
   color: string;
   w?: number;
   /** Shaft: solid by default. */
-  body?: "sections" | "small-sections" | "dots" | "top-dots" | "holes" | "hollow" | "mesh" | "ladder" | "stobie" | "open" | "a-frame" | "double";
+  body?: "sections" | "small-sections" | "dots" | "top-dots" | "holes" | "holes-down" | "holes-middle" | "hollow" | "mesh" | "ladder" | "stobie" | "open" | "a-frame" | "double" | "twin";
   top: Top;
   /** Painted or stuck on the pole. */
   extra?: ReactNode;
@@ -62,6 +62,9 @@ const TOPS: Record<Top, ReactNode> = {
   bulbs: [arm(9, Y + 3, 23, Y + 3), <rect key="l" x="4" y={Y + 1.4} width="7" height="3.4" rx="1.4" fill={GLASS} />, <rect key="r" x="21" y={Y + 1.4} width="7" height="3.4" rx="1.4" fill={GLASS} />, <rect key="t" x="14.3" y={Y - 6} width="3.4" height="8" rx="1.4" fill={GLASS} />],
   long: [arm(6, Y + 2, 26, Y + 2, "#6f6a66", 1.3), arm(8, Y + 2, 16, Y + 17, "#6f6a66", 1.1), dot(7, Y, 1.6, "#7b4437"), dot(16, Y, 1.6, "#7b4437"), dot(25, Y, 1.6, "#7b4437")],
   "two-bars": [arm(7, Y + 2, 25, Y + 2, METAL, 1.3), arm(7, Y + 7, 25, Y + 7, METAL, 1.3), dot(8), dot(16), dot(24)],
+  float: [arm(14.6, Y + 5, 13, Y + 1, METAL, 1.1), arm(17.4, Y + 5, 19, Y + 1, METAL, 1.1), arm(7, Y + 1, 25, Y + 1, METAL, 1.8), dot(8, Y - 1), dot(16, Y - 1), dot(24, Y - 1)],
+  hooks: [arm(16, Y + 4, 22, Y + 3, "#cfcabd", 1.3), arm(16, Y + 12, 10, Y + 11, "#cfcabd", 1.3), arm(16, Y + 20, 22, Y + 19, "#cfcabd", 1.3), dot(22.4, Y + 1, 2), dot(9.6, Y + 9, 2), dot(22.4, Y + 17, 2)],
+  "metal-bar": [arm(6, Y + 3, 26, Y + 3, METAL, 2.4), dot(8, Y, 1.7), dot(16, Y - 1, 1.7), dot(24, Y, 1.7)],
   "side-frame": [arm(16, Y + 1, 29, Y - 1, DARK), arm(25, Y, 25, Y + 20, DARK, 1.3), arm(25, Y + 20, 16, Y + 32, DARK, 1.3), arm(16, Y + 11, 26, Y + 9, DARK, 1.2), arm(16, Y + 18, 26, Y + 16, DARK, 1.2), dot(20, Y - 2), dot(24.5, Y - 3), dot(29, Y - 4)],
 };
 
@@ -118,6 +121,33 @@ const POLES: Record<string, Pole> = {
   victoria: { color: DARK, top: "bulbs" },
   "new-zealand": { color: PALE, w: 5.6, body: "hollow", top: "two-bars", extra: rect(30, 9, "#aeb9c6", 6.4) },
   outro: { color: WOOD, top: "bar" },
+  // Europe
+  "united-kingdom": { color: WOOD, top: "bar", extra: [...[18, 24, 30, 36].map((y) => arm(12.4, y, 19.6, y, "#c9ced4", 1.1)), rect(46, 7, YELLOW)] },
+  ireland: { color: WOOD, top: "one-side", extra: rect(46, 7, YELLOW) },
+  france: { color: CONCRETE, w: 5.6, body: "small-sections", top: "french", extra: rect(44, 6, "#3b6fd4", 5.6) },
+  belgium: { color: PALE, w: 6, body: "dots", top: "bar" },
+  spain: { color: CONCRETE, w: 5.6, body: "sections", top: "french" },
+  portugal: { color: CONCRETE, w: 5.8, body: "small-sections", top: "arm", extra: [30, 41.6, 53.2].map((y) => <circle key={y} cx="16" cy={y} r="1.7" fill="#0d1626" />) },
+  italy: { color: CONCRETE, top: "two-bars", extra: [8, 16, 24].map((x) => dot(x, Y + 5)) },
+  nordics: { color: WOOD, w: 3, top: "bar" },
+  czechia: { color: CONCRETE, w: 3.6, body: "twin", top: "float" },
+  slovakia: { color: CONCRETE, w: 3.6, body: "twin", top: "wide" },
+  hungary: { color: CONCRETE, w: 4.6, body: "holes-down", top: "bar" },
+  russia: { color: CONCRETE, w: 5.2, top: "metal-bar" },
+  estonia: { color: CONCRETE, body: "a-frame", top: "metal-bar" },
+  latvia: { color: WOOD, top: "hooks" },
+  lithuania: { color: CONCRETE, w: 5, top: "birds" },
+  ukraine: { color: CONCRETE, w: 5.2, top: "metal-bar", extra: rect(56, 16, "#f4f1ea", 5.2) },
+  poland: { color: CONCRETE, w: 5.6, body: "holes-middle", top: "bar" },
+  romania: { color: CONCRETE, w: 8, body: "holes", top: "bar", extra: rect(56, 6, YELLOW, 8) },
+  bulgaria: { color: PALE, top: "arm" },
+  greece: { color: "#a4582a", w: 4, top: "long" },
+  "north-macedonia": { color: PALE, w: 5, top: "bar" },
+  albania: { color: PALE, top: "float" },
+  montenegro: { color: CONCRETE, w: 3.4, top: "bar" },
+  croatia: { color: WOOD, top: "bar", extra: arm(17, 26, 25, 72, DARK, 2) },
+  serbia: { color: METAL, w: 7, body: "mesh", top: "two-bars" },
+  slovenia: { color: WOOD, top: "trident" },
 };
 
 function Shaft({ p }: { p: Pole }) {
@@ -139,6 +169,10 @@ function Shaft({ p }: { p: Pole }) {
       return <>{solid}{dots(11, 34)}</>;
     case "holes":
       return <>{solid}{[36, 43, 50, 57, 64].map((y) => hole(y, 4.5, "#0d1626"))}</>;
+    case "holes-down":
+      return <>{solid}{[17, 24, 31, 38, 45, 52, 59, 66].map((y) => hole(y, 4.5, "#0d1626"))}</>;
+    case "holes-middle":
+      return <>{solid}{[27, 34, 41, 48].map((y) => hole(y, 4.5, "#0d1626"))}</>;
     case "hollow":
       return <>{solid}{hole(18, 50)}</>;
     case "ladder":
@@ -164,6 +198,8 @@ function Shaft({ p }: { p: Pole }) {
       return <>{solid}{[14, 25, 36, 47, 58].map((y) => <rect key={y} x={a + 1.6} y={y} width={w - 3.2} height="8.5" fill="#0d1626" />)}</>;
     case "a-frame":
       return <><rect x="14" y={top} width="4.4" height={h} fill={p.color} /><path d="M17 12h3.6L29 72h-4.2Z" fill={p.color} /></>;
+    case "twin":
+      return <><rect x={15.7 - w} y={top + 5} width={w} height={h - 5} fill={p.color} /><rect x="16.3" y={top + 5} width={w} height={h - 5} fill={p.color} /></>;
     case "double":
       return <><rect x="10" y={top} width={w} height={h} fill={p.color} /><rect x="19" y={top} width={w} height={h} fill={p.color} />{[20, 34].map((y) => arm(9, y, 24, y + 3, "#77706a", 1.4))}</>;
     default:

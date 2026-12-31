@@ -7,7 +7,7 @@ import { api } from "../../lib/api";
 import { audio } from "../../lib/audio/engine";
 import type { TrainingDto, TrainingPic, TrainingStep } from "../../lib/types";
 import { placeName, useCountryIndex, type CountryName } from "../../lib/countries";
-import { trainingInfo, type TrainingInfo } from "../../lib/trainings";
+import { trainingInfo, whereFrom, type TrainingInfo } from "../../lib/trainings";
 import { Button, Empty, LinkButton, Panel, Segmented } from "../ui";
 import { WorldMap, type Frame } from "../WorldMap";
 import { WatchLink } from "../WatchLink";
@@ -60,7 +60,7 @@ export function wrongAnswers(pic: TrainingPic, step: TrainingStep, right: string
 /** "Where in the United States is this pole?" */
 const inCountry = (name: string) => (/^(United|Dominican|Philippines)/.test(name) ? `the ${name}` : name);
 const question = (q: Question, info: TrainingInfo, idx: Map<string, CountryName>) =>
-  q.ask === "region" ? `Where in ${inCountry(idx.get(q.step.countries[0])?.name || "")} is this ${info.noun}?` : `Where is this ${info.noun} from?`;
+  q.ask === "region" ? `Where in ${inCountry(idx.get(q.step.countries[0])?.name || "")} ${info.ask.are ? "are" : "is"} ${info.ask.this}?` : whereFrom(info);
 
 export function Quiz({ data }: { data: TrainingDto }) {
   const idx = useCountryIndex();
@@ -102,7 +102,7 @@ export function Quiz({ data }: { data: TrainingDto }) {
   if (!round)
     return (
       <Panel className="max-w-xl p-6">
-        <h2 className="font-display text-2xl">Where is this {info.noun} from?</h2>
+        <h2 className="font-display text-2xl">{whereFrom(info)}</h2>
         <p className="mt-2 text-haze">You get a picture from the video and name the country. {all.length} pictures in total, in random order.
           {all.some((x) => x.pic.region) && " With choices it sometimes asks for the region instead."}</p>
         <div className="mt-6 space-y-4">
@@ -297,7 +297,7 @@ function Ask({ q, mode, data, idx, label, score, onAnswer, onNext }: { q: Questi
             {picked ? <div className="pt-3">{verdict}</div> : <p className="hidden pt-1 text-sm text-haze lg:block">Keys 1 to {q.options.length} answer, Enter goes to the next picture.</p>}
           </div>
         ) : (
-          <MapAnswer q={q} steps={steps} noun={info.noun} idx={idx} picked={picked} onPick={pick} verdict={verdict} />
+          <MapAnswer q={q} steps={steps} info={info} idx={idx} picked={picked} onPick={pick} verdict={verdict} />
         )}
       </div>
     </div>
@@ -315,7 +315,7 @@ const FRAMES: { value: Frame; label: string }[] = [
 // The view stays where the player left it between questions.
 let lastFrame: Frame = "world";
 
-function MapAnswer({ q, steps, noun, idx, picked, onPick, verdict }: { q: Question; steps: TrainingStep[]; noun: string; idx: Map<string, CountryName>; picked: string | null; onPick: (code: string) => void; verdict: React.ReactNode }) {
+function MapAnswer({ q, steps, info, idx, picked, onPick, verdict }: { q: Question; steps: TrainingStep[]; info: TrainingInfo; idx: Map<string, CountryName>; picked: string | null; onPick: (code: string) => void; verdict: React.ReactNode }) {
   // Only the parts of the world this training visits.
   const frames = useMemo(() => {
     const used = new Set(steps.flatMap((s) => s.countries.map((c) => frameFor(idx, [c]))));
@@ -369,7 +369,7 @@ function MapAnswer({ q, steps, noun, idx, picked, onPick, verdict }: { q: Questi
           }}
           onHover={(code) => setHover(code ? code.slice(0, 2) : null)}
           onSelect={picked ? undefined : (code) => setPin(code.slice(0, 2))}
-          label={`Click the country this ${noun} is from`}
+          label={`Click the country ${info.ask.this} ${info.ask.are ? "are" : "is"} from`}
         />
         {show && (
           <div className="pointer-events-none absolute top-3 left-3 rounded-lg border border-ridge bg-night/90 px-3 py-1.5 text-sm">

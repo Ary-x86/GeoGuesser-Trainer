@@ -72,18 +72,20 @@ Street View panorama (`panoId`, `heading`, `pitch`, `fov`) or a video frame:
 - `clue`: a unique piece of that country's clue or region text, so the picture shows up beside it
 - `also`: countries where the same thing is common, never offered as a wrong answer
 
-## bollard-training.json and pole-training.json
+## The files that end in -training.json
 
-The basic trainings: one entry per stop, in the order of zi8gzag's video. Text is in our own
+The basic trainings: bollards, poles, European poles, crossing signs, road lines and license
+plates. One entry per stop, in the order of the video. Text is in our own
 words. `extra` holds what does not come from the video and is shown as such.
 
 - `tell`: the one thing to remember. `points`, `trick`, `rule`, `lookalikes`: the rest of the card.
-- `t`: start and end second of the part of the video. `parts`: when the video returns to a country.
+- `t`: start and end second of the part of the video. `parts`: when the video returns to a
+  country, every part in the order to watch them, with `t` first.
 - `chapter`: on the first stop of a part of the video, such as "Africa". Shown under the road.
 - `lookalikes[].step`: the card to link to, when a country has more than one.
 - `pics`: `t` (second) and `box` (crop as fractions of the frame: x, y, width, height).
   - `quiz: true` only when the picture has no label in it and one clear answer.
-  - `also`: countries with the same bollard, counted as right. `avoid`: too close to call from this
+  - `also`: countries where it looks the same, counted as right. `avoid`: too close to call from this
     picture, so never offered as a wrong answer.
   - `region` and `regions`: the part of the country the picture gives away, and the wrong answers to
     offer next to it.
@@ -91,6 +93,7 @@ words. `extra` holds what does not come from the video and is shown as such.
   - `place`: the panorama it was taken from, for the Street View link and the dot on the map.
   - `photo`: use this picture from `photos.json` instead of a frame of the video.
 
-The pictures are not in the repo. The button on the page, or `npm run assets:bollards` and
-`npm run assets:poles`, cuts them out of the video. To add a training, add its file to `FILES` in
-`server/src/knowledge/training.ts` and its texts to `web/src/lib/trainings.ts`.
+The pictures are not in the repo. The button on the page, or `npm run assets:<name>`, cuts them out of
+the video. To add a training, add its file to `FILES` in `server/src/knowledge/training.ts`, its texts to
+`web/src/lib/trainings.ts`, a small drawing per card to one of the `Mini` components in
+`web/src/components`, and an `assets:` script to `package.json`.
