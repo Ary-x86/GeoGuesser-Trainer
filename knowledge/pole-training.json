@@ -1,0 +1,1180 @@
+{
+ "id": "poles",
+ "title": "Utility pole basic training",
+ "video": {
+  "id": "zGnTEFPtmA4",
+  "title": "Geoguessr Tips: Guide to Utility Poles Around the World",
+  "channel": "zi8gzag",
+  "channelUrl": "https://www.youtube.com/@zi8gzag",
+  "seconds": 2082,
+  "more": [
+   {"label": "His document with every pole", "url": "https://docs.google.com/document/d/1_H5ignyvO42ACFfr7n02o0x2EyPYUhD-vgMNbnQANe4/"},
+   {"label": "Part one: Europe", "url": "https://youtu.be/LxWFy5o3dDg"}
+  ]
+ },
+ "steps": [
+  {
+   "id": "intro",
+   "title": "Before you start",
+   "countries": [],
+   "t": [0, 80],
+   "tell": "Utility poles and road lines are the two most useful clues there are.",
+   "points": [
+    "That counts most in no-move games, where you can only look around and zoom.",
+    "This video is the second part of his poles of the world series. The first part covers Europe, this one everything else.",
+    "He colours the world by the kind of pole a country mostly uses: wood, concrete, metal or a mix. The map on this card shows it.",
+    "In some countries the pole even gives the region. Australia, where he is from, is the best example.",
+    "The video is mainly for players with less experience, but he learned a lot himself while making it.",
+    "He also made a document with links to every pole in the video. Go through it once you have finished."
+   ],
+   "kind": "note",
+   "extra": ["Nearly every picture on the next cards has a link to the exact spot in Street View. Those spots come from his document."],
+   "pics": [
+    {"id": "intro-map", "t": 4, "box": [0, 0.235, 1, 0.725], "caption": "His own map. Even inside Australia it changes: metal in the Northern Territory, concrete in South Australia, a mix in Victoria."}
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "chapter": "North America",
+   "countries": ["CA"],
+   "t": [80, 165],
+   "tell": "Wooden poles, often with three points on top. Look which way the transformer faces.",
+   "points": [
+    "The standard pole is wooden with three points at the top. The United States uses very similar ones.",
+    "There is also a single pole with one small hook on top. You see that hook much more in North America than in Europe, though it exists elsewhere too.",
+    "The grey can on a pole is the transformer. In New Brunswick and British Columbia it basically always faces the road.",
+    "In other provinces, Ontario for example, it hangs parallel to the road, so it faces you as the driver. He found this fairly consistent.",
+    "A yellow sleeve on the cable that runs from the pole to the ground is very North American. It helps to rule out Europe."
+   ],
+   "trick": "BC and NB: the can faces the road, as if it wants to be seen. In most other provinces it looks at the driver.",
+   "lookalikes": [
+    {"code": "US", "how": "The same generic poles. Use state clues such as the yellow bands of California."},
+    {"code": "AR", "how": "Its wooden poles can look North American too. Check the road lines."}
+   ],
+   "extra": ["Plonk It lists the same two provinces and adds that in Nova Scotia and on Prince Edward Island the transformer sits at 45 degrees to the road."],
+   "pics": [
+    {"id": "canada-wood", "t": 84, "box": [0.3, 0.2, 0.5, 0.7], "caption": "The generic wooden pole, in Alberta.", "quiz": true, "also": ["US"], "avoid": ["AR", "AU", "LS", "ZA"], "place": {"pano": "kE0OeM0BboBpEIglKyh3ow", "lat": 50.87292, "lng": -111.18183, "heading": 32, "pitch": 4}, "noTrick": true},
+    {"id": "canada-top", "t": 92, "box": [0.36, 0.24, 0.36, 0.65], "caption": "Three points on top: left, right and centre.", "place": {"pano": "kE0OeM0BboBpEIglKyh3ow", "lat": 50.87292, "lng": -111.18183, "heading": 32, "pitch": 4}},
+    {"id": "canada-hook", "t": 102, "box": [0.32, 0.24, 0.34, 0.66], "caption": "A single pole with one small hook on top, in Manitoba.", "quiz": true, "also": ["US"], "avoid": ["AU", "LS", "PE", "UY"], "place": {"pano": "6vOW5gNkDuRZdPq4QuR_gQ", "lat": 49.82577, "lng": -96.88953, "heading": 142, "pitch": -2}, "noTrick": true},
+    {"id": "canada-face-road", "t": 122, "box": [0.42, 0.13, 0.3, 0.55], "caption": "New Brunswick: the transformer faces the road.", "quiz": true, "also": ["US"], "avoid": ["CO", "EC", "GT", "JP", "KR", "MX", "PH", "TW"], "place": {"pano": "AGHOYb2x7d_Ds677Ugb_Vw", "lat": 47.02468, "lng": -65.45287, "heading": 333, "pitch": 15}},
+    {"id": "canada-parallel", "t": 140, "box": [0.44, 0.12, 0.26, 0.5], "caption": "Ontario: the transformer hangs in line with the road and faces the driver.", "place": {"pano": "SN_fXKQV2uhfLwdPmg6FFw", "lat": 45.3209, "lng": -79.21328, "heading": 1, "pitch": 12}},
+    {"id": "canada-sleeve", "t": 156, "box": [0.3, 0.4, 0.34, 0.5], "caption": "The yellow sleeve on the cable that holds the pole up.", "quiz": true, "also": ["US"], "avoid": ["AU", "NZ", "ZA"], "place": {"pano": "SN_fXKQV2uhfLwdPmg6FFw", "lat": 45.3209, "lng": -79.21328, "heading": 1, "pitch": 12}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "united-states",
+   "title": "United States",
+   "countries": ["US"],
+   "t": [165, 198],
+   "tell": "The same wood as Canada. Three yellow bands mean California, one means Hawaii.",
+   "points": [
+    "The generic wooden pole is basically the same as the Canadian one, and so is the single pole with the hook.",
+    "Three yellow bands near the ground: you are in California.",
+    "About half of the poles in California have them. Without the bands you can start to doubt California a little.",
+    "Hawaii has a yellow band too, more like one big yellow sticker around the pole."
+   ],
+   "trick": "California is long, so it gets three bands. Hawaii is small, so it gets one.",
+   "lookalikes": [{"code": "CA", "how": "The same generic poles, without the state bands."}, {"code": "CO", "how": "Its bands are yellow and black, on concrete."}],
+   "extra": ["Plonk It confirms the three bands for California and names two exceptions: Modoc and Lassen County in the northeast."],
+   "pics": [
+    {"id": "us-wood", "t": 168, "box": [0.3, 0.2, 0.36, 0.7], "caption": "The generic wooden pole, in Wisconsin.", "place": {"pano": "NuXNIoKtzjcyUGfuKOGX5Q", "lat": 44.14253, "lng": -90.30836, "heading": 160, "pitch": 13}},
+    {"id": "us-hook", "t": 172, "box": [0.28, 0.12, 0.36, 0.6], "caption": "A single pole with the small hook on top, in Minnesota.", "quiz": true, "also": ["CA"], "avoid": ["AU", "LS", "PE", "UY"], "place": {"pano": "TxFbtsPLxmacy6yXUmbTFg", "lat": 44.3054, "lng": -91.9943, "heading": 243, "pitch": 7}, "noTrick": true},
+    {"id": "us-california", "t": 178, "box": [0.3, 0.3, 0.42, 0.6], "caption": "California: three yellow bands near the ground.", "quiz": true, "region": "California", "regions": ["Hawaii", "Texas", "New York"], "place": {"pano": "b3LFtT434YW0R7LE3fwatQ", "lat": 35.60807, "lng": -117.65612, "heading": 326, "pitch": 0}},
+    {"id": "us-california-road", "t": 182, "box": [0.3, 0.11, 0.42, 0.72], "caption": "The same pole in full.", "quiz": true, "region": "California", "regions": ["Hawaii", "Florida", "Texas"], "place": {"pano": "b3LFtT434YW0R7LE3fwatQ", "lat": 35.60807, "lng": -117.65612, "heading": 326, "pitch": 0}},
+    {"id": "us-hawaii", "t": 196, "box": [0.28, 0.11, 0.34, 0.72], "caption": "Hawaii: one wide yellow band.", "quiz": true, "region": "Hawaii", "regions": ["California", "Texas", "Florida"], "place": {"pano": "8Oa7PUreCA95RlBsMd4OUQ", "lat": 20.75074, "lng": -156.33211, "heading": 260, "pitch": -5}},
+    {"id": "us-hawaii-road", "t": 199, "box": [0.28, 0.11, 0.24, 0.5], "caption": "From a distance only the yellow band stands out.", "quiz": true, "region": "Hawaii", "regions": ["California", "Texas", "Florida"], "place": {"pano": "8Oa7PUreCA95RlBsMd4OUQ", "lat": 20.75074, "lng": -156.33211, "heading": 260, "pitch": -5}}
+   ]
+  },
+  {
+   "id": "mexico",
+   "title": "Mexico",
+   "countries": ["MX"],
+   "t": [198, 272],
+   "tell": "Octagonal concrete, often with writing pressed into it.",
+   "points": [
+    "The standard pole is concrete with eight sides. You see it all over Mexico and it is very distinctive.",
+    "There is often a bit of writing engraved in it.",
+    "He thinks you can now and then meet one in Ecuador and Colombia, but mostly they are Mexican.",
+    "The tops have their own look: rather big bulbs on a thin metal sheet. He calls it more a feeling than a rule.",
+    "The metal is often bent over at 90 degrees.",
+    "There are a good number of wooden poles too.",
+    "You can also see a trident, again with the bigger bulbs."
+   ],
+   "trick": "Eight sides, like the stop sign that says ALTO.",
+   "lookalikes": [
+    {"code": "GT", "how": "Round concrete poles, which are uncommon in Mexico."},
+    {"code": "PH", "how": "Has an octagonal pole now and then. The rest of the scene settles it."},
+    {"code": "EC", "how": "Very occasionally octagonal."},
+    {"code": "CO", "how": "Very occasionally octagonal, mostly round."}
+   ],
+   "pics": [
+    {"id": "mexico-road", "t": 202, "box": [0.32, 0.11, 0.36, 0.78], "caption": "The octagonal concrete pole.", "quiz": true, "avoid": ["CO", "DO", "EC", "GT", "PE", "PH"], "place": {"pano": "genmSK7VUXSfI5bCtoKopg", "lat": 22.70553, "lng": -101.07444, "heading": 293, "pitch": 1}},
+    {"id": "mexico-writing", "t": 210, "box": [0.32, 0.11, 0.28, 0.78], "caption": "Writing engraved in the concrete.", "quiz": true, "avoid": ["CO", "DO", "EC", "GT", "PE", "PH"], "place": {"pano": "genmSK7VUXSfI5bCtoKopg", "lat": 22.70553, "lng": -101.07444, "heading": 293, "pitch": 1}},
+    {"id": "mexico-top", "t": 222, "box": [0.3, 0.22, 0.3, 0.6], "caption": "Big bulbs on a thin metal bar.", "quiz": true, "avoid": ["AE", "BD", "BW", "GH", "GT", "ID", "KE", "KH", "LS", "NG", "PH", "SN"], "place": {"pano": "avxQbv68j3rJpqKcwFLCzQ", "lat": 25.49933, "lng": -100.00384, "heading": 122, "pitch": 36}, "noTrick": true},
+    {"id": "mexico-bent", "t": 246, "box": [0.3, 0.2, 0.36, 0.65], "caption": "A wooden pole with folded metal and strings of glass insulators.", "place": {"pano": "ZscJcQt_gPoAT818_N6DoQ", "lat": 25.49864, "lng": -100.00373, "heading": 40, "pitch": 20}},
+    {"id": "mexico-wood", "t": 254, "box": [0.28, 0.15, 0.27, 0.72], "caption": "A wooden pole in a village.", "place": {"pano": "R8yWqIKfZpqNRDzMTQUn7Q", "lat": 25.49684, "lng": -100.00342, "heading": 118, "pitch": 6}},
+    {"id": "mexico-trident", "t": 260, "box": [0.4, 0.2, 0.26, 0.6], "caption": "A trident with big bulbs.", "quiz": true, "avoid": ["AR", "BR", "SN", "UY"], "place": {"pano": "oOupWtI1RW1foxVVlvy43A", "lat": 25.49714, "lng": -100.00347, "heading": 43, "pitch": 11}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "guatemala",
+   "title": "Guatemala",
+   "countries": ["GT"],
+   "t": [272, 290],
+   "tell": "Round concrete, where Mexico has eight sides.",
+   "points": [
+    "Guatemala mostly uses the standard round concrete pole.",
+    "That makes it a good way to tell it from Mexico, where round ones are quite uncommon.",
+    "Wooden poles are fairly common, more than you may expect."
+   ],
+   "lookalikes": [{"code": "MX", "how": "Octagonal instead of round."}, {"code": "CO", "how": "Also round concrete, so the pole alone is not enough."}],
+   "pics": [
+    {"id": "guatemala-round", "t": 278, "box": [0.34, 0.11, 0.28, 0.7], "caption": "Round concrete poles in Guatemala City.", "quiz": true, "avoid": ["AR", "BR", "CO", "DO", "EC", "MX", "PE", "PH", "UY"], "place": {"pano": "KkGwvR2I_ERzogQeZBNYXg", "lat": 14.56704, "lng": -90.49872, "heading": 163, "pitch": 10}},
+    {"id": "guatemala-wood", "t": 286, "box": [0.3, 0.12, 0.3, 0.75], "caption": "A row of wooden poles.", "place": {"pano": "8vrHwVv_HYPWZiZNAJAkXA", "lat": 14.55693, "lng": -90.54317, "heading": 56, "pitch": 4}}
+   ]
+  },
+  {
+   "id": "dominican-republic",
+   "title": "Dominican Republic",
+   "countries": ["DO"],
+   "t": [290, 350],
+   "tell": "Square concrete with a painted bottom: grey in Santiago, a colour in Santo Domingo.",
+   "points": [
+    "The car already gives the country away, but on community maps you may not see it. Then the pole helps.",
+    "The poles are square, a bit like Thai or Russian ones, and almost always painted at the bottom.",
+    "Only two cities have much coverage: Santiago de los Caballeros and Santo Domingo.",
+    "In Santiago the paint is almost always grey, on wooden poles too.",
+    "In Santo Domingo it is almost always something else, such as white or yellow.",
+    "It isn't 100%, but it works very well."
+   ],
+   "trick": "Grey Santiago, colourful Santo Domingo.",
+   "lookalikes": [{"code": "TH", "how": "Square too, but with dots all the way up and down."}, {"code": "CL", "how": "Square, but hollow at the bottom."}],
+   "extra": [
+    "Plonk It agrees on the square poles: in the Americas it names only the Dominican Republic, Puerto Rico and Uruguay for them. It also mentions black and purple pole markings that only occur around Santo Domingo."
+   ],
+   "pics": [
+    {"id": "dominican-santiago", "t": 316, "box": [0.34, 0.11, 0.28, 0.78], "caption": "Santiago: a square concrete pole with a grey bottom.", "quiz": true, "region": "Santiago", "regions": ["Santo Domingo"], "avoid": ["BR", "CL", "EC", "GT", "MX", "UY"], "place": {"pano": "oPqx-pOuRzBLXVShmNDYEQ", "lat": 19.467, "lng": -70.67538, "heading": 208, "pitch": 3}},
+    {"id": "dominican-santiago-wood", "t": 320, "box": [0.26, 0.11, 0.44, 0.78], "caption": "Santiago: wooden poles, painted grey as well.", "region": "Santiago", "regions": ["Santo Domingo"], "place": {"pano": "31bdn1WXPI_EnG1tbA2i8Q", "lat": 19.45307, "lng": -70.65748, "heading": 54, "pitch": -10}},
+    {"id": "dominican-santo-domingo", "t": 324, "box": [0.3, 0.2, 0.3, 0.72], "caption": "Santo Domingo: painted in a light yellow.", "place": {"pano": "qgF24okUOJfmSIn43lNyvQ", "lat": 18.52947, "lng": -69.81119, "heading": 71, "pitch": -1}},
+    {"id": "dominican-street", "t": 326, "box": [0.22, 0.11, 0.42, 0.58], "caption": "The same pole in the street. The paint matches nothing around it.", "quiz": true, "region": "Santo Domingo", "regions": ["Santiago"], "avoid": ["BR", "CL", "CO", "EC", "GT", "MX", "UY"], "place": {"pano": "qgF24okUOJfmSIn43lNyvQ", "lat": 18.52947, "lng": -69.81119, "heading": 71, "pitch": -1}},
+    {"id": "dominican-map", "t": 340, "box": [0.02, 0.16, 0.78, 0.74], "caption": "The blue patch is the coverage around Santo Domingo. Santiago lies in the north."}
+   ]
+  },
+  {
+   "id": "colombia",
+   "title": "Colombia",
+   "chapter": "South America",
+   "countries": ["CO"],
+   "t": [350, 394],
+   "tell": "Round concrete, and often black and yellow bands near the ground.",
+   "points": [
+    "Most poles are round concrete. That is the most common pole in the world, and he wrote it down more than any other.",
+    "Now and then you see a wooden one.",
+    "The special ones have black and yellow painted stripes, and you will see those quite often.",
+    "Other South American countries such as Peru have them now and again, but they are most common in Colombia.",
+    "Black and yellow stripes in a green landscape: Colombia, even in a hard round."
+   ],
+   "trick": "Bees like green places: yellow and black in the green is Colombia, in the dry desert it is more likely Peru.",
+   "lookalikes": [
+    {"code": "PE", "how": "Has the same bands now and then, usually in a dry landscape."},
+    {"code": "EC", "how": "Often has the ladder pole with small sections."}
+   ],
+   "pics": [
+    {"id": "colombia-round", "t": 352, "box": [0.32, 0.13, 0.26, 0.75], "caption": "The standard round concrete pole, in Boyacá.", "quiz": true, "avoid": ["AR", "AU", "BR", "DO", "EC", "GT", "KE", "MX", "NG", "PE", "PH", "UY"], "place": {"pano": "nZ5dSGJiIBDOh-QKsn9ZJg", "lat": 5.60985, "lng": -73.63035, "heading": 198, "pitch": 11}, "noTrick": true},
+    {"id": "colombia-wood", "t": 372, "box": [0.3, 0.3, 0.4, 0.62], "caption": "A wooden pole in the south of the country.", "place": {"pano": "7JF7hXTNmD-BoUpVnlea7Q", "lat": 0.85753, "lng": -77.72161, "heading": 157, "pitch": 6}},
+    {"id": "colombia-stripes", "t": 378, "box": [0.42, 0.11, 0.38, 0.75], "caption": "Black and yellow bands in a green climate.", "quiz": true, "avoid": ["EC", "PE"], "place": {"pano": "D3DSvBIITNI2LXWx8S_z6g", "lat": 1.84616, "lng": -76.08923, "heading": 108, "pitch": -3}},
+    {"id": "colombia-stripes-road", "t": 392, "box": [0.4, 0.11, 0.4, 0.6], "caption": "The same poles from the road.", "quiz": true, "avoid": ["EC", "PE"], "place": {"pano": "D3DSvBIITNI2LXWx8S_z6g", "lat": 1.84616, "lng": -76.08923, "heading": 108, "pitch": -3}}
+   ]
+  },
+  {
+   "id": "ecuador",
+   "title": "Ecuador",
+   "countries": ["EC"],
+   "t": [394, 437],
+   "tell": "A sectioned pole with small sections, like in Spain and France.",
+   "points": [
+    "The pole with sections, a bit like a ladder, is quite common in Ecuador.",
+    "It looks like the poles of Spain and France. In South America you have to tell it apart from the Brazilian one.",
+    "The difference is the size: the sections are much smaller in Ecuador and larger in Brazil.",
+    "The standard round concrete pole is common as well."
+   ],
+   "trick": "Ecuador is small and so are its sections. Brazil is huge and so are its sections.",
+   "lookalikes": [
+    {"code": "BR", "how": "Larger sections, normally three, with dots above them."},
+    {"code": "SN", "how": "The same French style, in West Africa."},
+    {"code": "KH", "how": "The same French style, in Asia."}
+   ],
+   "pics": [
+    {"id": "ecuador-sections", "t": 418, "box": [0.3, 0.11, 0.28, 0.8], "caption": "Small sections, close together.", "quiz": true, "avoid": ["BR", "KH", "MG", "NG", "SN", "VN"], "place": {"pano": "DYdyLLRouHzHC7LtF20e4Q", "lat": -0.96808, "lng": -80.72649, "heading": 281, "pitch": 15}},
+    {"id": "ecuador-both", "t": 402, "box": [0.4, 0.25, 0.55, 0.48], "caption": "Sectioned on the left, round on the right.", "quiz": true, "avoid": ["BR", "CO", "GT", "KH", "MG", "NG", "PE", "SN"], "place": {"pano": "DYdyLLRouHzHC7LtF20e4Q", "lat": -0.96808, "lng": -80.72649, "heading": 281, "pitch": 15}},
+    {"id": "ecuador-round", "t": 436, "box": [0.38, 0.2, 0.3, 0.7], "caption": "The standard round concrete pole.", "place": {"pano": "QTJ8bqF7Ac4WbTr2Vpgzjg", "lat": -0.96802, "lng": -80.72656, "heading": 356, "pitch": 16}}
+   ]
+  },
+  {
+   "id": "peru",
+   "title": "Peru",
+   "countries": ["PE"],
+   "t": [437, 488],
+   "tell": "Three arms that all point the same way: only in Peru.",
+   "points": [
+    "The pole itself is the standard round concrete one.",
+    "If the three arms at the top all go in the same direction, you are in Peru. He calls this one exclusive and very useful.",
+    "There is a decent number of wooden poles too.",
+    "Like in Colombia, the bottom can be painted yellow and black.",
+    "His own observation, so take it or leave it: Peruvian poles often have a small painted section or sticker higher up, in black, yellow or white. More often than in the countries around it."
+   ],
+   "trick": "Three arms, one direction: they all point to Peru.",
+   "lookalikes": [
+    {"code": "AR", "how": "Three arms as well, but never all on the same side."},
+    {"code": "CO", "how": "Black and yellow bands, in a greener landscape."}
+   ],
+   "extra": [
+    "Plonk It mentions the painted bottoms too: mostly black, or black and yellow. It also describes yellow numbers written vertically on poles along the northern coast and in Tacna."
+   ],
+   "pics": [
+    {"id": "peru-three", "t": 446, "box": [0.3, 0.14, 0.34, 0.7], "caption": "Three arms, all to the same side.", "quiz": true, "place": {"pano": "mInHY8-92ljhtzdmy0-HsQ", "lat": -17.98573, "lng": -70.24973, "heading": 302, "pitch": 26}},
+    {"id": "peru-three-road", "t": 442, "box": [0.32, 0.11, 0.32, 0.8], "caption": "You can see it from far away. This is in Tacna.", "quiz": true, "place": {"pano": "mInHY8-92ljhtzdmy0-HsQ", "lat": -17.98573, "lng": -70.24973, "heading": 302, "pitch": 26}},
+    {"id": "peru-stickers", "t": 478, "box": [0.34, 0.11, 0.28, 0.82], "caption": "Painted bottom and a small yellow mark higher up.", "quiz": true, "avoid": ["CO", "EC"], "place": {"pano": "QKIXmthdthARcraVKUQqlQ", "lat": -13.61034, "lng": -75.4296, "heading": 359, "pitch": 8}, "noTrick": true},
+    {"id": "peru-painted", "t": 466, "box": [0.34, 0.15, 0.28, 0.62], "caption": "The same pole from closer by.", "place": {"pano": "QKIXmthdthARcraVKUQqlQ", "lat": -13.61034, "lng": -75.4296, "heading": 359, "pitch": 8}},
+    {"id": "peru-wood", "t": 458, "box": [0.4, 0.12, 0.28, 0.62], "caption": "A wooden pole along the coast road.", "place": {"pano": "8O8fUCzSHKVddXHYFl3fPQ", "lat": -17.17425, "lng": -71.77108, "heading": 158, "pitch": 1}}
+   ]
+  },
+  {
+   "id": "chile",
+   "title": "Chile",
+   "countries": ["CL"],
+   "t": [488, 529],
+   "tell": "Square concrete, hollow at the bottom, with no bars across.",
+   "points": [
+    "The poles are not round but squared off, and they look a bit like the Brazilian ones.",
+    "The difference is the bottom: in Brazil there are sections, in Chile it is one long hollow.",
+    "In South America this one is quite distinctive, especially when you stand close enough to see that there are no sections.",
+    "New Zealand has similar poles, and so does the Philippines."
+   ],
+   "trick": "The hollow is long and narrow, like the country.",
+   "lookalikes": [
+    {"code": "BR", "how": "Has sections with bars in between."},
+    {"code": "NZ", "how": "The same hollow shape, often with a metal possum guard."},
+    {"code": "PH", "how": "Uses this pole as well."},
+    {"code": "TN", "how": "Uses similar ones in its cities."}
+   ],
+   "pics": [
+    {"id": "chile-top", "t": 492, "box": [0.34, 0.13, 0.4, 0.78], "caption": "The whole pole with its wooden arm.", "quiz": true, "avoid": ["AR", "BR", "DO", "NZ", "PH", "UY"], "place": {"pano": "2TFRae6NX6PQcW-kmOq6EQ", "lat": -33.5897, "lng": -70.79646, "heading": 63, "pitch": 5}},
+    {"id": "chile-base", "t": 506, "box": [0.34, 0.11, 0.26, 0.78], "caption": "Zoomed in: one long hollow without bars.", "quiz": true, "avoid": ["BD", "NZ", "PH", "TN", "UY"], "place": {"pano": "2TFRae6NX6PQcW-kmOq6EQ", "lat": -33.5897, "lng": -70.79646, "heading": 63, "pitch": 5}},
+    {"id": "chile-hollow", "t": 526, "box": [0.32, 0.11, 0.26, 0.78], "caption": "A better example: hollow all the way down.", "quiz": true, "avoid": ["BR", "NZ", "PH", "TN", "UY"], "place": {"pano": "2TFRae6NX6PQcW-kmOq6EQ", "lat": -33.5897, "lng": -70.79646, "heading": 63, "pitch": 5}}
+   ]
+  },
+  {
+   "id": "argentina",
+   "title": "Argentina",
+   "countries": ["AR"],
+   "t": [529, 581],
+   "tell": "Round concrete, and three arms that never point the same way.",
+   "points": [
+    "The bottom is a standard round concrete pole. The top is what makes it Argentinian: a flat concrete arm.",
+    "With three arms it almost looks like Peru. But here they alternate and never all go to the same side.",
+    "A good part of the poles is wooden, and those look a lot like American ones.",
+    "So before you guess the United States or Canada on a view like that, check the road lines and the rest."
+   ],
+   "trick": "In Peru the arms agree. In Argentina they argue.",
+   "lookalikes": [
+    {"code": "PE", "how": "All three arms on the same side."},
+    {"code": "US", "how": "Its wooden poles look the same. Check the road lines."},
+    {"code": "UY", "how": "Often a trident on top."},
+    {"code": "TR", "how": "Has a concrete pole with a similar top."}
+   ],
+   "pics": [
+    {"id": "argentina-top", "t": 536, "box": [0.26, 0.16, 0.3, 0.72], "caption": "The flat concrete arm on top, in Santa Fe.", "quiz": true, "place": {"pano": "6coPftYUHHm2IIUqDchaSA", "lat": -31.50109, "lng": -61.67056, "heading": 37, "pitch": 4}, "noTrick": true},
+    {"id": "argentina-two", "t": 546, "box": [0.3, 0.18, 0.34, 0.72], "caption": "One arm to one side, the next to both sides.", "quiz": true, "avoid": ["PE", "TN", "TR"], "place": {"pano": "zJ2klDLTlE-2MPkFxb2eqQ", "lat": -33.03101, "lng": -59.31304, "heading": 277, "pitch": 5}},
+    {"id": "argentina-alternating", "t": 556, "box": [0.27, 0.12, 0.34, 0.72], "caption": "Three arms that alternate: right, left, right.", "quiz": true, "avoid": ["PE", "TN"], "place": {"pano": "uviPy98iKzfIjN1xaOFb4w", "lat": -33.20537, "lng": -63.2854, "heading": 341, "pitch": 5}},
+    {"id": "argentina-wood", "t": 564, "box": [0.35, 0.2, 0.22, 0.6], "caption": "A wooden pole that could be in the United States.", "place": {"pano": "-x1v33jjhGe9qlZrYKpRsQ", "lat": -31.25885, "lng": -59.77225, "heading": 81, "pitch": 0}}
+   ]
+  },
+  {
+   "id": "uruguay",
+   "title": "Uruguay",
+   "countries": ["UY"],
+   "t": [581, 635],
+   "tell": "The trident: two bulbs low, one hook on top.",
+   "points": [
+    "The pole is wooden or concrete, but the top is often a trident: two bulbs at the bottom and one above, with a hook like in North America.",
+    "You can recognise it from far away.",
+    "Argentina has poles that look a bit like it now and then, but he counts this exact one as Uruguay only.",
+    "Wooden poles with just one hook are quite common too.",
+    "You also see the standard round concrete pole, and a square one that is a bit rarer."
+   ],
+   "trick": "The trident is Poseidon's weapon, and Uruguay lies on the sea.",
+   "lookalikes": [
+    {"code": "AR", "how": "Looks similar now and then, but not exactly like this."},
+    {"code": "BR", "how": "The state of Rio Grande do Sul has tridents too."},
+    {"code": "MX", "how": "Its trident has much bigger bulbs."}
+   ],
+   "extra": [
+    "Not completely exclusive: Plonk It says similar tridents occur just across the border in Rio Grande do Sul, Brazil. That is why the quiz also accepts Brazil here."
+   ],
+   "pics": [
+    {"id": "uruguay-trident", "t": 590, "box": [0.38, 0.12, 0.32, 0.78], "caption": "The trident.", "quiz": true, "also": ["BR"], "avoid": ["AR", "MX", "SN", "ZA"], "place": {"pano": "aW8r2cxADlxjRN9cZCVQMQ", "lat": -34.50097, "lng": -55.83333, "heading": 71, "pitch": 6}},
+    {"id": "uruguay-trident-far", "t": 588, "box": [0.4, 0.25, 0.34, 0.55], "caption": "Two bulbs low, one high.", "quiz": true, "also": ["BR"], "avoid": ["AR", "MX", "SN", "ZA"], "place": {"pano": "aW8r2cxADlxjRN9cZCVQMQ", "lat": -34.50097, "lng": -55.83333, "heading": 71, "pitch": 6}},
+    {"id": "uruguay-hook", "t": 618, "box": [0.24, 0.2, 0.3, 0.7], "caption": "A wooden pole with one hook.", "place": {"pano": "EHD2VerEaV82BbLCT4P9jQ", "lat": -33.46332, "lng": -55.63074, "heading": 324, "pitch": 6}},
+    {"id": "uruguay-round", "t": 624, "box": [0.4, 0.11, 0.28, 0.8], "caption": "The round concrete pole.", "place": {"pano": "InykIGg0rkQf4Hq4lfnyWA", "lat": -34.6537, "lng": -56.17848, "heading": 207, "pitch": -3}},
+    {"id": "uruguay-square", "t": 634, "box": [0.34, 0.14, 0.28, 0.62], "caption": "The square concrete one, a bit rarer.", "place": {"pano": "Dvqi4q9frQJYrghWpQHpSw", "lat": -34.62778, "lng": -56.23908, "heading": 237, "pitch": -1}}
+   ]
+  },
+  {
+   "id": "brazil",
+   "title": "Brazil",
+   "countries": ["BR"],
+   "t": [635, 692],
+   "tell": "Three large sections at the bottom and dots up to the top.",
+   "points": [
+    "The most famous pole of South America, because it is so easy to recognise.",
+    "It is concrete with sections, by far most often three, and above them dots all the way to the top.",
+    "Seen from the side it is thin, seen from the front it is thick with the sections in it.",
+    "Other countries have similar ones, but you shouldn't confuse this with many of them.",
+    "Brazil also has round poles, for example with the bottom painted white. He sees them more in rural areas and small towns, but isn't sure about that."
+   ],
+   "trick": "Three big sections, then dots like a domino.",
+   "lookalikes": [
+    {"code": "EC", "how": "Much smaller sections."},
+    {"code": "CL", "how": "Hollow at the bottom, without sections."},
+    {"code": "NG", "how": "Remarkably similar, but in Africa."}
+   ],
+   "pics": [
+    {"id": "brazil-top", "t": 650, "box": [0.34, 0.12, 0.3, 0.78], "caption": "Sections at the bottom, dots up to the top.", "quiz": true, "avoid": ["BD", "CL", "EC", "NG"], "place": {"pano": "OwsHXJO8xS-wFL48QDgDHQ", "lat": -18.07571, "lng": -39.54426, "heading": 135, "pitch": 12}},
+    {"id": "brazil-sections", "t": 644, "box": [0.36, 0.11, 0.26, 0.72], "caption": "The large sections from close by.", "quiz": true, "avoid": ["BD", "CL", "EC", "NG", "SN"], "place": {"pano": "OwsHXJO8xS-wFL48QDgDHQ", "lat": -18.07571, "lng": -39.54426, "heading": 135, "pitch": 12}},
+    {"id": "brazil-street", "t": 664, "box": [0.41, 0.11, 0.27, 0.72], "caption": "The whole pole in the street.", "quiz": true, "avoid": ["BD", "CL", "EC", "NG"], "place": {"pano": "OwsHXJO8xS-wFL48QDgDHQ", "lat": -18.07571, "lng": -39.54426, "heading": 135, "pitch": 12}},
+    {"id": "brazil-white-base", "t": 674, "box": [0.36, 0.11, 0.26, 0.77], "caption": "Round, with a white painted bottom. This is in Pará.", "place": {"pano": "BnPp68mgmewda2ybck5OAg", "lat": -1.31084, "lng": -48.29837, "heading": 313, "pitch": 7}},
+    {"id": "brazil-round", "t": 684, "box": [0.42, 0.11, 0.26, 0.8], "caption": "The same round pole with its three arms.", "place": {"pano": "BnPp68mgmewda2ybck5OAg", "lat": -1.31084, "lng": -48.29837, "heading": 313, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "indonesia",
+   "title": "Indonesia",
+   "chapter": "East Asia",
+   "countries": ["ID"],
+   "t": [692, 777],
+   "tell": "A round pole with a very thin metal bar. A long support under it: the Lesser Sunda Islands.",
+   "points": [
+    "Most poles are round concrete. On top there is often a very thin metal bar.",
+    "The tops really are distinctive. Another player, Kodiak, was working on a guide to them and gave him this hint.",
+    "The bar is held up by a slanted support. Normally that support is short.",
+    "If it is about twice as long, you are on the Lesser Sunda Islands, the chain east of Bali.",
+    "It isn't gospel, but it is a good hint. If you see it, don't guess the other islands.",
+    "There are metal poles too, as all over Southeast Asia, where most poles are concrete."
+   ],
+   "trick": "The islands go on and on to the east, and so does the support.",
+   "lookalikes": [{"code": "MY", "how": "On the mainland it has a black sticker."}, {"code": "PH", "how": "The hardware hangs off to one side."}],
+   "extra": [
+    "Kodiak's hint matches Plonk It: an extra long support, sometimes two, on the Lesser Sunda Islands. Plonk It also describes the tops of other regions, such as tridents in Central Java and Yogyakarta."
+   ],
+   "pics": [
+    {"id": "indonesia-round", "t": 692, "box": [0.36, 0.22, 0.32, 0.68], "caption": "Round concrete with a thin bar, on Borneo.", "quiz": true, "avoid": ["BD", "GH", "KE", "KH", "MX", "MY", "NG", "PH", "TH"], "place": {"pano": "eu3pj_MpHcmGcLDFiJJflw", "lat": 0.53469, "lng": 117.55497, "heading": 328, "pitch": 11}, "noTrick": true},
+    {"id": "indonesia-short", "t": 734, "box": [0.36, 0.2, 0.34, 0.6], "caption": "The normal, short support.", "place": {"pano": "eu3pj_MpHcmGcLDFiJJflw", "lat": 0.53469, "lng": 117.55497, "heading": 328, "pitch": 11}},
+    {"id": "indonesia-long", "t": 726, "box": [0.38, 0.2, 0.3, 0.68], "caption": "A long support, about double the length.", "quiz": true, "region": "Lesser Sunda Islands", "regions": ["Sumatra", "Java", "Sulawesi"], "avoid": ["BD", "GH", "KE", "KH", "KR", "MX", "MY", "NG", "PH"], "place": {"pano": "jzCSwBCz-WjERrvWSl-joQ", "lat": -8.47368, "lng": 118.76039, "heading": 58, "pitch": 29}},
+    {"id": "indonesia-long-road", "t": 728, "box": [0.32, 0.2, 0.32, 0.68], "caption": "The same pole on Sumbawa.", "quiz": true, "region": "Lesser Sunda Islands", "regions": ["Sumatra", "Java", "Borneo"], "avoid": ["BD", "GH", "KE", "KH", "KR", "MX", "MY", "NG", "PH"], "place": {"pano": "jzCSwBCz-WjERrvWSl-joQ", "lat": -8.47368, "lng": 118.76039, "heading": 58, "pitch": 29}},
+    {"id": "indonesia-metal", "t": 766, "box": [0.28, 0.11, 0.42, 0.75], "caption": "A metal pole with thin bars in all directions.", "place": {"pano": "l5LDtGKTEUWlPmvcQ_0HMQ", "lat": -8.4737, "lng": 118.76321, "heading": 171, "pitch": 21}},
+    {"id": "indonesia-map", "t": 744, "box": [0.14, 0.24, 0.67, 0.56], "caption": "Where the Lesser Sunda Islands are: from Bali to Timor."}
+   ]
+  },
+  {
+   "id": "malaysia",
+   "title": "Malaysia",
+   "countries": ["MY"],
+   "t": [777, 850],
+   "tell": "A black sticker with white letters: the mainland, never Borneo.",
+   "points": [
+    "Poles are mostly round concrete. On the peninsula nearly all of them have a black sticker.",
+    "It is always on the mainland. So with a sticker, never guess the Borneo side.",
+    "Many poles are rounded at the top. That alone is no reason to guess Malaysia, but it fits.",
+    "His own observation, not verified: on Borneo the concrete poles are a bit thinner, the way Montenegro's are in Europe.",
+    "Metal poles are fairly common too, also on Borneo."
+   ],
+   "trick": "The sticker is a passport for the mainland. It doesn't cross the sea.",
+   "lookalikes": [
+    {"code": "AU", "how": "Brisbane and its coast have a black patch with white numbers.", "step": "queensland"},
+    {"code": "ID", "how": "No sticker, and a thin metal bar on top."}
+   ],
+   "extra": [
+    "Plonk It confirms the black sticker for the mainland and has clues for Borneo: white stickers only in Sarawak, and thin metal poles with two parallel bars only in Sabah. The metal pole on this card is exactly such a Sabah pole."
+   ],
+   "pics": [
+    {"id": "malaysia-sticker", "t": 782, "box": [0.38, 0.2, 0.28, 0.65], "caption": "The black sticker with white letters and numbers.", "quiz": true, "region": "The peninsula", "regions": ["Borneo"], "avoid": ["VN"], "place": {"pano": "sf0zh5onzj6SRKoa4uxqww", "lat": 2.47677, "lng": 102.062, "heading": 213, "pitch": 12}},
+    {"id": "malaysia-road", "t": 786, "box": [0.36, 0.24, 0.58, 0.66], "caption": "The same pole along the road.", "quiz": true, "region": "The peninsula", "regions": ["Borneo"], "avoid": ["ID", "LK", "PH", "TH", "VN"], "place": {"pano": "sf0zh5onzj6SRKoa4uxqww", "lat": 2.47677, "lng": 102.062, "heading": 213, "pitch": 12}},
+    {"id": "malaysia-round-top", "t": 802, "box": [0.4, 0.15, 0.3, 0.7], "caption": "A rounded top.", "place": {"pano": "_Gm5wIaE4c-8ihkTrgaMsw", "lat": 3.43535, "lng": 101.57109, "heading": 216, "pitch": 33}},
+    {"id": "malaysia-borneo", "t": 820, "box": [0.4, 0.11, 0.26, 0.76], "caption": "Sarawak, on Borneo: thin and without a sticker.", "place": {"pano": "yftfowMFBgO56vRyQm2KFQ", "lat": 1.53074, "lng": 110.3796, "heading": 222, "pitch": 4}},
+    {"id": "malaysia-metal", "t": 844, "box": [0.32, 0.2, 0.3, 0.66], "caption": "A metal pole in Kota Kinabalu, on Borneo.", "quiz": true, "region": "Borneo", "regions": ["The peninsula"], "avoid": ["ID", "KH", "LA", "PH", "TH"], "place": {"pano": "c-r-jYRMus9bkJjob3zGsA", "lat": 6.01255, "lng": 116.13168, "heading": 172, "pitch": 10}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "philippines",
+   "title": "Philippines",
+   "countries": ["PH"],
+   "t": [850, 924],
+   "tell": "Round concrete with the hardware off to one side.",
+   "points": [
+    "The most common pole is the standard round concrete one.",
+    "The part at the top is often off to the side instead of centred. He calls it quite Filipino, a good little tip but no proof.",
+    "You see wooden, concrete and metal poles. The metal ones are fairly common and a bit thinner.",
+    "Now and then there is an octagonal pole. You won't confuse the scene with Mexico, but keep it in mind.",
+    "Later in the video he adds one he forgot: the Philippines also uses hollow concrete poles that look like those of Chile."
+   ],
+   "parts": [[850, 924], [1120, 1140]],
+   "lookalikes": [
+    {"code": "MX", "how": "Octagonal poles everywhere."},
+    {"code": "CL", "how": "The same hollow concrete pole."},
+    {"code": "KR", "how": "Arms to one side too, but with a spike on top."}
+   ],
+   "pics": [
+    {"id": "philippines-side", "t": 878, "box": [0.24, 0.11, 0.36, 0.7], "caption": "The bar with the insulators sticks out to one side.", "quiz": true, "avoid": ["ID", "JP", "KR", "MY", "TH", "TW", "VN"], "place": {"pano": "wD4S4KlDvznhwPdgklLuzg", "lat": 16.04372, "lng": 120.34309, "heading": 274, "pitch": 19}},
+    {"id": "philippines-top", "t": 864, "box": [0.38, 0.11, 0.42, 0.5], "caption": "It is the same on nearly every pole in this street.", "quiz": true, "avoid": ["ID", "JP", "KR", "MY", "TH", "TW", "VN"], "place": {"pano": "wD4S4KlDvznhwPdgklLuzg", "lat": 16.04372, "lng": 120.34309, "heading": 274, "pitch": 19}},
+    {"id": "philippines-wood", "t": 890, "box": [0.43, 0.14, 0.17, 0.78], "caption": "A wooden pole.", "place": {"pano": "02u6DxVlIs5UdbTWGDqjyQ", "lat": 12.15225, "lng": 123.90459, "heading": 126, "pitch": 24}},
+    {"id": "philippines-metal", "t": 894, "box": [0.36, 0.11, 0.26, 0.8], "caption": "A thin metal pole.", "place": {"pano": "z4_7po0_ZEhtCk8zyEUxuw", "lat": 12.50309, "lng": 124.28672, "heading": 160, "pitch": 16}},
+    {"id": "philippines-octagon", "t": 906, "box": [0.38, 0.15, 0.24, 0.6], "caption": "An octagonal pole.", "place": {"pano": "MFwox1uJohc0GoHUqbJWNg", "lat": 16.04406, "lng": 120.34222, "heading": 176, "pitch": -2}}
+   ]
+  },
+  {
+   "id": "taiwan",
+   "title": "Taiwan",
+   "countries": ["TW"],
+   "t": [924, 937],
+   "tell": "Orange and black diagonal stripes, right down to the ground.",
+   "points": [
+    "One of the most iconic poles. You probably knew it already.",
+    "The stripes are diagonal and go all the way to the bottom.",
+    "They are orange and black, not yellow and black.",
+    "The poles are mostly round concrete. Without stripes they are less common than in Japan."
+   ],
+   "trick": "Taiwan's stripes run down to the ground like a tie that is too long.",
+   "lookalikes": [{"code": "KR", "how": "Yellow, thicker stripes, and they stop above the ground."}, {"code": "JP", "how": "Vertical stripes."}],
+   "extra": [
+    "Many Taiwanese poles also carry a small plate with letters and numbers. That code is a grid coordinate, so the electricity company can find the pole."
+   ],
+   "pics": [
+    {"id": "taiwan-stripes", "t": 928, "box": [0.42, 0.15, 0.3, 0.78], "caption": "Orange and black, down to the ground.", "quiz": true, "place": {"pano": "N14EH9jzOJPKLDBodqvLJg", "lat": 24.21496, "lng": 120.53404, "heading": 35, "pitch": 7}},
+    {"id": "taiwan-road", "t": 936, "box": [0.44, 0.11, 0.3, 0.66], "caption": "From closer by.", "quiz": true, "place": {"pano": "N14EH9jzOJPKLDBodqvLJg", "lat": 24.21496, "lng": 120.53404, "heading": 35, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "japan",
+   "title": "Japan",
+   "countries": ["JP"],
+   "t": [937, 965],
+   "tell": "Vertical stripes in yellow and black. Often no stripes at all.",
+   "points": [
+    "The stripes stand upright instead of running diagonally.",
+    "The colour is a yellowish orange.",
+    "Like in Taiwan, a strong majority of the poles is round concrete.",
+    "Plenty of places in Japan have poles without the warning sticker."
+   ],
+   "trick": "Japanese can be written from top to bottom, and the stripes run that way too.",
+   "lookalikes": [{"code": "TW", "how": "Diagonal and orange, down to the ground."}, {"code": "KR", "how": "Diagonal, thick and yellow."}],
+   "pics": [
+    {"id": "japan-stripes", "t": 938, "box": [0.34, 0.11, 0.28, 0.72], "caption": "Vertical stripes, a little above the ground.", "quiz": true, "place": {"pano": "Wmj37EmAlolUcABJx_4KHA", "lat": 35.08035, "lng": 132.4605, "heading": 131, "pitch": 10}},
+    {"id": "japan-road", "t": 946, "box": [0.34, 0.14, 0.28, 0.7], "caption": "The same two poles, leaning against each other.", "place": {"pano": "Wmj37EmAlolUcABJx_4KHA", "lat": 35.08035, "lng": 132.4605, "heading": 131, "pitch": 10}},
+    {"id": "japan-plain", "t": 950, "box": [0.34, 0.11, 0.42, 0.8], "caption": "A pole without the sticker, in Gifu.", "quiz": true, "avoid": ["AU", "ID", "IL", "KR", "NZ", "PH", "TR", "TW"], "place": {"pano": "K-GVrcOqN1OoNaPAYsHqmw", "lat": 35.47419, "lng": 136.72072, "heading": 82, "pitch": 14}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "south-korea",
+   "title": "South Korea",
+   "countries": ["KR"],
+   "t": [965, 995],
+   "tell": "Thick yellow stripes that stop above the ground, and a spike on top.",
+   "points": [
+    "It looks like the Taiwanese pole, but the stripes are thicker and more yellow than orange.",
+    "They don't reach the ground.",
+    "Look up as well: many Korean poles have a spike on top. He had never heard anyone mention it.",
+    "The spike is very common in towns, which makes it good for quick guesses."
+   ],
+   "trick": "Spike on top, stripes that stop: South Korea.",
+   "lookalikes": [{"code": "TW", "how": "Orange, thinner stripes down to the ground."}, {"code": "JP", "how": "Vertical stripes, no spike."}],
+   "extra": ["Plonk It has both: the stripes on almost every pole, and the tapered spike on most of them."],
+   "pics": [
+    {"id": "korea-stripes", "t": 970, "box": [0.34, 0.2, 0.26, 0.7], "caption": "Thick yellow stripes that end above the ground.", "quiz": true, "place": {"pano": "f36DzHypa-1Nhxwd0fFnFw", "lat": 35.33855, "lng": 128.96429, "heading": 34, "pitch": -6}},
+    {"id": "korea-road", "t": 972, "box": [0.34, 0.11, 0.3, 0.7], "caption": "The same pole beside a rice field.", "quiz": true, "place": {"pano": "f36DzHypa-1Nhxwd0fFnFw", "lat": 35.33855, "lng": 128.96429, "heading": 34, "pitch": -6}},
+    {"id": "korea-spike", "t": 982, "box": [0.34, 0.3, 0.26, 0.6], "caption": "The spike on top, in a town.", "quiz": true, "avoid": ["JP", "PH", "TW"], "place": {"pano": "8PqbU8EKllXhwCHL3_b9gQ", "lat": 35.33109, "lng": 129.00096, "heading": 259, "pitch": 20}},
+    {"id": "korea-top", "t": 986, "box": [0.3, 0.11, 0.4, 0.78], "caption": "From below: the pole tapers to a point.", "quiz": true, "avoid": ["JP", "PH", "TW"], "place": {"pano": "8PqbU8EKllXhwCHL3_b9gQ", "lat": 35.33109, "lng": 129.00096, "heading": 259, "pitch": 20}}
+   ]
+  },
+  {
+   "id": "cambodia",
+   "title": "Cambodia",
+   "countries": ["KH"],
+   "t": [995, 1020],
+   "tell": "Very short sections, in the French style.",
+   "points": [
+    "Cambodia loves poles with sections. They are not holes: you can't look through them.",
+    "The sections are very short, not like the Brazilian ones.",
+    "The round pole is less common but still quite often seen."
+   ],
+   "trick": "Cambodia was French, and so are its poles.",
+   "lookalikes": [
+    {"code": "VN", "how": "Sections on every side of the pole."},
+    {"code": "TH", "how": "Dots instead of sections."},
+    {"code": "EC", "how": "The same small sections, in South America."}
+   ],
+   "pics": [
+    {"id": "cambodia-sections", "t": 1000, "box": [0.42, 0.12, 0.2, 0.54], "caption": "Very short sections up the side.", "quiz": true, "avoid": ["EC", "LA", "MG", "SN", "TH", "VN"], "place": {"pano": "MUc5ubnY8R-2Zah0dGnXzg", "lat": 12.05882, "lng": 105.26321, "heading": 82, "pitch": 7}},
+    {"id": "cambodia-round", "t": 1014, "box": [0.3, 0.12, 0.36, 0.75], "caption": "A round pole in a small town.", "quiz": true, "avoid": ["BD", "ID", "JP", "KE", "KR", "LA", "MY", "NG", "PH", "TH", "TW", "VN"], "place": {"pano": "qKlRrTWRtefRse4DWhc6dA", "lat": 12.07545, "lng": 106.42119, "heading": 329, "pitch": 4}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "thailand",
+   "title": "Thailand",
+   "countries": ["TH"],
+   "t": [1020, 1037],
+   "tell": "Square, with dots from the top to the bottom.",
+   "points": [
+    "A classic. The pole is square concrete with dots all the way up and down.",
+    "They reach both the top and the ground, and that makes it very distinctive."
+   ],
+   "trick": "Dots from top to toe: Thailand.",
+   "lookalikes": [{"code": "LA", "how": "Practically the same pole."}, {"code": "LK", "how": "The dots stay in the upper part."}],
+   "pics": [
+    {"id": "thailand-dots", "t": 1024, "box": [0.38, 0.11, 0.24, 0.78], "caption": "Square with small dots over the full length.", "quiz": true, "also": ["LA"], "avoid": ["KH", "LK", "VN"], "place": {"pano": "M1EyntPxgrnGljchaFZr0w", "lat": 16.10428, "lng": 103.35449, "heading": 117, "pitch": 20}},
+    {"id": "thailand-top", "t": 1028, "box": [0.34, 0.14, 0.24, 0.76], "caption": "The dots from closer by.", "quiz": true, "also": ["LA"], "avoid": ["KH", "LK", "VN"], "place": {"pano": "M1EyntPxgrnGljchaFZr0w", "lat": 16.10428, "lng": 103.35449, "heading": 117, "pitch": 20}}
+   ]
+  },
+  {
+   "id": "laos",
+   "title": "Laos",
+   "countries": ["LA"],
+   "t": [1037, 1053],
+   "tell": "A Thai pole, but in Laos.",
+   "points": [
+    "Laos normally uses a pole that looks just like the Thai one. He would simply call it a Thai pole.",
+    "So with this pole, think of both countries and let the rest of the scene decide."
+   ],
+   "lookalikes": [{"code": "TH", "how": "The same pole. Look at the script and the side of the road: Thailand drives on the left, Laos on the right."}],
+   "pics": [
+    {"id": "laos-close", "t": 1044, "box": [0.34, 0.11, 0.3, 0.78], "caption": "The dots go all the way down here too.", "quiz": true, "also": ["TH"], "avoid": ["KH", "LK", "VN"], "place": {"pano": "zuTyvZ2Foy5VZWO6aQ5rFg", "lat": 18.03042, "lng": 102.63206, "heading": 334, "pitch": 9}},
+    {"id": "laos-dots", "t": 1040, "box": [0.34, 0.17, 0.28, 0.72], "caption": "The same pole over the fence, in Vientiane.", "quiz": true, "also": ["TH"], "avoid": ["ID", "KH", "LK", "MY", "PH", "VN"], "place": {"pano": "zuTyvZ2Foy5VZWO6aQ5rFg", "lat": 18.03042, "lng": 102.63206, "heading": 334, "pitch": 9}}
+   ]
+  },
+  {
+   "id": "vietnam",
+   "title": "Vietnam",
+   "countries": ["VN"],
+   "t": [1053, 1068],
+   "tell": "Sections on all sides, all the way up and down.",
+   "points": [
+    "The pole has sections over its full length, and on every side of it. That is quite unique.",
+    "When the video was made, you couldn't open Street View in Vietnam outside the game, so he had to use a stock photo."
+   ],
+   "lookalikes": [{"code": "KH", "how": "Short sections, but not on every side."}, {"code": "LK", "how": "Its holes are much larger."}],
+   "extra": [
+    "Plonk It now has a full guide to Vietnamese poles. Holes in the lower half only are found in the whole country, holes along most of the pole mainly in the north.",
+    "It also names double poles and pole tops shaped like an upside-down trapezoid."
+   ],
+   "pics": [
+    {"id": "vietnam-holes", "photo": "detail-vn-1", "t": 1053, "box": [0, 0, 0.9, 1], "caption": "Rectangular holes in the lower part, south of Hanoi. From our photo trainer, not from this video."},
+    {"id": "vietnam-road", "photo": "poles-vn-1", "t": 1053, "box": [0, 0, 0.9, 1], "caption": "A plain concrete pole on a village road. From our photo trainer, not from this video."}
+   ]
+  },
+  {
+   "id": "bhutan",
+   "title": "Bhutan",
+   "countries": ["BT"],
+   "t": [1068, 1100],
+   "tell": "Metal and bamboo poles together, and red number plates.",
+   "points": [
+    "The poles are generally metal.",
+    "He often sees bamboo poles as well. Very thin wooden or bamboo poles also occur elsewhere in Southeast Asia.",
+    "But many metal and bamboo poles together, plus red number plates, should be Bhutan."
+   ],
+   "trick": "Metal, bamboo and a red plate: together they make Bhutan.",
+   "lookalikes": [{"code": "JO", "how": "Thin metal poles too, in a dry landscape."}],
+   "pics": [
+    {"id": "bhutan-metal", "t": 1074, "box": [0.3, 0.3, 0.42, 0.6], "caption": "A metal pole. It gets thinner in steps.", "quiz": true, "avoid": ["JO", "KG", "MY", "PH"], "place": {"pano": "gTMVzeQIhfEBPu0ik-gBuA", "lat": 27.48895, "lng": 90.70627, "heading": 217, "pitch": 13}, "noTrick": true},
+    {"id": "bhutan-scene", "t": 1098, "box": [0.16, 0.24, 0.62, 0.6], "caption": "Metal poles on the left, bamboo in the middle, in Thimphu.", "quiz": true, "avoid": ["KG", "LS"], "place": {"pano": "rZv7ZU49bix3fS07wljAfw", "lat": 27.47693, "lng": 89.61976, "heading": 63, "pitch": -6}},
+    {"id": "bhutan-bamboo", "t": 1088, "box": [0.36, 0.25, 0.3, 0.65], "caption": "The bamboo poles from closer by.", "place": {"pano": "rZv7ZU49bix3fS07wljAfw", "lat": 27.47693, "lng": 89.61976, "heading": 63, "pitch": -6}}
+   ]
+  },
+  {
+   "id": "bangladesh",
+   "title": "Bangladesh",
+   "countries": ["BD"],
+   "t": [1100, 1140],
+   "tell": "Round concrete with tiny dots, or hollow concrete in Dhaka.",
+   "points": [
+    "The standard pole is round concrete. He thinks the tiny holes often go all the way down to the ground.",
+    "There is also a hollowed-out concrete pole, which is fairly common in Dhaka for example.",
+    "It looks a bit like the Brazilian pole, while the Filipino hollow one looks more like the Chilean."
+   ],
+   "lookalikes": [
+    {"code": "BR", "how": "Looks like the hollow pole, but with three clear sections."},
+    {"code": "PH", "how": "Its hollow pole looks more like the Chilean one."}
+   ],
+   "pics": [
+    {"id": "bangladesh-round", "t": 1108, "box": [0.26, 0.11, 0.36, 0.68], "caption": "The round pole at a wood yard.", "quiz": true, "avoid": ["GH", "ID", "JP", "KE", "KH", "KR", "LA", "LK", "MY", "NG", "PH", "TH", "TW", "VN"], "place": {"pano": "mzU4Gv636EowH60PFx7ldQ", "lat": 23.3404, "lng": 90.17558, "heading": 312, "pitch": 8}},
+    {"id": "bangladesh-holes", "t": 1110, "box": [0.34, 0.11, 0.195, 0.75], "caption": "The tiny holes, down to the ground.", "place": {"pano": "mzU4Gv636EowH60PFx7ldQ", "lat": 23.3404, "lng": 90.17558, "heading": 312, "pitch": 8}},
+    {"id": "bangladesh-hollow", "t": 1122, "box": [0.34, 0.11, 0.24, 0.8], "caption": "The hollow concrete pole in Dhaka.", "place": {"pano": "TW7vbxZVFPPQ94MQqwEECQ", "lat": 23.76923, "lng": 90.35425, "heading": 68, "pitch": 10}}
+   ]
+  },
+  {
+   "id": "sri-lanka",
+   "title": "Sri Lanka",
+   "countries": ["LK"],
+   "t": [1140, 1197],
+   "tell": "Dots only near the top, wide holes near the bottom, or a square A-frame.",
+   "points": [
+    "Sri Lanka is nice: it alternates between three kinds of poles, a bit like Portugal.",
+    "The most standard one looks like a Thai pole, but the dots stay near the top. The concrete is a bit paler, at least here.",
+    "The second has wide holes near the bottom, a bit like a pole from New Zealand.",
+    "The third is an A-frame of square concrete poles. You see a lot of those.",
+    "With these three you know nearly everything in the country."
+   ],
+   "trick": "In Thailand the dots go down to the ground. In Sri Lanka they stay up, out of the wet.",
+   "lookalikes": [
+    {"code": "TH", "how": "Dots all the way to the ground."},
+    {"code": "NZ", "how": "Its holes go a bit further up."},
+    {"code": "VN", "how": "Its holes are smaller."}
+   ],
+   "extra": ["Plonk It says Vietnam is the only other country in Asia where poles with holes are common, and that the holes in Sri Lanka are much larger."],
+   "pics": [
+    {"id": "srilanka-dots-close", "t": 1164, "box": [0.38, 0.11, 0.24, 0.78], "caption": "Dots near the top only, and pale concrete below.", "quiz": true, "avoid": ["KH", "LA", "TH", "VN"], "place": {"pano": "pP8X3VCknSG4GrtSiirBFQ", "lat": 6.17823, "lng": 80.8398, "heading": 148, "pitch": 12}},
+    {"id": "srilanka-dots", "t": 1142, "box": [0.34, 0.15, 0.28, 0.76], "caption": "The same pole beside a dirt road.", "place": {"pano": "pP8X3VCknSG4GrtSiirBFQ", "lat": 6.17823, "lng": 80.8398, "heading": 148, "pitch": 12}},
+    {"id": "srilanka-holes", "t": 1173, "box": [0.36, 0.11, 0.24, 0.8], "caption": "Wide holes in the lower part.", "quiz": true, "avoid": ["KH", "LA", "NZ", "TH", "VN"], "place": {"pano": "KxqjMMe8VRt_vQznJCsgng", "lat": 6.12542, "lng": 80.68329, "heading": 242, "pitch": 17}, "noTrick": true},
+    {"id": "srilanka-aframe", "t": 1188, "box": [0.38, 0.18, 0.32, 0.72], "caption": "The A-frame of square concrete, in a green garden.", "quiz": true, "avoid": ["JP", "KG", "KH", "LA", "TH"], "place": {"pano": "Go9WqP9-Ul6sLAZf7m3RwA", "lat": 6.09829, "lng": 80.38357, "heading": 167, "pitch": 6}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "kyrgyzstan",
+   "title": "Kyrgyzstan",
+   "chapter": "West Asia",
+   "countries": ["KG"],
+   "t": [1197, 1208],
+   "tell": "Russian style: square concrete, often an A-frame with a light bottom.",
+   "points": ["The poles look like the Russian ones, so this is an easy country.", "They often form an A-frame.", "The bottom is often painted in a light colour."],
+   "trick": "Russian poles in white socks.",
+   "lookalikes": [{"code": "LK", "how": "Also square A-frames, between palms instead of bare mountains."}],
+   "pics": [
+    {"id": "kyrgyzstan-aframe", "t": 1205, "box": [0.3, 0.22, 0.36, 0.52], "caption": "An A-frame with white painted feet.", "quiz": true, "avoid": ["LK"], "place": {"pano": "Rv39fI0Pkf8KD7oEehV0lA", "lat": 42.7469, "lng": 78.08576, "heading": 25, "pitch": 2}},
+    {"id": "kyrgyzstan-square", "t": 1200, "box": [0.36, 0.16, 0.32, 0.74], "caption": "A single square pole with one short bar.", "quiz": true, "avoid": ["AR", "LK", "TN", "TR"], "place": {"pano": "XdufjaG_QLpKuftLXgogug", "lat": 42.25019, "lng": 75.83648, "heading": 274, "pitch": -3}, "noTrick": true},
+    {"id": "kyrgyzstan-aframe-top", "t": 1206, "box": [0.36, 0.22, 0.3, 0.48], "caption": "The two square poles meet just below the top.", "place": {"pano": "Rv39fI0Pkf8KD7oEehV0lA", "lat": 42.7469, "lng": 78.08576, "heading": 25, "pitch": 2}}
+   ]
+  },
+  {
+   "id": "turkey",
+   "title": "Turkey",
+   "countries": ["TR"],
+   "t": [1208, 1283],
+   "tell": "Metal poles in every size. The flat ladder is nearly always Turkey.",
+   "points": [
+    "Turkey uses a lot of metal poles, which makes it quite distinctive.",
+    "The best one is flat, like a ladder in the shape of an A. It is two-dimensional, not a mesh. Not only in Turkey, but in the majority of cases.",
+    "Next to it you see poles of metal mesh, mostly in towns, and very big ones in the fields.",
+    "Wooden and concrete poles are fairly common as well, with or without a top. One concrete top looks Argentinian.",
+    "One top is only found in Turkey: the bar hangs off to one side in this particular pattern. He thanks another player, Trabota, for that one."
+   ],
+   "trick": "Turkey climbs: its poles are ladders.",
+   "lookalikes": [
+    {"code": "IL", "how": "Metal mesh as well, but not the flat ladder.", "step": "israel-palestine"},
+    {"code": "TN", "how": "Metal mesh with a French top."},
+    {"code": "AR", "how": "The concrete pole with arms."}
+   ],
+   "pics": [
+    {"id": "turkey-ladder", "t": 1220, "box": [0.34, 0.11, 0.26, 0.8], "caption": "The flat metal ladder.", "quiz": true, "place": {"pano": "liaZ27RsS--KPh7cwOYJrA", "lat": 39.92644, "lng": 33.22924, "heading": 110, "pitch": 14}},
+    {"id": "turkey-ladder-street", "t": 1228, "box": [0.32, 0.11, 0.27, 0.65], "caption": "The same pole in the street.", "quiz": true, "place": {"pano": "liaZ27RsS--KPh7cwOYJrA", "lat": 39.92644, "lng": 33.22924, "heading": 110, "pitch": 14}},
+    {"id": "turkey-mesh", "t": 1238, "box": [0.34, 0.11, 0.36, 0.8], "caption": "A small pole of metal mesh.", "quiz": true, "avoid": ["AE", "IL", "JO", "TN"], "place": {"pano": "TNddJFHbRHJMYP6rCZTOIA", "lat": 39.92582, "lng": 33.22971, "heading": 15, "pitch": 15}, "noTrick": true},
+    {"id": "turkey-pylons", "t": 1246, "box": [0.04, 0.3, 0.92, 0.45], "caption": "Big metal pylons in the fields.", "place": {"pano": "aLE585Ive4Wg-A9D-bPTlg", "lat": 39.93891, "lng": 32.53086, "heading": 125, "pitch": 4}},
+    {"id": "turkey-top", "t": 1270, "box": [0.38, 0.12, 0.24, 0.75], "caption": "The top that is only found in Turkey: everything to one side.", "quiz": true, "avoid": ["KR", "PH"], "place": {"pano": "QfafyjFwP8WXLK_HySrIkA", "lat": 37.8299, "lng": 29.61211, "heading": 219, "pitch": 11}, "noTrick": true},
+    {"id": "turkey-wood", "t": 1254, "box": [0.3, 0.18, 0.3, 0.56], "caption": "A wooden pole.", "place": {"pano": "YcpFZ_Rzew_RjRyi6N10bA", "lat": 40.34699, "lng": 36.55101, "heading": 56, "pitch": 16}},
+    {"id": "turkey-concrete", "t": 1258, "box": [0.32, 0.22, 0.3, 0.7], "caption": "A round concrete pole with a top that looks Argentinian.", "place": {"pano": "KjnpXCK-888gRvXtFpYG7A", "lat": 38.41909, "lng": 28.41836, "heading": 87, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "uae",
+   "title": "United Arab Emirates",
+   "countries": ["AE"],
+   "t": [1283, 1323],
+   "tell": "Few poles, but whole armies of pylons.",
+   "points": [
+    "It isn't a country with many poles. If you see one, it is often wooden, mostly near the edge of a town.",
+    "It has the standard American look.",
+    "Better known are the huge electricity pylons. In some parts you see masses of them, stretching away in both directions like an army."
+   ],
+   "trick": "The desert army: pylons as far as you can see.",
+   "lookalikes": [{"code": "TR", "how": "Big pylons too, over yellow fields."}, {"code": "US", "how": "The same kind of wooden pole."}],
+   "pics": [
+    {"id": "uae-pylons", "t": 1312, "box": [0.3, 0.24, 0.66, 0.64], "caption": "An army of pylons in the desert near Dubai.", "quiz": true, "avoid": ["IL", "JO", "TR"], "place": {"pano": "MHllJI6lgxak36ufkQz2Mw", "lat": 25.14377, "lng": 55.44461, "heading": 142, "pitch": 5}},
+    {"id": "uae-wood", "t": 1284, "box": [0.26, 0.16, 0.34, 0.72], "caption": "A wooden pole with a standard top.", "quiz": true, "avoid": ["BW", "GH", "ID", "JO", "KE", "NG", "SN", "UG", "US"], "place": {"pano": "muDdk3d_PK-Ele-4SzyhtA", "lat": 25.07395, "lng": 56.34684, "heading": 280, "pitch": 22}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "jordan",
+   "title": "Jordan",
+   "countries": ["JO"],
+   "t": [1323, 1355],
+   "tell": "Thin metal poles in the streets.",
+   "points": [
+    "Jordan often uses thin metal poles, which is kind of unique.",
+    "You mostly recognise the country by other things, but with these poles it is quite probable.",
+    "There are many wooden and concrete poles as well, and those two are hard to tell apart. If it is a bit bent, it is probably wood."
+   ],
+   "lookalikes": [{"code": "IL", "how": "Metal too, but as a mesh.", "step": "israel-palestine"}, {"code": "BT", "how": "Metal poles in green mountains."}],
+   "pics": [
+    {"id": "jordan-metal", "t": 1328, "box": [0.27, 0.2, 0.19, 0.72], "caption": "A thin metal pole with a lamp, in Amman.", "quiz": true, "avoid": ["AE", "BT", "IL", "PH", "TN", "TR"], "place": {"pano": "eo-dQ9lgH65-8eBurD7f8w", "lat": 31.98684, "lng": 35.85663, "heading": 114, "pitch": 8}},
+    {"id": "jordan-wood", "t": 1350, "box": [0.28, 0.12, 0.26, 0.76], "caption": "A bit bent, so probably wood.", "place": {"pano": "69790RDcA4ruKoMA0BDmIQ", "lat": 30.83552, "lng": 35.61308, "heading": 70, "pitch": 8}},
+    {"id": "jordan-concrete", "t": 1354, "box": [0.34, 0.14, 0.26, 0.72], "caption": "A concrete pole on a street corner.", "place": {"pano": "SWL-wJthAFt1BpcT6wirgQ", "lat": 30.83556, "lng": 35.61298, "heading": 231, "pitch": 11}}
+   ]
+  },
+  {
+   "id": "israel-palestine",
+   "title": "Israel and Palestine",
+   "countries": ["IL", "PS"],
+   "t": [1355, 1376],
+   "tell": "Metal mesh, small and large.",
+   "points": [
+    "Metal is the standard here. They love metal poles.",
+    "The most common one is a fairly small mesh pole. That is what you will most often see in a town.",
+    "Bigger ones are common as well."
+   ],
+   "lookalikes": [{"code": "TR", "how": "Mesh poles too, but also the flat ladder."}, {"code": "TN", "how": "Flimsier, with a French bar on top."}],
+   "pics": [
+    {"id": "israel-mesh", "t": 1372, "box": [0.36, 0.16, 0.3, 0.76], "caption": "The small mesh pole beside the road.", "quiz": true, "avoid": ["AE", "JO", "TN", "TR"], "place": {"pano": "F4hojE3H4czt8Mr6T3j6RQ", "lat": 32.8131, "lng": 35.23861, "heading": 271, "pitch": 2}},
+    {"id": "israel-pylon", "t": 1364, "box": [0.2, 0.22, 0.36, 0.36], "caption": "A large one in the distance.", "place": {"pano": "vtR-uUM6iFXR7LBTvwYY3Q", "lat": 32.01753, "lng": 34.96365, "heading": 226, "pitch": -3}}
+   ]
+  },
+  {
+   "id": "tunisia",
+   "title": "Tunisia",
+   "chapter": "Africa",
+   "countries": ["TN"],
+   "t": [1376, 1418],
+   "tell": "Flimsy metal poles with a French \"lat pull-down bar\" on top.",
+   "points": [
+    "Tunisia loves metal poles, and they often look thin and flimsy. That sets them apart from other countries.",
+    "On top there is the bar you know from French-speaking countries. It looks like the lat pull-down bar in a gym.",
+    "In cities you often see hollow concrete poles in the Chilean style, though not that many. Other concrete poles are possible too.",
+    "Metal is the default. You will see it everywhere you look."
+   ],
+   "trick": "A gym bar on skinny legs: Tunisia skipped leg day.",
+   "lookalikes": [
+    {"code": "SN", "how": "The same bar, on a concrete pole."},
+    {"code": "IL", "how": "Metal mesh without the French bar.", "step": "israel-palestine"},
+    {"code": "CL", "how": "The hollow concrete pole."}
+   ],
+   "pics": [
+    {"id": "tunisia-top", "t": 1384, "box": [0.36, 0.22, 0.28, 0.36], "caption": "The French bar on a thin metal mesh pole.", "quiz": true, "avoid": ["IL", "MG", "SN", "TR"], "place": {"pano": "CvIgofTUNY3DTWFafjeolw", "lat": 35.72315, "lng": 10.73466, "heading": 178, "pitch": 9}},
+    {"id": "tunisia-mesh", "t": 1388, "box": [0.4, 0.13, 0.26, 0.78], "caption": "The whole pole, in Monastir.", "place": {"pano": "CvIgofTUNY3DTWFafjeolw", "lat": 35.72315, "lng": 10.73466, "heading": 178, "pitch": 9}},
+    {"id": "tunisia-hollow", "t": 1406, "box": [0.34, 0.2, 0.26, 0.7], "caption": "A hollow concrete pole in Tunis, like in Chile.", "place": {"pano": "idL025WWewWfGOB8o704cg", "lat": 36.84427, "lng": 10.10275, "heading": 57, "pitch": 3}},
+    {"id": "tunisia-concrete", "t": 1410, "box": [0.36, 0.12, 0.3, 0.78], "caption": "A concrete pole between olive trees.", "quiz": true, "avoid": ["AR", "IL", "PE", "TR"], "place": {"pano": "WJkoWiJZzy5HYz9qf5mC7g", "lat": 36.32437, "lng": 10.49646, "heading": 109, "pitch": 12}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "ghana",
+   "title": "Ghana",
+   "countries": ["GH"],
+   "t": [1418, 1464],
+   "tell": "Standard wood with three points, and often two poles joined together.",
+   "points": [
+    "Ghana mostly uses a very standard wooden pole with three points at the top.",
+    "That is handy, because Nigeria next door looks quite different.",
+    "The second example is a bit different. He thinks it might be concrete, but it looks much the same.",
+    "Quite often two poles stand together, joined by pieces of metal.",
+    "Many of those double poles stand at 90 degrees to the road. He only noticed while recording, but thinks it is a decent clue."
+   ],
+   "trick": "Ghana's poles hold hands.",
+   "lookalikes": [
+    {"code": "NG", "how": "Concrete with sections, like Brazil."},
+    {"code": "UG", "how": "The same wooden pole with three points."},
+    {"code": "KE", "how": "The same wooden pole with three points."}
+   ],
+   "pics": [
+    {"id": "ghana-double", "t": 1456, "box": [0.28, 0.11, 0.3, 0.7], "caption": "Two poles joined by pieces of metal.", "quiz": true, "avoid": ["KE", "NG", "UG", "ZA"], "place": {"pano": "77j-XTS4dfF3brWLaJQlIA", "lat": 5.70626, "lng": -0.15109, "heading": 341, "pitch": 4}},
+    {"id": "ghana-double-close", "t": 1454, "box": [0.24, 0.11, 0.36, 0.8], "caption": "The same double pole from a little further away.", "quiz": true, "avoid": ["KE", "NG", "UG", "ZA"], "place": {"pano": "77j-XTS4dfF3brWLaJQlIA", "lat": 5.70626, "lng": -0.15109, "heading": 341, "pitch": 4}},
+    {"id": "ghana-wood", "t": 1420, "box": [0.36, 0.2, 0.3, 0.72], "caption": "The standard wooden pole near Accra.", "quiz": true, "avoid": ["AE", "BW", "KE", "LS", "NG", "SN", "SZ", "UG", "ZA"], "place": {"pano": "TES6glCc-ewQtJatDkUAfw", "lat": 5.70618, "lng": -0.15174, "heading": 306, "pitch": 12}, "noTrick": true},
+    {"id": "ghana-field", "t": 1438, "box": [0.46, 0.11, 0.32, 0.74], "caption": "Slightly different, maybe concrete.", "place": {"pano": "GmeB68TLgCSuZnEkOyRmkA", "lat": 6.21598, "lng": -0.90977, "heading": 207, "pitch": 10}}
+   ]
+  },
+  {
+   "id": "nigeria",
+   "title": "Nigeria",
+   "countries": ["NG"],
+   "t": [1464, 1493],
+   "tell": "The Brazilian pole, but in Africa.",
+   "points": [
+    "Nigeria's poles are remarkably similar to those of Brazil.",
+    "He thinks the sections go a bit higher up in Nigeria.",
+    "Normally everything around the pole tells you which of the two it is.",
+    "You also see the standard round concrete pole."
+   ],
+   "trick": "Brazil and Nigeria share a pole across the Atlantic.",
+   "lookalikes": [{"code": "BR", "how": "Nearly the same pole. The sections may stop a bit lower."}, {"code": "GH", "how": "Wooden poles."}],
+   "pics": [
+    {"id": "nigeria-sections", "t": 1474, "box": [0.32, 0.11, 0.24, 0.78], "caption": "Sections like in Brazil, in Ibadan.", "quiz": true, "avoid": ["BR", "EC", "SN"], "place": {"pano": "tkFzDKgLbSLYoMmZ3eZMHA", "lat": 7.37673, "lng": 3.92048, "heading": 86, "pitch": 10}},
+    {"id": "nigeria-top", "t": 1470, "box": [0.32, 0.3, 0.32, 0.62], "caption": "The top of the same pole.", "place": {"pano": "tkFzDKgLbSLYoMmZ3eZMHA", "lat": 7.37673, "lng": 3.92048, "heading": 86, "pitch": 10}},
+    {"id": "nigeria-round", "t": 1493, "box": [0.32, 0.14, 0.3, 0.7], "caption": "A round concrete pole in Abuja.", "place": {"pano": "_ngbXvV9cbhOmnOV9GwLIQ", "lat": 9.0637, "lng": 7.4541, "heading": 186, "pitch": 3}}
+   ]
+  },
+  {
+   "id": "senegal",
+   "title": "Senegal",
+   "countries": ["SN"],
+   "t": [1493, 1530],
+   "tell": "Short sections nearly to the top, in the French style.",
+   "points": [
+    "The most common pole has short sections that go nearly to the top, as in France and Spain.",
+    "You often see the \"lat pull-down bar\" as well. That is the French style.",
+    "Now and then there is a metal pole with huge bulbs. He isn't sure how common those are."
+   ],
+   "trick": "French ladder, French bar: Senegal in West Africa.",
+   "lookalikes": [
+    {"code": "MG", "how": "Sections and the French bar on the same pole."},
+    {"code": "TN", "how": "The French bar on metal."},
+    {"code": "EC", "how": "Small sections, in South America."},
+    {"code": "NG", "how": "Large sections, like Brazil."}
+   ],
+   "pics": [
+    {"id": "senegal-sections", "t": 1500, "box": [0.36, 0.11, 0.28, 0.8], "caption": "Short sections almost to the top.", "quiz": true, "avoid": ["EC", "KH", "MG", "NG"], "place": {"pano": "a6FojsHQYWNMKhAWansYoA", "lat": 14.88288, "lng": -16.4778, "heading": 308, "pitch": 9}},
+    {"id": "senegal-whole", "t": 1502, "box": [0.32, 0.16, 0.3, 0.72], "caption": "The sections from closer by.", "place": {"pano": "a6FojsHQYWNMKhAWansYoA", "lat": 14.88288, "lng": -16.4778, "heading": 308, "pitch": 9}},
+    {"id": "senegal-bar", "t": 1512, "box": [0.36, 0.13, 0.34, 0.72], "caption": "The French bar on a concrete pole.", "quiz": true, "avoid": ["MG", "TN"], "place": {"pano": "ikGsSG-y13cPZDLI4jPDTw", "lat": 15.21233, "lng": -16.57041, "heading": 60, "pitch": 9}},
+    {"id": "senegal-metal", "t": 1522, "box": [0.36, 0.11, 0.28, 0.8], "caption": "A metal pole with huge bulbs.", "quiz": true, "avoid": ["MX", "UY", "ZA"], "place": {"pano": "sNvJJLvqBTLDgTLHsDzj4A", "lat": 14.39182, "lng": -16.55899, "heading": 164, "pitch": 5}, "noTrick": true}
+   ]
+  },
+  {
+   "id": "uganda",
+   "title": "Uganda",
+   "countries": ["UG"],
+   "t": [1530, 1554],
+   "tell": "Wood, often with a cluster of three.",
+   "points": [
+    "Most poles are wooden.",
+    "He noticed a style with a group of three at the top that is quite common in Kampala.",
+    "You also see the more standard top, like in Ghana."
+   ],
+   "lookalikes": [{"code": "KE", "how": "Very similar indeed."}, {"code": "GH", "how": "The same standard top."}],
+   "pics": [
+    {"id": "uganda-wood", "t": 1536, "box": [0.3, 0.24, 0.32, 0.68], "caption": "The three wires close together at the top, in Kampala.", "quiz": true, "avoid": ["BW", "GH", "KE", "LS", "SZ", "ZA"], "place": {"pano": "kcq4fB7yosagel7oc5_HkA", "lat": 0.36275, "lng": 32.64779, "heading": 48, "pitch": 20}},
+    {"id": "uganda-top", "t": 1548, "box": [0.22, 0.21, 0.3, 0.7], "caption": "The more standard top.", "quiz": true, "avoid": ["AE", "AU", "BW", "GH", "KE", "LS", "NG", "SN", "SZ", "ZA"], "place": {"pano": "XU1cJRSKxB00YE_WMOca3w", "lat": 0.33963, "lng": 32.56174, "heading": 38, "pitch": 17}}
+   ]
+  },
+  {
+   "id": "kenya",
+   "title": "Kenya",
+   "countries": ["KE"],
+   "t": [1554, 1566],
+   "tell": "Wood again, now and then concrete.",
+   "points": ["The same deal as Uganda. The two are very similar.", "You see concrete poles sometimes, but generally they are wooden."],
+   "lookalikes": [{"code": "UG", "how": "Practically the same poles."}],
+   "pics": [
+    {"id": "kenya-wood", "t": 1556, "box": [0.36, 0.2, 0.3, 0.66], "caption": "A wooden pole in Eldoret.", "quiz": true, "avoid": ["AE", "BW", "GH", "LS", "NG", "SN", "SZ", "UG", "ZA"], "place": {"pano": "4GkwLXkGBS83Tn0rIZmtoQ", "lat": 0.51814, "lng": 35.28524, "heading": 181, "pitch": 4}},
+    {"id": "kenya-concrete", "t": 1562, "box": [0.34, 0.13, 0.28, 0.72], "caption": "A concrete one in the same town.", "place": {"pano": "kYTPKbTTTA2MOUNDrI0xPw", "lat": 0.51778, "lng": 35.28758, "heading": 145, "pitch": 2}}
+   ]
+  },
+  {
+   "id": "botswana",
+   "title": "Botswana",
+   "countries": ["BW"],
+   "t": [1566, 1579],
+   "tell": "Wood in a darker brown.",
+   "points": ["Botswana tends to use a darker kind of wood, a deep brown. That is what he noticed himself.", "The top is a standard one."],
+   "trick": "B for Botswana and B for brown.",
+   "lookalikes": [{"code": "SZ", "how": "Dark wood too, but usually without a bar on top."}, {"code": "ZA", "how": "Many different tops, in ordinary wood."}],
+   "pics": [
+    {"id": "botswana-wood", "t": 1576, "box": [0.36, 0.16, 0.28, 0.76], "caption": "A dark brown pole in Gaborone.", "quiz": true, "avoid": ["AE", "GH", "KE", "LS", "SZ", "UG", "ZA"], "place": {"pano": "Bw3sNm_AFo5b9ckKlrHExQ", "lat": -24.59015, "lng": 25.94185, "heading": 124, "pitch": 10}}
+   ]
+  },
+  {
+   "id": "south-africa",
+   "title": "South Africa",
+   "countries": ["ZA"],
+   "t": [1579, 1660],
+   "tell": "Wood with many different tops. A metal A at the top: Western Cape.",
+   "points": [
+    "The poles are mostly wooden, but the tops vary a lot. There is a separate guide to them by another player, Lennli.",
+    "Sometimes there is a T-bar on top, sometimes not.",
+    "One top looks very South African: several bars with rows of insulators. Very occasionally you see something like it in Australia.",
+    "Double wooden poles are particularly common.",
+    "There is also the acute angle: two bars that form a letter A at the top. It is fairly common in South Africa and Australia, and also found in Argentina.",
+    "In the Western Cape, near Cape Town, there is a metal piece at the top. He counts that one as only found in that province."
+   ],
+   "trick": "Rows of white insulators look like birds on a perch, and the A at the top is the way to the Cape.",
+   "lookalikes": [
+    {"code": "AU", "how": "Has the acute angle too."},
+    {"code": "SZ", "how": "Darker wood, rarely a T-bar."},
+    {"code": "LS", "how": "T-bars are the normal thing."},
+    {"code": "AR", "how": "Has the acute angle now and then."}
+   ],
+   "extra": [
+    "Plonk It calls the rows of insulators bird poles and says they are the most common type in the country.",
+    "It confirms the metal A for the Western Cape, rarely just across the border. The acute angle is mostly found in the northeast, above all in Limpopo and North West."
+   ],
+   "pics": [
+    {"id": "southafrica-bird", "t": 1610, "box": [0.3, 0.2, 0.28, 0.7], "caption": "Very South African: rows of insulators on more than one bar.", "quiz": true, "avoid": ["AU", "NZ"], "place": {"pano": "sQo1uW4DLZ4XgB650Bd61g", "lat": -28.63594, "lng": 29.14288, "heading": 74, "pitch": 7}},
+    {"id": "southafrica-bird-road", "t": 1608, "box": [0.18, 0.11, 0.34, 0.78], "caption": "The same pole in the fields of KwaZulu-Natal, on the right.", "place": {"pano": "sQo1uW4DLZ4XgB650Bd61g", "lat": -28.63594, "lng": 29.14288, "heading": 74, "pitch": 7}},
+    {"id": "southafrica-cape", "t": 1650, "box": [0.32, 0.15, 0.28, 0.76], "caption": "Western Cape: a metal A at the top.", "quiz": true, "region": "Western Cape", "regions": ["KwaZulu-Natal", "Limpopo", "Gauteng"], "avoid": ["AU", "MX", "UY"], "place": {"pano": "bEL0UkFEB6mk4KgYyJt1BA", "lat": -34.14241, "lng": 19.99756, "heading": 359, "pitch": 21}},
+    {"id": "southafrica-angle", "t": 1626, "box": [0.36, 0.14, 0.28, 0.72], "caption": "The acute angle.", "quiz": true, "also": ["AU", "AR"], "avoid": ["BW", "LS", "NZ", "SZ"], "place": {"pano": "NvsaoVOPC9qOdYs8JbeuJQ", "lat": -24.79195, "lng": 28.00921, "heading": 248, "pitch": 9}, "noTrick": true},
+    {"id": "southafrica-double", "t": 1620, "box": [0.34, 0.2, 0.28, 0.72], "caption": "A double wooden pole.", "quiz": true, "avoid": ["AR", "AU", "BW", "CA", "GH", "US"], "place": {"pano": "ujQpyncCA9IjTGg1FauiUg", "lat": -28.9937, "lng": 25.08662, "heading": 55, "pitch": 6}, "noTrick": true},
+    {"id": "southafrica-bar", "t": 1580, "box": [0.36, 0.14, 0.32, 0.76], "caption": "With a T-bar.", "place": {"pano": "2CWtAngZcPPgx63v-jPteA", "lat": -28.29042, "lng": 26.13828, "heading": 193, "pitch": 5}},
+    {"id": "southafrica-no-bar", "t": 1604, "box": [0.24, 0.11, 0.3, 0.74], "caption": "Without a T-bar.", "place": {"pano": "kOsNQUATcgV_V8bdbUzUkw", "lat": -28.27929, "lng": 26.15125, "heading": 266, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "eswatini",
+   "title": "Eswatini",
+   "countries": ["SZ"],
+   "t": [1660, 1690],
+   "tell": "Dark wood without a T-bar. The insulators stick out of the side.",
+   "points": [
+    "His own observation, and he had never heard anyone say it: the poles rarely have a T-bar on top.",
+    "The wood is rather dark.",
+    "Small nibs with the insulators stick out to the side.",
+    "If there is a T-bar, it sits a bit lower on the pole.",
+    "Even in the distance you can see that T-bars aren't common."
+   ],
+   "trick": "Eswatini is small, so its poles keep their arms in.",
+   "lookalikes": [
+    {"code": "LS", "how": "Usually does have a T-bar."},
+    {"code": "BW", "how": "Dark wood as well, with a normal top."},
+    {"code": "ZA", "how": "All kinds of tops."}
+   ],
+   "extra": ["Plonk It agrees: dark brown wood, a simple design, and insulators that are mostly mounted on the side."],
+   "pics": [
+    {"id": "eswatini-side", "t": 1672, "box": [0.38, 0.18, 0.3, 0.72], "caption": "No bar: the insulators sit on the side.", "quiz": true, "avoid": ["BW", "KE", "LS", "UG", "ZA"], "place": {"pano": "7RrHHb_p8ZsyLIWo6jbEfA", "lat": -26.49201, "lng": 31.38499, "heading": 280, "pitch": 14}},
+    {"id": "eswatini-road", "t": 1664, "box": [0.36, 0.2, 0.24, 0.7], "caption": "The same dark pole in Manzini.", "quiz": true, "avoid": ["BW", "GH", "KE", "LS", "UG", "ZA"], "place": {"pano": "7RrHHb_p8ZsyLIWo6jbEfA", "lat": -26.49201, "lng": 31.38499, "heading": 280, "pitch": 14}},
+    {"id": "eswatini-bar", "t": 1680, "box": [0.32, 0.18, 0.28, 0.72], "caption": "One that does have a bar, set lower on the pole.", "place": {"pano": "i_xvAih5ACN3eJzzK1d-Rw", "lat": -26.50425, "lng": 31.36317, "heading": 86, "pitch": 30}}
+   ]
+  },
+  {
+   "id": "lesotho",
+   "title": "Lesotho",
+   "countries": ["LS"],
+   "t": [1690, 1718],
+   "tell": "Wood with a T-bar.",
+   "points": [
+    "The standard pole looks like the rest of South Africa.",
+    "T-bars are used more often than in Eswatini. That is a good way to choose between the two if nothing else helps.",
+    "You also see single wooden poles without anything on top."
+   ],
+   "trick": "Lesotho holds its arms out, Eswatini keeps them in.",
+   "lookalikes": [{"code": "SZ", "how": "Rarely has a T-bar."}, {"code": "ZA", "how": "The same pole, plus many other tops."}],
+   "pics": [
+    {"id": "lesotho-hill", "t": 1692, "box": [0.3, 0.22, 0.42, 0.66], "caption": "The T-bar pole with a rocky hill behind it.", "quiz": true, "avoid": ["AE", "BW", "CA", "GH", "KE", "SZ", "UG", "US", "ZA"], "place": {"pano": "cbAqy9m_2mqLzCIpTg0uSw", "lat": -29.35059, "lng": 27.53798, "heading": 230, "pitch": 17}},
+    {"id": "lesotho-bar", "t": 1694, "box": [0.24, 0.16, 0.3, 0.76], "caption": "The top from closer by.", "place": {"pano": "cbAqy9m_2mqLzCIpTg0uSw", "lat": -29.35059, "lng": 27.53798, "heading": 230, "pitch": 17}},
+    {"id": "lesotho-single", "t": 1706, "box": [0.34, 0.17, 0.3, 0.74], "caption": "A single wooden pole.", "place": {"pano": "CwfaedoktRkl0E8WpLGW4w", "lat": -29.6234, "lng": 27.5008, "heading": 175, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "madagascar",
+   "title": "Madagascar",
+   "countries": ["MG"],
+   "t": [1718, 1737],
+   "tell": "French top and sections all the way down.",
+   "points": [
+    "The top is the French style bar, and the sections go all the way down to the bottom.",
+    "Both are very French, and that is how you remember it.",
+    "You won't meet many poles here, because the coverage is so limited."
+   ],
+   "trick": "Everything French on one pole: Madagascar.",
+   "lookalikes": [{"code": "SN", "how": "The same style, but mostly either the sections or the bar."}],
+   "pics": [
+    {"id": "madagascar-top", "t": 1722, "box": [0.24, 0.12, 0.36, 0.7], "caption": "The French bar on a sectioned pole.", "quiz": true, "avoid": ["EC", "SN", "TN"], "place": {"pano": "TmVOErPptW-cx5gSRzQDHw", "lat": -18.92419, "lng": 47.53125, "heading": 189, "pitch": 17}},
+    {"id": "madagascar-street", "t": 1728, "box": [0.3, 0.11, 0.26, 0.8], "caption": "The sections go down to the ground.", "quiz": true, "avoid": ["BR", "EC", "KH", "NG", "SN"], "place": {"pano": "TmVOErPptW-cx5gSRzQDHw", "lat": -18.92419, "lng": 47.53125, "heading": 189, "pitch": 17}}
+   ]
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "chapter": "Oceania",
+   "countries": ["AU"],
+   "t": [1737, 1772],
+   "tell": "Wooden poles, unless your state has its own.",
+   "points": [
+    "This is the part where he is the expert.",
+    "The generic wooden pole is what you see most of the time, all over the country and above all in the eastern states.",
+    "There is also a concrete version in the same style. At least one in ten poles is concrete, he estimates, not counting the states with their own type.",
+    "The next six cards are those states. Each has a pole that gives it away."
+   ],
+   "lookalikes": [
+    {"code": "NZ", "how": "Wood too, with a metal possum guard."},
+    {"code": "ZA", "how": "Darker wood with other tops."},
+    {"code": "US", "how": "The same generic look."}
+   ],
+   "pics": [
+    {"id": "australia-wood", "t": 1740, "box": [0.34, 0.12, 0.32, 0.74], "caption": "The generic wooden pole, in New South Wales.", "quiz": true, "avoid": ["AR", "BW", "CA", "LS", "NZ", "US", "ZA"], "place": {"pano": "c-ZKjhLxhADETJdrwFUgOQ", "lat": -31.00824, "lng": 150.87665, "heading": 310, "pitch": 7}},
+    {"id": "australia-concrete", "t": 1758, "box": [0.3, 0.12, 0.3, 0.78], "caption": "The same style in concrete.", "quiz": true, "avoid": ["AR", "BR", "CA", "NZ", "US", "UY", "ZA"], "place": {"pano": "MwioKnB583kGP5lvIjUs8A", "lat": -32.97273, "lng": 149.85567, "heading": 162, "pitch": 7}}
+   ]
+  },
+  {
+   "id": "south-australia",
+   "title": "South Australia",
+   "countries": ["AU"],
+   "t": [1772, 1812],
+   "tell": "The Stobie pole: concrete between two strips of steel.",
+   "points": [
+    "A slab of concrete with metal on both sides. He believes the metal is recycled train track.",
+    "It is basically only used in South Australia, and there it is everywhere. There are hardly any wooden poles.",
+    "In Adelaide, where he lived at the time, basically every pole is one.",
+    "In the biggest cities of Tasmania you see them too, maybe one pole in ten."
+   ],
+   "trick": "A Stobie is a sandwich: steel, concrete, steel. South Australia eats it every day.",
+   "lookalikes": [{"code": "AU", "how": "The same rusty metal, but with nothing in between.", "step": "northern-territory"}],
+   "extra": [
+    "The steel was never train track. The engineer James Cyril Stobie patented the pole in 1924 as two steel beams with concrete between them, because South Australia had too little good timber. The network company counts about 650,000 of them.",
+    "You can also meet them in Broken Hill, in New South Wales, says Plonk It."
+   ],
+   "pics": [
+    {"id": "stobie-close", "t": 1780, "box": [0.32, 0.11, 0.28, 0.8], "caption": "Concrete in the middle, rusty steel on both sides.", "quiz": true, "region": "South Australia", "regions": ["Northern Territory", "Western Australia", "Queensland", "Victoria"], "place": {"pano": "n8WWMIRZS4uatcAvbHdJRA", "lat": -34.90498, "lng": 138.62379, "heading": 30, "pitch": 8}},
+    {"id": "stobie-street", "t": 1786, "box": [0.32, 0.11, 0.3, 0.78], "caption": "The top of a Stobie pole.", "quiz": true, "region": "South Australia", "regions": ["Northern Territory", "Western Australia", "Queensland", "Victoria"], "place": {"pano": "n8WWMIRZS4uatcAvbHdJRA", "lat": -34.90498, "lng": 138.62379, "heading": 30, "pitch": 8}},
+    {"id": "stobie-road", "t": 1772, "box": [0.33, 0.11, 0.27, 0.78], "caption": "The whole pole in a street in Adelaide.", "quiz": true, "region": "South Australia", "regions": ["Northern Territory", "Western Australia", "Queensland", "Victoria"], "place": {"pano": "n8WWMIRZS4uatcAvbHdJRA", "lat": -34.90498, "lng": 138.62379, "heading": 30, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "northern-territory",
+   "title": "Northern Territory",
+   "countries": ["AU"],
+   "t": [1812, 1856],
+   "tell": "Rusty metal with holes and no concrete.",
+   "points": [
+    "It looks like the Stobie pole, except that there is no concrete in the middle. You look straight through it.",
+    "The metal is practically always rusty, just like that of the Stobie pole.",
+    "Only in the Northern Territory, with one exception: just over the border in Western Australia, around Kununurra and Wyndham, and in some towns further south."
+   ],
+   "trick": "Too hot for concrete: only the rusty steel is left.",
+   "lookalikes": [{"code": "AU", "how": "The same steel, with concrete in between.", "step": "south-australia"}],
+   "extra": ["Plonk It confirms this, including the exception around Wyndham."],
+   "pics": [
+    {"id": "nt-pole", "t": 1826, "box": [0.32, 0.18, 0.28, 0.73], "caption": "Rusty metal with open spaces in between.", "quiz": true, "region": "Northern Territory", "regions": ["South Australia", "Western Australia", "Tasmania", "Queensland", "Victoria", "New South Wales"], "place": {"pano": "l75ltgMyJraN2Iix4ink0A", "lat": -12.54479, "lng": 131.08215, "heading": 129, "pitch": 8}},
+    {"id": "nt-zoom", "t": 1828, "box": [0.3, 0.11, 0.3, 0.78], "caption": "The same pole from the road.", "quiz": true, "region": "Northern Territory", "regions": ["South Australia", "Western Australia", "Tasmania", "Queensland", "Victoria", "New South Wales"], "place": {"pano": "l75ltgMyJraN2Iix4ink0A", "lat": -12.54479, "lng": 131.08215, "heading": 129, "pitch": 8}}
+   ]
+  },
+  {
+   "id": "western-australia",
+   "title": "Western Australia",
+   "countries": ["AU"],
+   "t": [1856, 1878],
+   "tell": "The bottom is painted green.",
+   "points": [
+    "Many wooden poles have green paint at the bottom.",
+    "He thinks the thick poles are the most common, but the thinner ones have it quite often too.",
+    "Green paint is basically only Western Australia. Very occasionally you see it in Sydney."
+   ],
+   "trick": "West is green: the poles stand with their feet in the grass.",
+   "lookalikes": [{"code": "AU", "how": "The green is higher up, as a possum guard.", "step": "tasmania"}],
+   "extra": ["Plonk It confirms the green bottoms and adds two more signs of the state: a white sticker, or a red and white band around the pole."],
+   "pics": [
+    {"id": "wa-street", "t": 1856, "box": [0.36, 0.11, 0.28, 0.78], "caption": "A thin pole with a green bottom, in Perth.", "quiz": true, "region": "Western Australia", "regions": ["South Australia", "Northern Territory", "Tasmania", "Queensland", "Victoria"], "place": {"pano": "sy--W8bGiKDKcr5UFoQ-5w", "lat": -32.07675, "lng": 115.93694, "heading": 38, "pitch": 6}},
+    {"id": "wa-thick", "t": 1864, "box": [0.36, 0.11, 0.28, 0.8], "caption": "The green paint from closer by.", "quiz": true, "region": "Western Australia", "regions": ["South Australia", "Northern Territory", "Tasmania", "Queensland", "Victoria"], "place": {"pano": "sy--W8bGiKDKcr5UFoQ-5w", "lat": -32.07675, "lng": 115.93694, "heading": 38, "pitch": 6}},
+    {"id": "wa-pair", "t": 1862, "box": [0.2, 0.21, 0.42, 0.68], "caption": "A thick pole on the left, a thin one on the right.", "quiz": true, "region": "Western Australia", "regions": ["South Australia", "Northern Territory", "Tasmania", "Queensland", "Victoria"], "place": {"pano": "sy--W8bGiKDKcr5UFoQ-5w", "lat": -32.07675, "lng": 115.93694, "heading": 38, "pitch": 6}}
+   ]
+  },
+  {
+   "id": "tasmania",
+   "title": "Tasmania",
+   "countries": ["AU"],
+   "t": [1878, 1908],
+   "tell": "An olive green possum guard around the pole.",
+   "points": [
+    "A possum guard is a sheet around the pole that stops possums from climbing up. You see them all over Oceania.",
+    "Olive green ones are only found in Tasmania, as far as Australia goes. New Zealand has them as well.",
+    "Most poles in Tasmania have one, so it is an extremely efficient clue. He says: learn it right now."
+   ],
+   "trick": "Tasmania: olive green, like the bush the possums come from.",
+   "lookalikes": [
+    {"code": "NZ", "how": "Mostly silver guards, but olive green exists there too."},
+    {"code": "AU", "how": "Green paint, down at the ground.", "step": "western-australia"}
+   ],
+   "extra": [
+    "His document adds a second sign: a metal bar on top that is bent at 90 degrees. Plonk It describes the same L shape.",
+    "In New Zealand the olive brown guards are mainly in the Marlborough region, says Plonk It."
+   ],
+   "pics": [
+    {"id": "tasmania-guard", "t": 1892, "box": [0.4, 0.11, 0.26, 0.78], "caption": "The olive green sheet, halfway up the pole.", "quiz": true, "avoid": ["NZ"], "region": "Tasmania", "regions": ["South Australia", "Northern Territory", "Western Australia", "Queensland", "Victoria", "New South Wales"], "place": {"pano": "oeIkqoZala5B9crBfnvckA", "lat": -42.84835, "lng": 147.29426, "heading": 285, "pitch": 16}},
+    {"id": "tasmania-street", "t": 1880, "box": [0.34, 0.12, 0.3, 0.8], "caption": "The whole pole near Hobart, with a bent metal bar on top.", "quiz": true, "avoid": ["NZ"], "region": "Tasmania", "regions": ["South Australia", "Northern Territory", "Western Australia", "Queensland", "Victoria", "New South Wales"], "place": {"pano": "oeIkqoZala5B9crBfnvckA", "lat": -42.84835, "lng": 147.29426, "heading": 285, "pitch": 16}}
+   ]
+  },
+  {
+   "id": "queensland",
+   "title": "Queensland",
+   "countries": ["AU"],
+   "t": [1908, 1936],
+   "tell": "A black patch with white numbers: Brisbane and its coasts.",
+   "points": [
+    "It looks a bit like the Malaysian sticker: a black smudge with numbers in white, slightly slanted.",
+    "You find it between the Gold Coast and the Sunshine Coast, with Brisbane in the middle. There it is very common.",
+    "If you see it, guess Brisbane or one of the two coasts, and you get a lot of points."
+   ],
+   "trick": "Black patch, sunny coast: like sunglasses on a pole.",
+   "lookalikes": [{"code": "MY", "how": "A black sticker with letters too, on concrete poles."}],
+   "extra": [
+    "Plonk It names the same three cities. For the rest of Queensland it adds round blue stickers, and tops with coils that point upwards on the sides.",
+    "The local network company says the number is the pole's own number, painted about 2.4 metres above the ground."
+   ],
+   "pics": [
+    {"id": "queensland-paint", "t": 1916, "box": [0.36, 0.11, 0.3, 0.78], "caption": "Black paint with white numbers.", "quiz": true, "region": "Queensland", "regions": ["South Australia", "Northern Territory", "Western Australia", "Tasmania", "Victoria", "New South Wales"], "avoid": ["MY"], "place": {"pano": "gK8P8ULIIfQepYc_tTE4UQ", "lat": -27.2817, "lng": 152.97295, "heading": 144, "pitch": 6}},
+    {"id": "queensland-map", "t": 1924, "box": [0.1, 0.2, 0.5, 0.7], "caption": "The area: from the Sunshine Coast in the north to the Gold Coast in the south."}
+   ]
+  },
+  {
+   "id": "victoria",
+   "title": "Victoria",
+   "countries": ["AU"],
+   "t": [1936, 1953],
+   "tell": "Three big bulbs on top: two lying on their side, one upright.",
+   "points": [
+    "This top is only found in Victoria.",
+    "It sits on concrete poles as well as wooden ones.",
+    "There are three big bulbs. Sometimes one is missing and you only see two."
+   ],
+   "trick": "V for Victoria: arms out wide, head up.",
+   "lookalikes": [{"code": "AU", "how": "The generic pole has small insulators that all stand upright.", "step": "australia"}],
+   "extra": [
+    "Concrete is a hint for Victoria by itself. Plonk It mentions a review from 2006 that counted 64% of Australia's concrete poles there. Rainbolt even says about 95%, in a video by WIRED."
+   ],
+   "pics": [
+    {"id": "victoria-top", "t": 1940, "box": [0.32, 0.2, 0.32, 0.7], "caption": "Two bulbs on the sides and one upright.", "quiz": true, "region": "Victoria", "regions": ["South Australia", "Northern Territory", "Western Australia", "Tasmania", "Queensland", "New South Wales"], "place": {"pano": "UDpNWH_VDQly2vZ3ZbbLTA", "lat": -37.55509, "lng": 143.88045, "heading": 356, "pitch": 19}},
+    {"id": "victoria-street", "t": 1942, "box": [0.34, 0.22, 0.36, 0.62], "caption": "The same pole in the street, in Ballarat.", "quiz": true, "avoid": ["CA", "NZ", "US", "ZA"], "region": "Victoria", "regions": ["South Australia", "Northern Territory", "Western Australia", "Tasmania", "Queensland", "New South Wales"], "place": {"pano": "UDpNWH_VDQly2vZ3ZbbLTA", "lat": -37.55509, "lng": 143.88045, "heading": 356, "pitch": 19}}
+   ]
+  },
+  {
+   "id": "new-zealand",
+   "title": "New Zealand",
+   "countries": ["NZ"],
+   "t": [1953, 1989],
+   "tell": "Hollow concrete or wood, with a shiny metal possum guard.",
+   "points": [
+    "The concrete pole is hollow, a bit like the Chilean one, and often has a metal possum guard.",
+    "Wooden poles have the metal guard as well.",
+    "Concrete is more common on the North Island, wood on the South Island. That is a big one and works quite well.",
+    "There are also concrete poles with holes, like in Sri Lanka, but here the holes go a bit further up. They are uncommon."
+   ],
+   "trick": "North is concrete, south is wood: the further from the big city, the more trees.",
+   "lookalikes": [
+    {"code": "CL", "how": "The same hollow concrete, without a possum guard."},
+    {"code": "LK", "how": "Its holes stay near the bottom."},
+    {"code": "AU", "how": "Its possum guards are olive green.", "step": "tasmania"}
+   ],
+   "extra": ["Plonk It adds where the poles with holes are most common: Southland and around Auckland."],
+   "pics": [
+    {"id": "nz-concrete", "t": 1960, "box": [0.32, 0.11, 0.3, 0.78], "caption": "Hollow concrete with a metal guard.", "quiz": true, "avoid": ["AU", "CL"], "place": {"pano": "--5DJnM5aguPsXxpOmGQig", "lat": -40.04155, "lng": 175.63812, "heading": 166, "pitch": 0}},
+    {"id": "nz-road", "t": 1962, "box": [0.28, 0.14, 0.34, 0.6], "caption": "The same pole between the sheep.", "quiz": true, "avoid": ["AU", "CL", "UY"], "place": {"pano": "--5DJnM5aguPsXxpOmGQig", "lat": -40.04155, "lng": 175.63812, "heading": 166, "pitch": 0}},
+    {"id": "nz-wood", "t": 1976, "box": [0.3, 0.11, 0.3, 0.78], "caption": "Wood with a metal guard, on the South Island.", "quiz": true, "avoid": ["AU"], "place": {"pano": "yvRupobw4nMAT8SNKegEtg", "lat": -44.60759, "lng": 171.14624, "heading": 153, "pitch": 11}},
+    {"id": "nz-holes", "t": 1984, "box": [0.26, 0.14, 0.28, 0.78], "caption": "A concrete pole with holes.", "quiz": true, "avoid": ["AU", "LK"], "place": {"pano": "-_klV3u20dsKJhrNuE7RQA", "lat": -39.61762, "lng": 176.82451, "heading": 296, "pitch": 4}, "noTrick": true},
+    {"id": "nz-holes-close", "t": 1978, "box": [0.34, 0.11, 0.28, 0.8], "caption": "The holes go up to about the middle.", "place": {"pano": "-_klV3u20dsKJhrNuE7RQA", "lat": -39.61762, "lng": 176.82451, "heading": 296, "pitch": 4}}
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "What to learn next",
+   "countries": [],
+   "t": [1989, 2082],
+   "tell": "Next up is Europe, in part one of the series.",
+   "points": [
+    "Luxembourg and Greenland are left out, because he didn't understand their poles well enough yet.",
+    "He is sure there are some mistakes in the video and asks people who know better to leave a comment.",
+    "There is more to find in Canada and South Africa, and Kodiak's guide to Indonesian pole tops was still to come.",
+    "His advice: watch to the end, take notes, then go through the document and try to remember what you see.",
+    "He offered to make a shorter version with only the unique poles, if people want it. So let him know."
+   ],
+   "kind": "note",
+   "extra": [
+    "His document does list the two missing ones. Luxembourg: French tops, wood and sectioned concrete. Greenland, with question marks: single metal poles in the east, metal mesh on four legs in the west.",
+    "The map on this card shows the pole types of Europe, which the first part explains."
+   ],
+   "pics": []
+  }
+ ]
+}

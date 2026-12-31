@@ -30,7 +30,7 @@ summary: Left traffic, white road lines, eucalyptus and the Australian bollard.
 - [terrain|medium] Red outback soil.
 - [signs|medium] Yellow diamond warning signs; giveway signs with black text (New Zealand: red).
 - [poles|medium] Regional poles: Stobie poles (steel + concrete) in South Australia, rusty holey metal in Northern Territory, green-painted bottoms in Western Australia, olive-green possum guards in Tasmania, black patch with white numbers around Brisbane, three big bulbs in Victoria.
-- [poles|medium] About 95% of Australia's concrete poles are in Victoria; a concrete pole on its own already points there.
+- [poles|medium] Most of Australia's concrete poles are in Victoria (a 2006 review counted 64%, Rainbolt says about 95%); a concrete pole on its own already points there.
 - [landmarks|strong] Sports grounds with four tall posts in a row at each end (Australian rules football) are only Australian.
 - [vegetation|strong] Old eucalyptus with a wide, open crown and pale bark growing wild everywhere. Elsewhere in the world eucalyptus is mostly straight, thin and planted in rows.
 - [signs|strong] Pedestrian crossing signs are yellow with a pair of walking legs.

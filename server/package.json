@@ -8,7 +8,7 @@
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
     "seed:check": "tsx src/scripts/checkSeeds.ts",
-    "bollards": "tsx src/scripts/bollardPics.ts"
+    "training-pics": "tsx src/scripts/trainingPics.ts"
   },
   "dependencies": {
     "@turf/boolean-point-in-polygon": "^7.5.1",

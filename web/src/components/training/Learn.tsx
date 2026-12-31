@@ -3,13 +3,14 @@ import { Link } from "react-router";
 import { ArrowLeft, ArrowRight, CirclePlay, ExternalLink } from "lucide-react";
 import type { TrainingDto, TrainingPic, TrainingStep } from "../../lib/types";
 import { useCountryIndex, type CountryName } from "../../lib/countries";
+import { trainingInfo, type TrainingInfo } from "../../lib/trainings";
 import { useMaps } from "../../pages/Maps";
 import { Button, LinkButton } from "../ui";
-import { WorldMap, type Frame } from "../WorldMap";
+import { WorldMap, frameBox, project, useGeo, type Frame } from "../WorldMap";
 import { RoadStrip } from "./RoadStrip";
 import { VideoFrame, clock, watchUrl } from "./VideoFrame";
 
-const FRAME: Record<string, Frame> = { Europe: "europe", "North America": "americas", "South America": "americas", Oceania: "oceania", Asia: "asia" };
+const FRAME: Record<string, Frame> = { Europe: "europe", "North America": "americas", "South America": "americas", Oceania: "oceania", Asia: "asia", Africa: "africa" };
 export const frameFor = (idx: Map<string, CountryName>, codes: string[]): Frame => {
   if (!codes.length || codes.includes("RU")) return "world";
   if (codes.includes("TR")) return "europe";
@@ -19,6 +20,7 @@ const aspect = (p: TrainingPic) => (p.box[2] * 16) / (p.box[3] * 9);
 
 export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: TrainingStep; seen: Set<string>; onGo: (id: string) => void }) {
   const { steps, video } = data;
+  const info = trainingInfo(data.id);
   const at = steps.indexOf(step);
   const prev = steps[at - 1];
   const next = steps[at + 1];
@@ -41,7 +43,7 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
   const parts = step.parts || [step.t];
   return (
     <div>
-      <RoadStrip steps={steps} current={step.id} seen={seen} onPick={onGo} />
+      <RoadStrip training={data.id} steps={steps} current={step.id} seen={seen} onPick={onGo} />
 
       <div className="mt-7 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_340px]">
         <article>
@@ -75,7 +77,9 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
           )}
           {step.trick && (
             <div className="mt-6 max-w-[68ch] rounded-[var(--radius-card)] border border-sun/40 bg-sun/8 p-4">
-              <p className="font-semibold text-sun">How to remember it</p>
+              <p className="font-semibold text-sun">
+                How to remember it{info.ownTricks && <span className="font-normal text-haze"> (our own trick)</span>}
+              </p>
               <p className="mt-1">{step.trick}</p>
             </div>
           )}
@@ -90,10 +94,15 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
             </div>
           )}
           {!next && (
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
               <a href={watchUrl(video.id)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-tide hover:underline">
                 Open the video on YouTube <ExternalLink size={14} />
               </a>
+              {video.more?.map((l) => (
+                <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-tide hover:underline">
+                  {l.label} <ExternalLink size={14} />
+                </a>
+              ))}
             </div>
           )}
         </article>
@@ -113,17 +122,17 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
               ))}
             </div>
           )}
-          <StepMap step={step} idx={idx} />
+          <StepMap step={step} idx={idx} map={info.map} />
           {step.lookalikes && (
             <div>
               <h2 className="font-display text-lg">Easy to mix up with</h2>
               <ul className="mt-2 space-y-2.5">
                 {step.lookalikes.map((l) => {
-                  const c = idx.get(l.code);
-                  const to = steps.find((s) => s.countries.includes(l.code));
-                  const name = `${c?.flag || ""} ${c?.name || l.code}`;
+                  const to = steps.find((s) => (l.step ? s.id === l.step : s.countries.includes(l.code)));
+                  const flags = (l.step && to ? to.countries : [l.code]).map((c) => idx.get(c)?.flag || "").join(" ");
+                  const name = `${flags} ${(l.step && to?.title) || idx.get(l.code)?.name || l.code}`;
                   return (
-                    <li key={l.code}>
+                    <li key={l.step || l.code}>
                       {to ? (
                         <button type="button" onClick={() => onGo(to.id)} className="cursor-pointer font-medium hover:text-sun hover:underline">
                           {name}
@@ -140,7 +149,7 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
           )}
           {step.countries.length === 1 && (
             <Link to={`/atlas/${step.countries[0]}`} className="inline-block text-sm text-tide hover:underline">
-              All other clues for {step.title}
+              All other clues for {idx.get(step.countries[0])?.name || step.title}
             </Link>
           )}
         </aside>
@@ -152,7 +161,7 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
             <ArrowLeft size={16} /> {prev.title}
           </Button>
         ) : (
-          <LinkButton to="/bollards" variant="ghost">
+          <LinkButton to={info.path} variant="ghost">
             <ArrowLeft size={16} /> Back to the video
           </LinkButton>
         )}
@@ -164,7 +173,7 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
             Next: {next.title} <ArrowRight size={16} />
           </Button>
         ) : (
-          <LinkButton to="/bollards/quiz" variant="sun">
+          <LinkButton to={`${info.path}/quiz`} variant="sun">
             Start the quiz <ArrowRight size={16} />
           </LinkButton>
         )}
@@ -172,6 +181,10 @@ export function Learn({ data, step, seen, onGo }: { data: TrainingDto; step: Tra
     </div>
   );
 }
+
+/** The exact panorama, or the nearest one when Google has replaced it. */
+const streetViewUrl = (at: NonNullable<TrainingPic["place"]>) =>
+  `https://www.google.com/maps/@?api=1&map_action=pano&pano=${encodeURIComponent(at.pano)}&viewpoint=${at.lat},${at.lng}&heading=${at.heading}&pitch=${at.pitch}`;
 
 function Picture({ p, onPlay }: { p: TrainingPic; onPlay: () => void }) {
   const a = aspect(p);
@@ -190,39 +203,64 @@ function Picture({ p, onPlay }: { p: TrainingPic; onPlay: () => void }) {
           Picture not downloaded yet
         </div>
       )}
-      <figcaption className="mt-1.5 text-sm text-haze">{p.caption}</figcaption>
+      <figcaption className="mt-1.5 text-sm text-haze">
+        {p.caption}
+        {p.place && (
+          <>
+            {" "}
+            <a href={streetViewUrl(p.place)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 whitespace-nowrap text-tide hover:underline">
+              Street View <ExternalLink size={12} />
+            </a>
+          </>
+        )}
+      </figcaption>
     </figure>
   );
 }
 
-function StepMap({ step, idx }: { step: TrainingStep; idx: Map<string, CountryName> }) {
+function StepMap({ step, idx, map }: { step: TrainingStep; idx: Map<string, CountryName>; map: TrainingInfo["map"] }) {
   const { data } = useMaps();
-  const odds = data?.maps.find((m) => m.id === "bollard-frequency");
-  const intro = !step.countries.length;
+  const note = !step.countries.length;
+  const { group, frame: outroFrame } = step.id === "outro" ? map.outro : {};
+  const groups = data?.maps.find((m) => m.id === map.id)?.groups.filter((g) => !group || g.id === group);
   const near = useMemo(() => new Set((step.lookalikes || []).map((l) => l.code)), [step]);
+  const frame = outroFrame || frameFor(idx, step.countries);
   const styleOf = (code: string) => {
     const c = code.slice(0, 2);
-    if (intro) {
-      const g = odds?.groups.find((x) => x.countries.includes(c));
-      const on = g && (step.id !== "outro" || g.id === "sometimes");
-      return { fill: on ? g.color : "#22344f" };
-    }
+    if (note) return { fill: groups?.find((x) => x.countries.includes(c))?.color || "#22344f" };
     return { fill: step.countries.includes(c) ? "#ff6b8a" : near.has(c) ? "#8a5a78" : "#22344f", emphasize: step.countries.includes(c) };
   };
+  // Several pictures can come from the same spot.
+  const spots = useMemo(() => [...new Map(step.pics.flatMap((p) => (p.place ? [[p.place.pano, p.place] as const] : []))).values()], [step]);
   return (
     <div>
-      <WorldMap frame={frameFor(idx, step.countries)} styleOf={styleOf} version={step.id} label={intro ? "How likely bollards are per country" : `${step.title} on the map`} />
-      {intro && odds && (
+      <WorldMap frame={frame} styleOf={styleOf} version={step.id} label={note ? map.label : `${step.title} on the map`}>
+        <Spots frame={frame} spots={spots} />
+      </WorldMap>
+      {spots.length > 0 && <p className="mt-2 text-sm text-haze">{spots.length === 1 ? "The dot is where the pictures were taken." : "The dots are where the pictures were taken."}</p>}
+      {note && groups && (
         <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-haze">
-          {odds.groups
-            .filter((g) => step.id !== "outro" || g.id === "sometimes")
-            .map((g) => (
-              <li key={g.id} className="flex items-center gap-1.5">
-                <span className="size-2.5 rounded-sm" style={{ background: g.color }} /> {g.label}
-              </li>
-            ))}
+          {groups.map((g) => (
+            <li key={g.id} className="flex items-center gap-1.5">
+              <span className="size-2.5 rounded-sm" style={{ background: g.color }} /> {g.label}
+            </li>
+          ))}
         </ul>
       )}
     </div>
+  );
+}
+
+function Spots({ frame, spots }: { frame: Frame; spots: { lat: number; lng: number }[] }) {
+  const geo = useGeo();
+  if (!geo) return null;
+  const scale = frameBox(frame, geo)[2] / geo.width;
+  return (
+    <g pointerEvents="none">
+      {spots.map((s) => {
+        const [x, y] = project(s.lng, s.lat, geo.width);
+        return <circle key={`${s.lat},${s.lng}`} cx={x} cy={y} r={9 * scale} fill="#f2a541" stroke="#0d1626" strokeWidth={3 * scale} />;
+      })}
+    </g>
   );
 }

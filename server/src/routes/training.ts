@@ -1,17 +1,22 @@
 import { Router } from "express";
-import { getBollardTraining, startTrainingPictures, trainingJob, trainingPicUrl } from "../knowledge/training.js";
+import { getTraining, startTrainingPictures, trainingJob, trainingPicUrl, type Training } from "../knowledge/training.js";
 
 export const training = Router();
 
-training.get("/training/bollards", (_req, res) => {
-  const t = getBollardTraining();
-  if (!t) return res.status(404).json({ error: "The bollard training is missing from the knowledge folder." });
-  res.json({ ...t, steps: t.steps.map((s) => ({ ...s, pics: s.pics.map((p) => ({ ...p, url: trainingPicUrl(p.id) })) })), job: trainingJob() });
+training.param("training", (req, res, next, id: string) => {
+  res.locals.training = getTraining(id);
+  if (!res.locals.training) return res.status(404).json({ error: "This training is missing from the knowledge folder." });
+  next();
 });
 
-training.get("/training/bollards/pictures", (_req, res) => res.json(trainingJob()));
+training.get("/training/:training", (_req, res) => {
+  const t: Training = res.locals.training;
+  res.json({ ...t, steps: t.steps.map((s) => ({ ...s, pics: s.pics.map((p) => ({ ...p, url: trainingPicUrl(t, p) })) })), job: trainingJob(t) });
+});
 
-training.post("/training/bollards/pictures", (_req, res) => {
-  void startTrainingPictures();
-  res.status(202).json(trainingJob());
+training.get("/training/:training/pictures", (_req, res) => res.json(trainingJob(res.locals.training)));
+
+training.post("/training/:training/pictures", (_req, res) => {
+  void startTrainingPictures(res.locals.training);
+  res.status(202).json(trainingJob(res.locals.training));
 });

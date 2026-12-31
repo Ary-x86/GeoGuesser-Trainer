@@ -694,3 +694,29 @@ Points he was unsure about, checked:
 
 Corrected on the way: the atlas and the bollard guide described the French post as flat with a slanted
 dark band. The main one is round with a pointed top, like a pencil.
+
+## Utility pole basic training (2026-12-31)
+
+`knowledge/pole-training.json` follows [zGnTEFPtmA4](https://www.youtube.com/watch?v=zGnTEFPtmA4) from
+start to finish: 44 countries, seven cards for Australia, plus an introduction and an ending. The
+pictures are frames of the same video, except two of Vietnam that come from the photo trainer. The spots
+come from the document he links under the video. Every frame was compared with the address shown on
+screen.
+
+Checked against the Plonk It guides (`https://www.plonkit.net/<country>`):
+
+- **Confirmed:** three yellow bands in California (not in Modoc and Lassen County), transformers facing
+  the road in New Brunswick and British Columbia, green pole bottoms in Western Australia, olive green
+  guards in Tasmania, black markings around Brisbane, the three-bulb top in Victoria, the long support
+  in the Lesser Sunda Islands, the black sticker on the Malaysian mainland, the metal A in the Western
+  Cape.
+- **Uruguay's trident is not exclusive.** It also stands across the border in Rio Grande do Sul, Brazil,
+  so the quiz accepts Brazil.
+- **Stobie poles are not made of train track**, as he guesses. They were designed with steel beams and
+  concrete because South Australia lacked timber
+  ([SA Power Networks](https://www.sapowernetworks.com.au/about-us/the-stobie-pole-a-century-of-service/)).
+  A few also stand in Tasmania and in Broken Hill, New South Wales.
+- **Concrete poles in Victoria.** Plonk It cites a 2006 review that counted 64% of Australia's concrete
+  poles there. Rainbolt says about 95% (WIRED). The atlas now gives both.
+- **Not confirmed elsewhere,** so only his own observation: darker wood in Botswana, thinner poles on
+  Borneo, the single band in Hawaii, double poles at 90 degrees in Ghana, painted stickers in Peru.

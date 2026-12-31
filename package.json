@@ -15,7 +15,8 @@
     "assets": "python3 scripts/fetch_maps.py && python3 scripts/fetch_music.py",
     "assets:maps": "python3 scripts/fetch_maps.py",
     "assets:music": "python3 scripts/fetch_music.py",
-    "assets:bollards": "npm run bollards -w server --"
+    "assets:bollards": "npm run training-pics -w server -- bollards",
+    "assets:poles": "npm run training-pics -w server -- poles"
   },
   "devDependencies": {
     "concurrently": "^9.2.0"

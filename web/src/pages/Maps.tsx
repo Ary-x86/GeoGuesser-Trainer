@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router";
 import clsx from "clsx";
 import { ExternalLink, RotateCcw } from "lucide-react";
@@ -12,6 +12,7 @@ import { WorldMap, type Frame, type GeoShape } from "../components/WorldMap";
 import { Legend, scoreStyle } from "../components/reasoning";
 import { MetaBadge } from "../components/kind";
 import { MiniPost } from "../components/MiniPost";
+import { MiniPole } from "../components/MiniPole";
 
 export const VIDEO_URL = "https://www.youtube.com/watch?v=44hfvarkGsk";
 export const DECK_URL = "https://docs.google.com/presentation/d/1XejTARQG_Y1fMEktkxFSpq2gB_7QnZQIpFB_Uxuw1jo";
@@ -189,18 +190,16 @@ function MapCard({ m, base }: { m: RefMapDto; base: Set<string> }) {
   );
 }
 
-/** The bollard training is a map to walk through, so it is listed with the maps too. */
-function BollardCard() {
+/** The trainings are maps to walk through, so they are listed with the maps too. */
+function TrainingCard({ to, title, text, children }: { to: string; title: string; text: string; children: ReactNode }) {
   return (
-    <Link to="/bollards" className="group mb-4 flex flex-wrap items-end gap-x-8 gap-y-3 overflow-hidden rounded-[var(--radius-card)] border border-ridge/60 bg-dusk/50 px-5 pt-5 transition hover:border-haze/50">
+    <Link to={to} className="group flex flex-wrap items-end gap-x-8 gap-y-3 overflow-hidden rounded-[var(--radius-card)] border border-ridge/60 bg-dusk/50 px-5 pt-5 transition hover:border-haze/50">
       <div className="min-w-60 flex-1 pb-5">
-        <h3 className="font-display text-lg">Bollard basic training</h3>
-        <p className="mt-1 text-sm text-haze">The bollards of 32 countries, one card at a time, with pictures from zi8gzag's video. Then a quiz.</p>
+        <h3 className="font-display text-lg">{title}</h3>
+        <p className="mt-1 text-sm text-haze">{text}</p>
       </div>
-      <div className="flex h-[84px] items-end gap-2" aria-hidden>
-        {["ecuador", "japan", "poland", "czechia-slovakia", "italy", "france", "spain", "iceland"].map((id) => (
-          <MiniPost key={id} id={id} className="h-[72px] w-[24px]" />
-        ))}
+      <div className="flex h-[84px] items-end gap-1.5" aria-hidden>
+        {children}
       </div>
     </Link>
   );
@@ -245,7 +244,18 @@ export default function Maps() {
             </p>
           )}
         </div>
-        <BollardCard />
+        <div className="mb-4 grid gap-4 xl:grid-cols-2">
+          <TrainingCard to="/bollards" title="Bollard basic training" text="The bollards of 32 countries, one card at a time, with pictures from zi8gzag's video. Then a quiz.">
+            {["ecuador", "japan", "poland", "czechia-slovakia", "italy", "france", "iceland"].map((id) => (
+              <MiniPost key={id} id={id} className="h-[72px] w-[24px]" />
+            ))}
+          </TrainingCard>
+          <TrainingCard to="/poles" title="Utility pole basic training" text="The poles of 44 countries outside Europe and of the Australian states, the same way. Then a quiz.">
+            {["brazil", "peru", "taiwan", "turkey", "senegal", "south-australia", "victoria"].map((id) => (
+              <MiniPole key={id} id={id} className="h-[72px] w-[32px]" />
+            ))}
+          </TrainingCard>
+        </div>
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {shown.map((m) => (
             <MapCard key={m.id} m={m} base={base} />

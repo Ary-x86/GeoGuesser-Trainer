@@ -64,6 +64,11 @@ export default function MapDetail() {
             Learn them one by one in the bollard basic training
           </Link>
         )}
+        {m.category === "poles" && (
+          <Link to="/poles" className="mt-3 inline-block text-tide hover:underline">
+            Learn them one by one in the utility pole basic training
+          </Link>
+        )}
         {m.kind === "coverage" && (
           <p className="mt-3 flex items-start gap-2 text-sm text-haze">
             <MetaBadge className="mt-0.5 shrink-0" /> {META_EXPLAINER}

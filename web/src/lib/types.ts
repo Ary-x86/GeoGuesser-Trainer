@@ -300,7 +300,7 @@ export interface PhotoQuestion {
   explain: string[];
 }
 
-// ---- bollard basic training --------------------------------------------------------------------
+// ---- trainings that follow a video --------------------------------------------------------------------
 export interface TrainingPic {
   id: string;
   t: number;
@@ -308,18 +308,24 @@ export interface TrainingPic {
   caption: string;
   quiz?: boolean;
   country?: string;
-  /** Countries that use the same bollard: also right. */
+  /** Countries that use the same bollard or pole: also right. */
   also?: string[];
   /** Too close to call from this picture: never offered as a wrong answer. */
   avoid?: string[];
   /** The memory trick is about another type than the one in this picture. */
   noTrick?: boolean;
+  /** Part of the country this picture gives away, and the wrong answers to offer next to it. */
+  region?: string;
+  regions?: string[];
+  place?: { pano: string; lat: number; lng: number; heading: number; pitch: number };
   url: string | null;
 }
 export interface TrainingStep {
   id: string;
   title: string;
   countries: string[];
+  /** On the first stop of a part of the video, such as "Africa". */
+  chapter?: string;
   kind?: "note";
   t: [number, number];
   parts?: [number, number][];
@@ -327,7 +333,8 @@ export interface TrainingStep {
   points: string[];
   trick?: string;
   rule?: string;
-  lookalikes?: { code: string; how: string }[];
+  /** step: the card it is about, when the country has more than one. */
+  lookalikes?: { code: string; how: string; step?: string }[];
   extra?: string[];
   pics: TrainingPic[];
 }
@@ -341,7 +348,7 @@ export interface TrainingJob {
 export interface TrainingDto {
   id: string;
   title: string;
-  video: { id: string; title: string; channel: string; channelUrl: string; seconds: number };
+  video: { id: string; title: string; channel: string; channelUrl: string; seconds: number; more?: { label: string; url: string }[] };
   steps: TrainingStep[];
   job: TrainingJob;
 }

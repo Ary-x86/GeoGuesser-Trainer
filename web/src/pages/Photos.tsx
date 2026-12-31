@@ -291,6 +291,15 @@ function Study({ lib }: { lib: PhotoLibrary | null }) {
           goes through them country by country.
         </p>
       )}
+      {set === "poles" && (
+        <p className="mb-5 max-w-3xl text-sm text-haze">
+          New to poles? The{" "}
+          <Link to="/poles" className="text-tide hover:underline">
+            utility pole basic training
+          </Link>{" "}
+          explains them country by country.
+        </p>
+      )}
       {set === "power" && (
         <p className="mb-5 max-w-3xl text-sm text-haze">
           Pole photos double as overhead examples. The full country list is on the{" "}

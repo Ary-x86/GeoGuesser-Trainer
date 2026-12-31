@@ -74,9 +74,9 @@ export const api = {
   fetchPhotos: () => req<{ fetched: number; failed: string[]; total: number; missing: number; note?: string }>("/photos/fetch", { method: "POST" }),
   photoDrill: (set: string, continent?: string) =>
     req<PhotoQuestion>(`/drill/photo?set=${encodeURIComponent(set)}${continent ? `&continent=${encodeURIComponent(continent)}` : ""}`),
-  bollardTraining: () => req<TrainingDto>("/training/bollards"),
-  bollardPictures: () => req<TrainingJob>("/training/bollards/pictures"),
-  fetchBollardPictures: () => req<TrainingJob>("/training/bollards/pictures", { method: "POST" }),
+  training: (id: string) => req<TrainingDto>(`/training/${id}`),
+  trainingPictures: (id: string) => req<TrainingJob>(`/training/${id}/pictures`),
+  fetchTrainingPictures: (id: string) => req<TrainingJob>(`/training/${id}/pictures`, { method: "POST" }),
   drillAnswer: (b: { kind: string; id: string; answer: string; picked: string | null }) => req<{ ok: boolean }>("/drill/answer", { method: "POST", body: json(b) }),
   stats: () => req<any>("/stats"),
 
